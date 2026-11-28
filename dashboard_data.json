@@ -5890,6 +5890,39 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-11-28"
+    },
+    "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-28"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-916402": {
+      "summary": "A classified war update reportedly delivered to Defense Secretary Pete Hegseth over the summer described Iran’s use of the service for command and control and to oversee attack drone operations.",
+      "tags": [
+        "Iran",
+        "us iran",
+        "US military",
+        "Elon Musk",
+        "Pentagon"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-28"
+    },
+    "https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-28"
     }
   },
   "last_digest_success": true,
@@ -5969,7 +6002,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-11-28T12:05:04.691205+00:00",
   "last_generated_date": "2026-11-28",
-  "last_generated_time": "2026-11-28T18:01:33.537783+00:00",
+  "last_generated_time": "2026-11-28T19:01:49.419459+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

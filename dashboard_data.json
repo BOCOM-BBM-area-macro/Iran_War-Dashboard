@@ -5622,7 +5622,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-11-26"
+      "pub_date": "2026-11-27"
     },
     "https://www.reuters.com/world/china/trump-nato-chief-urge-russia-avoid-actions-that-widen-ukraine-war-2026-11-26/": {
       "summary": "",
@@ -5963,76 +5963,160 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-11-29"
+    },
+    "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-29"
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-11-28T12:02:31.520274+00:00",
+  "last_digest_time": "2026-11-29T11:05:27.949402+00:00",
   "digest": {
-    "digest": "Recent reports indicate ongoing Iranian attacks targeting areas near a US military base in Bahrain, despite ongoing diplomatic negotiations between the US and Iran. These attacks have led to a significant decrease in civilian presence in the vicinity of the base. Concurrently, US administration officials have reportedly relocated to military housing due to direct threats against their lives stemming from Iranian actions. This move has prompted scrutiny from Democratic lawmakers, who are demanding justification from the Pentagon by Spring 2027. The situation highlights persistent security concerns and the direct impact of Iran's military activities on US personnel and infrastructure in the region.",
+    "digest": "Reports indicate Iran has utilized Elon Musk's Starlink satellite internet service to facilitate attacks against U.S. forces, including for command and control and overseeing drone operations. This usage was reportedly detailed in a classified war update. Concurrently, the Iranian rial has reached a record low against the dollar, attributed to persistent inflation and international sanctions. The ongoing conflict and its associated geopolitical tensions are also influencing regional markets, with reports suggesting increased demand for bunkers and safe rooms in the Gulf. Furthermore, the broader geopolitical landscape is affected by internal political divisions within the U.S. Republican party, which some reports characterize as a 'civil war' over the future direction of the MAGA movement. OPEC+ is expected to maintain current oil output levels amidst these persistent geopolitical rifts and capacity concerns, underscoring the complex interplay of conflict, economics, and international relations.",
     "top_themes": [
-      "Iran Military Actions",
-      "US Military Presence in Bahrain",
-      "US Official Security Measures"
+      "Iran's use of Starlink",
+      "Economic impact on Iran",
+      "Geopolitical implications"
     ],
     "next_events": [
       {
-        "title": "Escalation of Naval Confrontations in the Gulf",
-        "description": "Iran's explicit warnings against foreign military presence in the Gulf, combined with South Korea's expanded naval role and recent U.S. strikes on vessels attempting blockade runs, signal a heightened risk of direct maritime clashes. Analysts should closely monitor any new naval deployments, interdiction attempts, and Iran's responses to these actions, as they could quickly escalate into broader regional conflicts."
+        "title": "Iran's Advanced Tech Warfare & Counter-Measures",
+        "description": "The confirmed use of Starlink by Iran for command and control of drone operations against US forces signals a significant evolution in its asymmetric warfare capabilities. Analysts should monitor for further deployment of commercial or dual-use technologies by Iran, as well as the development and implementation of US and allied counter-measures to neutralize such threats."
       },
       {
-        "title": "Uncertain Future for U.S. Military Bases in Bahrain",
-        "description": "Despite ongoing negotiations, Iranian attacks on U.S. military bases in Bahrain persist, leading to deserted areas and an 'uncertain future' for key installations. Analysts must watch for the U.S. response to these sustained threats, including potential changes in base security, troop deployments, or even strategic relocation, which could signal a significant shift in regional military posture and capabilities."
+        "title": "Gulf Region Security Posture & Escalation Risk",
+        "description": "Increased demand for bunkers and safe rooms in the Gulf region directly links to heightened perceptions of threat from the 'Iran War.' Watch for any further military buildups, diplomatic shifts, or proxy activities that could indicate an escalation of conflict, potentially impacting regional stability and global trade routes."
       },
       {
-        "title": "Direct Threats to U.S. Officials and Personnel",
-        "description": "Reports of Iranian threats directly targeting U.S. officials, necessitating their relocation into military housing, indicate a dangerous escalation beyond military assets. Analysts should monitor any further intelligence regarding these threats, the Pentagon's justification for increased security measures, and potential retaliatory actions, as this could broaden the scope of conflict and impact diplomatic relations."
+        "title": "Iran's Economic Crisis & Geopolitical Repercussions",
+        "description": "The Iranian rial's record low, driven by inflation and sanctions, points to severe internal economic pressure. Analysts should track the trajectory of Iran's economy, as worsening conditions could either lead to increased internal dissent or prompt the regime to engage in more aggressive external actions to divert attention or secure resources."
       },
       {
-        "title": "Broader Economic Repercussions of Regional Tensions",
-        "description": "The bankruptcy of Norse Atlantic due to rising fuel costs linked to the 'Iran war' highlights the significant economic fallout extending beyond direct military engagements. Analysts should track global energy prices, shipping costs, and the stability of international supply chains, as prolonged tensions could trigger wider economic disruptions and impact various industries globally."
+        "title": "OPEC+ Decisions & Global Oil Market Stability",
+        "description": "The 'Iran war' is explicitly cited as a factor influencing OPEC+'s decision to keep oil output unchanged. Future developments in the conflict, including any escalation or de-escalation, will directly impact OPEC+'s strategy and global oil prices, requiring close monitoring for supply chain and economic stability."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-11-28T13:07:00.879521+00:00",
+  "last_watch_time": "2026-11-29T11:05:34.973913+00:00",
   "relevant_news": [
     {
-      "title": "Areas near Bahrain US military base largely deserted months after Iran attacks - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/article-916352",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Nov 27, 2026 · 22:30 BRT",
-      "pub_date": "2026-11-27",
-      "pub_ts": 1795829451,
-      "summary": "Despite negotiations between Washington and Tehran, Iranian attacks on Bahrain have not stopped, with the most recent attack targeting an undisclosed US military base in the country.",
+      "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S. - The Washington Post",
+      "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+      "source": "The Washington Post",
+      "domain": "washingtonpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
+      "published": "Nov 29, 2026 · 02:00 BRT",
+      "pub_date": "2026-11-29",
+      "pub_ts": 1795928401,
+      "summary": "",
       "tags": [
-        "Iran",
-        "United States",
-        "iran missiles",
-        "Middle East",
-        "US Navy"
+        "extracted",
+        "washingtonpost.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
+      "full_text": "",
       "sentiment_success": false
     },
     {
-      "title": "Trump admin. officials move into military housing amid Iranian threats to their lives - report - The Jerusalem Post",
-      "url": "https://www.jpost.com/international/article-916351",
+      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
+      "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Nov 29, 2026 · 05:28 BRT",
+      "pub_date": "2026-11-29",
+      "pub_ts": 1795940913,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran War Helps Stir Gulf Demand for Bunkers and Safe Rooms - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/iran-war-helps-stir-gulf-demand-for-bunkers-and-safe-rooms?srnd=live-events-v2",
+      "source": "Bloomberg",
+      "domain": "bloomberg.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
+      "published": "Nov 29, 2026 · 06:00 BRT",
+      "pub_date": "2026-11-29",
+      "pub_ts": 1795942800,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran used Starlink in attacks on US forces, Washington Post reports - Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Nov 28, 2026 · 20:27 BRT",
+      "pub_date": "2026-11-28",
+      "pub_ts": 1795908420,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Nov 28, 2026 · 16:34 BRT",
+      "pub_date": "2026-11-28",
+      "pub_ts": 1795894482,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran used Musk’s Starlink to support attacks on US forces at start of war - report - The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-916402",
       "source": "The Jerusalem Post",
       "domain": "jpost.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Nov 27, 2026 · 21:04 BRT",
-      "pub_date": "2026-11-27",
-      "pub_ts": 1795824275,
-      "summary": "Democratic lawmakers have scrutinized the move, declaring that the the Pentagon must justify the new living arrangements by Spring 2027.",
+      "published": "Nov 28, 2026 · 19:08 BRT",
+      "pub_date": "2026-11-28",
+      "pub_ts": 1795903709,
+      "summary": "A classified war update reportedly delivered to Defense Secretary Pete Hegseth over the summer described Iran’s use of the service for command and control and to oversee attack drone operations.",
       "tags": [
         "Iran",
-        "United States",
-        "Washington",
-        "White House",
-        "Donald Trump"
+        "us iran",
+        "US military",
+        "Elon Musk",
+        "Pentagon"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -6040,9 +6124,9 @@
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-11-28T12:05:04.691205+00:00",
-  "last_generated_date": "2026-11-28",
-  "last_generated_time": "2026-11-28T23:01:42.109047+00:00",
+  "last_relevant_time": "2026-11-29T11:05:35.442668+00:00",
+  "last_generated_date": "2026-11-29",
+  "last_generated_time": "2026-11-29T08:01:42.811241+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

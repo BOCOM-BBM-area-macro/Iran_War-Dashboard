@@ -5622,7 +5622,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-11-27"
+      "pub_date": "2026-11-26"
     },
     "https://www.reuters.com/world/china/trump-nato-chief-urge-russia-avoid-actions-that-widen-ukraine-war-2026-11-26/": {
       "summary": "",
@@ -5943,6 +5943,26 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-11-29"
+    },
+    "https://www.bloomberg.com/news/articles/2026-11-29/iran-war-helps-stir-gulf-demand-for-bunkers-and-safe-rooms?srnd=live-events-v2": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-29"
+    },
+    "https://www.washingtonpost.com/world/2026/11/29/pakistan-saudi-arabia-iran-war-troops/c771df20-ebc4-11f1-8db0-6f1e3c389e7c_story.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-29"
     }
   },
   "last_digest_success": true,
@@ -6028,6 +6048,20 @@
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Nov 29, 2026 · 05:28 BRT",
+          "pub_date": "2026-11-29",
+          "pub_ts": 1795940913,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Oil Refining Profits Crash With Global Fuel Supply Rebounding - Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDVHN1JxdmF2Z1JaVjhkTmtXQWtMcU1mSjZxeU5rem1GQ1hpc0tycFBZX251Z3dReGJwTTRxQURhOHBaVFdDTmttcF9GU2xpYXE4T3BkcWVORVF5akR4UC12TnFwRzVob3JTVTlOdk10eS1wQThYODZFeWIwWDFpWUNSbk5qTy0wQXJJbG0wcWIyTmZvVk1USDBpMEFJMTRLaEJxMFl4d0pwQ0Z5Mzd1ajJ3?oc=5",

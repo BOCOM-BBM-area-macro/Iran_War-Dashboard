@@ -6140,7 +6140,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-11-29"
+      "pub_date": "2026-11-30"
     },
     "https://www.jpost.com/middle-east/article-916474": {
       "summary": "European Commission President Ursula von der Leyen called for increased pressure on Iran following the death of two Italian nationals in an Iranian drone attack on November 26th.",
@@ -6197,6 +6197,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-11-29"
+    },
+    "https://www.timesofisrael.com/war-weary-iranians-face-cuts-in-electricity-heating-gas-and-even-bread/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-30"
     }
   },
   "last_digest_success": true,

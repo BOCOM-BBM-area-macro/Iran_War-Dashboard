@@ -6114,7 +6114,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-11-29"
+      "pub_date": "2026-11-30"
     },
     "https://www.jpost.com/middle-east/iran-news/article-916505": {
       "summary": "As Pakistan moves forward in its defense commitments, and Saudi Arabia continues to come under attack from Iran’s proxies, the deal may prove to be a controversial choice that could cost Ankara.",
@@ -6220,39 +6220,121 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-11-30"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-916572": {
+      "summary": "Iran Foreign Ministry spokesperson Esmaeil Baghaei did not directly confirm or deny whether its military had used Starlink for drone operations, saying those decisions rested with Iran.",
+      "tags": [
+        "Iran",
+        "Middle East",
+        "Satellite",
+        "Starlink"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-30"
+    },
+    "https://www.bloomberg.com/news/articles/2026-11-30/iran-s-currency-weakens-to-fresh-record-as-us-blockade-bites": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-30"
+    },
+    "https://www.reuters.com/business/media-telecom/iran-calls-seized-starlink-gear-lawful-spoils-does-not-address-reported-military-2026-11-30/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-30"
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-11-29T11:05:27.949402+00:00",
+  "last_digest_time": "2026-11-30T11:05:00.793848+00:00",
   "digest": {
-    "digest": "Reports indicate Iran has utilized Elon Musk's Starlink satellite internet service to facilitate attacks against U.S. forces, including for command and control and overseeing drone operations. This usage was reportedly detailed in a classified war update. Concurrently, the Iranian rial has reached a record low against the dollar, attributed to persistent inflation and international sanctions. The ongoing conflict and its associated geopolitical tensions are also influencing regional markets, with reports suggesting increased demand for bunkers and safe rooms in the Gulf. Furthermore, the broader geopolitical landscape is affected by internal political divisions within the U.S. Republican party, which some reports characterize as a 'civil war' over the future direction of the MAGA movement. OPEC+ is expected to maintain current oil output levels amidst these persistent geopolitical rifts and capacity concerns, underscoring the complex interplay of conflict, economics, and international relations.",
+    "digest": "Iran's economy is reportedly facing severe strain, with warnings of an 'economic crisis' akin to the Great Depression due to potential US actions. The Iranian currency has reached a new record low, attributed to a US blockade. Domestically, war-weary Iranians are experiencing cuts to essential services including electricity, heating gas, and bread. In terms of military engagement, Iran has claimed victory over Israel and the US, while simultaneously asserting readiness for further conflict. Reports indicate Iran may have utilized Elon Musk's Starlink satellite internet for attacks against US forces, a claim SpaceX has denied as 'patently false.' Iran, however, has labeled seized Starlink equipment as 'lawful spoils' without directly confirming or denying its military use for drone operations. Separately, Iran has rejected accusations of involvement in an attack on an air-defense surveillance station in Kuwait, which resulted in casualties, and has called for a joint investigation. Diplomatic rhetoric includes calls for ending the 'war' through economic pressure and abandoning negotiations, alongside Iranian officials warning that enemies are attempting to sow division within the region.",
     "top_themes": [
-      "Iran's use of Starlink",
-      "Economic impact on Iran",
-      "Geopolitical implications"
+      "Economic Warfare and Sanctions",
+      "Military Technology and Cyber Warfare",
+      "Geopolitical Tensions and Rhetoric"
     ],
     "next_events": [
       {
-        "title": "Iran's Advanced Tech Warfare & Counter-Measures",
-        "description": "The confirmed use of Starlink by Iran for command and control of drone operations against US forces signals a significant evolution in its asymmetric warfare capabilities. Analysts should monitor for further deployment of commercial or dual-use technologies by Iran, as well as the development and implementation of US and allied counter-measures to neutralize such threats."
+        "title": "Iran's Economic Retaliation Capabilities",
+        "description": "Mohsen Rezaei's threat to target the 'heart of the US economy' suggests potential for direct or proxy economic attacks. Analysts should monitor any unusual activities targeting global shipping lanes, energy infrastructure, or cyberattacks on financial systems that could be attributed to Iran or its proxies."
       },
       {
-        "title": "Gulf Region Security Posture & Escalation Risk",
-        "description": "Increased demand for bunkers and safe rooms in the Gulf region directly links to heightened perceptions of threat from the 'Iran War.' Watch for any further military buildups, diplomatic shifts, or proxy activities that could indicate an escalation of conflict, potentially impacting regional stability and global trade routes."
+        "title": "US Policy Shift: Economic Pressure vs. Diplomacy",
+        "description": "Nikki Haley's call for continued economic pressure and abandonment of negotiations highlights a potential hardening of US policy. Observe whether the US intensifies sanctions, reduces diplomatic overtures, or signals a shift towards more aggressive measures to 'end this war once and for all'."
       },
       {
-        "title": "Iran's Economic Crisis & Geopolitical Repercussions",
-        "description": "The Iranian rial's record low, driven by inflation and sanctions, points to severe internal economic pressure. Analysts should track the trajectory of Iran's economy, as worsening conditions could either lead to increased internal dissent or prompt the regime to engage in more aggressive external actions to divert attention or secure resources."
+        "title": "Iran's Military Readiness and Escalatory Rhetoric",
+        "description": "Ghalibaf's declaration of victory and readiness for another war indicates a defiant stance and potential for increased military activity. Watch for any large-scale military exercises, deployment of advanced weaponry, or aggressive actions by Iranian forces or their proxies in the region."
       },
       {
-        "title": "OPEC+ Decisions & Global Oil Market Stability",
-        "description": "The 'Iran war' is explicitly cited as a factor influencing OPEC+'s decision to keep oil output unchanged. Future developments in the conflict, including any escalation or de-escalation, will directly impact OPEC+'s strategy and global oil prices, requiring close monitoring for supply chain and economic stability."
+        "title": "Iran's Acquisition and Military Use of Advanced Technologies",
+        "description": "Reports of Iran using Starlink for attacks and its claim of 'lawful spoils' indicate a new dimension in its military capabilities and acquisition methods. Monitor for further evidence of Iran's use of commercial or dual-use technologies for military purposes, and the international response to such actions."
+      },
+      {
+        "title": "Intensifying Internal Economic Crisis in Iran",
+        "description": "Widespread cuts in essential services like electricity, heating gas, and bread, coupled with a record-weakening currency, point to severe internal economic strain. Analysts should watch for signs of increased public discontent, protests, or any actions by the Iranian government to address or suppress the growing economic hardship."
+      },
+      {
+        "title": "Heightened Regional Tensions and Proxy Conflict Dynamics",
+        "description": "Iran's denial of involvement in the Kuwait attack and accusations against Italy/Kuwait, alongside claims of enemies trying to divide the region, signal ongoing proxy conflicts and diplomatic friction. Monitor for further incidents in the Gulf, accusations of state-sponsored attacks, and the rhetoric between Iran and its regional adversaries."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-11-29T11:05:34.973913+00:00",
+  "last_watch_time": "2026-11-30T11:05:19.298198+00:00",
   "relevant_news": [
+    {
+      "title": "'Akin to Great Depression': Iran's Rezaei threatens ‘economic crisis’ if US restarts war - The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-916574",
+      "source": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
+      "published": "Nov 30, 2026 · 06:45 BRT",
+      "pub_date": "2026-11-30",
+      "pub_ts": 1796031925,
+      "summary": "“The heart of the US economy is now right under our feet,” Supreme National Security Council Secretary Mohsen Rezaei told CNN, while wearing an IRGC uniform.",
+      "tags": [
+        "Iran",
+        "United States",
+        "Donald Trump",
+        "blockade",
+        "IRGC"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran's Ghalibaf claims victory over Israel, US, warns Tehran ready for another war - The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-916530",
+      "source": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
+      "published": "Nov 30, 2026 · 03:06 BRT",
+      "pub_date": "2026-11-30",
+      "pub_ts": 1796018808,
+      "summary": "Ghalibaf made the comments while hosting over 50 Iranian news outlet managing editors at an event commemorating both the death of Ayatollah Seyyed Hassan Modarres and the country's \"Parliament Day.\"",
+      "tags": [
+        "Israel",
+        "Iran",
+        "United States",
+        "Tehran",
+        "Middle East"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "sentiment_success": false
+    },
     {
       "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S. - The Washington Post",
       "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
@@ -6273,18 +6355,39 @@
       "sentiment_success": false
     },
     {
-      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
-      "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Nov 29, 2026 · 05:28 BRT",
-      "pub_date": "2026-11-29",
-      "pub_ts": 1795940913,
+      "title": "Iran calls seized Starlink equipment 'lawful spoils', does not address reported military use - The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-916572",
+      "source": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
+      "published": "Nov 30, 2026 · 06:14 BRT",
+      "pub_date": "2026-11-30",
+      "pub_ts": 1796030052,
+      "summary": "Iran Foreign Ministry spokesperson Esmaeil Baghaei did not directly confirm or deny whether its military had used Starlink for drone operations, saying those decisions rested with Iran.",
+      "tags": [
+        "Iran",
+        "Middle East",
+        "Satellite",
+        "Starlink"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "Iran\ncalls\nseized\nStarlink\nequipment\n'lawful\nspoils,'\nmum\non\nmilitary\nuse\n|\nThe\nJerusalem\nPost\nIran\ncalls\nseized\nStarlink\nequipment\n'lawful\nspoils',\ndoes\nnot\naddress\nreported\nmilitary\nuse\nIran\nForeign\nMinistry\nspokesperson\nEsmaeil\nBaghaei\ndid\nnot\ndirectly\nconfirm\nor\ndeny\nwhether\nits\nmilitary\nhad\nused\nStarlink\nfor\ndrone\noperations,\nsaying\nthose\ndecisions\nrested\nwith\nIran.\nFollow\nus\non\nGoogle\nDouble\nexposure\nphotograph\nof\nthe\nstarlink\nlogo\nand\nsatellite\nantenna\non\nthe\nground\nin\nfront\nof\na\nmilitary\ncamouflage\nnet\nin\nKerlouan\nin\nBrittany\nin\nFrance\non\nMarch\n01\n2025.\n(Illustrative)\n(\nphoto\ncredit\n:\nVincent\nFeuray\n/\nHans\nLucas\n/\nAFP\nvia\nGetty\nImages\n)\nBy\nREUTERS\nNOVEMBER\n30,\n2026\n11:14\nUpdated\n:\nNOVEMBER\n30,\n2026\n12:57\nEquipment\nsent\nby\nWashington\nto\nIran\nto\nfoment\nunrest\nhas\nbecome\n\"lawful\nspoils\"\nseized\nby\nIranian\nauthorities,\nTehran\nsaid\non\nMonday,\nresponding\nto\nreports\nthat\nIran\nused\nStarlink\nsatellite\ninternet\nservices\nto\nsupport\nattacks\non\nUS\nregional\nbases.\nAddressing\na\npress\nconference,\nforeign\nministry\nspokesperson\nEsmaeil\nBaghaei\ndid\nnot\ndirectly\nconfirm\nor\ndeny\nwhether\nIran's\nmilitary\nhad\nused\nStarlink\nfor\ndrone\noperations,\nsaying\nthe\ndecision\non\nhow\nto\nuse\nseized\nUS\nequipment\nrested\nwith\nthe\nauthorities\nthat\nconfiscated\nit.\nSpaceX,\nwhich\nowns\nStarlink,\nrejected\non\nSunday\na\nWashington\nPost\nreport\nthat\nIranian\nforces\nhad\nused\nthe\nsatellite\nservice\nin\nattacks\non\nUS\nforces,\ncalling\nit\n\"patently\nfalse.\"\nThe\nnewspaper\nsaid\nit\nstood\nby\nits\nreporting,\nwhich\ncited\ntwo\npeople\nfamiliar\nwith\ninternal\ncompany\ndiscussions,\nwhile\nthe\nUS\nDefense\nDepartment\nsaid\nit\nwas\nnot\naware\nof\na\nreport\nto\nthe\noffice\nof\nDefense\nSecretary\nPete\nHegseth\nabout\nthe\nalleged\nuse\nof\nStarlink\nby\nIran.\nThe\nUS\ngovernment\nsmuggled\nthousands\nof\nterminals\ninto\nIran\nafter\nauthorities\nrestricted\ninternet\naccess\nduring\nnationwide\nprotests\nin\nJanuary,\naccording\nto\nthe\nWall\nStreet\nJournal\n,\nwith\nIran's\nintelligence\nministry\nsaying\nin\nMarch\nit\nhad\nconfiscated\nhundreds\nof\nStarlink\nsystems.\nSmoke\nbillows\nnear\nthe\noil\nfacility\nin\nMangaf,\nKuwait,\nJuly\n18,\n2026,\nin\nthis\nscreen\ngrab\nobtained\nfrom\na\nsocial\nmedia\nvideo.\n(Illustrative)\n(credit:\nSocial\nMedia/via\nREUTERS)\nIran\nrejects\n'baselees\naccusations'\nof\nattack\non\nKuwait\nBaghaei\nreiterated\nTehran's\nrejection\nof\naccusations\nthat\nit\nwas\nbehind\nthe\nattack\non\nan\nair-defense\nsurveillance\nstation\nin\nKuwait\nlast\nweek,\nwhich\nkilled\ntwo\nItalians\nand\nwounded\nKuwaiti\nand\nPakistani\nnationals.\n\"There\nare\nserious\nambiguities\nsurrounding\nthe\nincident\nin\nKuwait\n(...)\nrepeating\nbaseless\naccusations\ncould\nentail\ninternational\nliability,\"\nBaghaei\nsaid.\nItaly\nand\nKuwait\nhave\nblamed\nTehran,\nwhile\nIran\nhas\ndenied\ninvolvement\nand\noffered\na\njoint\ninvestigation\nwith\nKuwait.\n\"It\nis\na\nquestion\nfor\nus,\nand\nItaly\nshould\nanswer,\nwhat\ntwo\nItalians\nwere\ndoing\nin\na\nmilitary\nbase\nthat\nhas\nbeen\nused\nto\nattack\nIran,\"\nhe\nadded.\nBaghaei\nclaims\nenemies\nseek\nto\ndivide\ncountries\nin\nthe\nregion\nBaghaei\nsaid\nIran's\nenemies\nwere\nexploiting\nevery\nopportunity\nto\ncreate\ndivisions\nbetween\ncountries\nin\nthe\nregion,\nincluding\nIran\nand\nIraq,\nbut\nthat\nthe\nstrong\nties\nbetween\nthe\ntwo\nneighbors\nwould\nprevent\nsuch\nefforts\nfrom\nsucceeding.\nBaghaei\nwas\nspeaking\ndays\nafter\nIraqi\nborder\nforces\nclosed\nthe\nBashta\ncrossing\nwith\nIran\nin\nthe\nKurdistan\nRegion,\nas\nBaghdad\nmoves\nto\nbring\ncrossings\nadministered\nby\nthe\nsemi-autonomous\nregion\nunder\nfederal\ncontrol.\nSee\nmore\non\nIran\n|\nMiddle\nEast\n|\nSatellite\n|\nStarlink\nFollow\nus\non\nGoogle",
+      "sentiment_success": false
+    },
+    {
+      "title": "War-weary Iranians face cuts in electricity, heating gas and even bread - The Times of Israel",
+      "url": "https://www.timesofisrael.com/war-weary-iranians-face-cuts-in-electricity-heating-gas-and-even-bread/",
+      "source": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=timesofisrael.com",
+      "published": "Nov 30, 2026 · 04:11 BRT",
+      "pub_date": "2026-11-30",
+      "pub_ts": 1796022670,
       "summary": "",
       "tags": [
         "extracted",
-        "reuters.com"
+        "timesofisrael.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -6292,14 +6395,14 @@
       "sentiment_success": false
     },
     {
-      "title": "Iran War Helps Stir Gulf Demand for Bunkers and Safe Rooms - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/iran-war-helps-stir-gulf-demand-for-bunkers-and-safe-rooms?srnd=live-events-v2",
-      "source": "Bloomberg",
+      "title": "Iran’s Currency Weakens to Fresh Record as US Blockade Bites - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/iran-s-currency-weakens-to-fresh-record-as-us-blockade-bites",
+      "source": "Bloomberg.com",
       "domain": "bloomberg.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
-      "published": "Nov 29, 2026 · 06:00 BRT",
-      "pub_date": "2026-11-29",
-      "pub_ts": 1795942800,
+      "published": "Nov 30, 2026 · 06:10 BRT",
+      "pub_date": "2026-11-30",
+      "pub_ts": 1796029830,
       "summary": "",
       "tags": [
         "extracted",
@@ -6309,71 +6412,12 @@
       "_rank": 0,
       "full_text": "",
       "sentiment_success": false
-    },
-    {
-      "title": "Iran used Starlink in attacks on US forces, Washington Post reports - Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Nov 28, 2026 · 20:27 BRT",
-      "pub_date": "2026-11-28",
-      "pub_ts": 1795908420,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters",
-      "url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Nov 28, 2026 · 16:34 BRT",
-      "pub_date": "2026-11-28",
-      "pub_ts": 1795894482,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran used Musk’s Starlink to support attacks on US forces at start of war - report - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-916402",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Nov 28, 2026 · 19:08 BRT",
-      "pub_date": "2026-11-28",
-      "pub_ts": 1795903709,
-      "summary": "A classified war update reportedly delivered to Defense Secretary Pete Hegseth over the summer described Iran’s use of the service for command and control and to oversee attack drone operations.",
-      "tags": [
-        "Iran",
-        "us iran",
-        "US military",
-        "Elon Musk",
-        "Pentagon"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "sentiment_success": false
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-11-29T11:05:35.442668+00:00",
-  "last_generated_date": "2026-11-29",
-  "last_generated_time": "2026-11-29T23:01:56.917241+00:00",
+  "last_relevant_time": "2026-11-30T11:05:19.691136+00:00",
+  "last_generated_date": "2026-11-30",
+  "last_generated_time": "2026-11-30T08:02:01.503411+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

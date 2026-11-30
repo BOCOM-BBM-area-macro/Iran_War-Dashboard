@@ -6128,6 +6128,32 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-11-29"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-916530": {
+      "summary": "Ghalibaf made the comments while hosting over 50 Iranian news outlet managing editors at an event commemorating both the death of Ayatollah Seyyed Hassan Modarres and the country's \"Parliament Day.\"",
+      "tags": [
+        "Israel",
+        "Iran",
+        "United States",
+        "Tehran",
+        "Middle East"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-29"
+    },
+    "https://www.jpost.com/middle-east/article-916474": {
+      "summary": "European Commission President Ursula von der Leyen called for increased pressure on Iran following the death of two Italian nationals in an Iranian drone attack on November 26th.",
+      "tags": [
+        "European Union",
+        "Iran",
+        "Italy",
+        "diplomacy",
+        "Europe"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-29"
     }
   },
   "last_digest_success": true,
@@ -6281,7 +6307,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-11-29T11:05:35.442668+00:00",
   "last_generated_date": "2026-11-29",
-  "last_generated_time": "2026-11-29T20:01:41.451911+00:00",
+  "last_generated_time": "2026-11-29T22:02:03.418352+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -6338,6 +6364,20 @@
           "published": "Nov 25, 2026 · 22:10 BRT",
           "pub_date": "2026-11-25",
           "pub_ts": 1795655400,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Iraq's top court says Baghdad can deploy troops to secure borders in Kurdistan region - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGlKWlRMLUx5SDRZY3FLU3VLM19RX2JqVko0T3dBakVEVHVldFVtQ21MbGo2WEEzUXU1clEteTVvWWh3bkdkQzZPX3RSemt5eWlBVjJQZy1RdjNjNnlpT19ZZUd0ekFDc3JuVHZKVWJfX2VtTlBzU3ZTTHlBX3dkV1NNVXA4NmJMVlRGX3FidmJsa0VacW5fQ2E1ZHBZTnJrN2pVc1BkUk1aZVliX2lMdHJBcUFaYlh5WmY3a05aSVZYN1hKemFtTGFUMG0?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Nov 25, 2026 · 15:58 BRT",
+          "pub_date": "2026-11-25",
+          "pub_ts": 1795633084,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",
@@ -9281,6 +9321,20 @@
       "theme": "Naphta/Petrochemical",
       "articles": [
         {
+          "title": "Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHNSME54YTRJenFVNTFFbUlMcGpscVdmTmlZQ096QmJ4U2RydVdoaVVIQWozamFEN2tzbF9qbDBXQjg4WW4zZDVscHNQeW5rSTl5ZTFxVjd6bzI2VlRYUnJnejhpTGlBaDBLSzlZVmcxSlNJOVdIeHgxcHFfUTdSb1ctNVp0SlplbF9pb3FzcEhaV3NvbmFBMDdDUUtKQVUwQldVSUh1c0RYYm5NN09Idw?oc=5",
+          "source": "Bloomberg.com",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Nov 29, 2026 · 20:00 BRT",
+          "pub_date": "2026-11-29",
+          "pub_ts": 1795993200,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
           "title": "China's plastics export boom fades as stockpiles run down, feedstock costs climb - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR25ETE1yYm5SMjk5d2FBSGk2ZUVWX0RtWlNYYkJ3Tk1OS3l5Nlh4MmxqVFNZOXVLTDI0dHhyaURpdXNRUVlJQWF5Tm1UMnZTa0ZOdUFvUS1TZm82RmNGX3dHUHZLSzktUkV6SHNNTmQ1RW8xck1RZUEtdER1d0Q1LWNoOS1Fak1pR00zQk1SaGhUc2hTSEhIejZ3VFRPaEFlN19EZWwxNXFaWkw5MGhObGNYMDNxTGJFRVBxdmJ2eXhGZw?oc=5",
           "source": "Reuters",
@@ -9313,6 +9367,20 @@
     {
       "theme": "Aluminum",
       "articles": [
+        {
+          "title": "Ghalibaf claims Iran ready for another war, was victorious over Israel, US - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GM1ZDNWVIakVUc1FjUFhuazFiVUx6WElZQ2RhWUc3aTJLVXNkNVN4dGlYNXJSNG5pek1PX2hZejNVZ1lCcXJ5Um5IVnN6d1RWZUctR19ZLXNQbGV0WW1sREp0Rng5MDJiVHc?oc=5",
+          "source": "The Jerusalem Post",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Nov 29, 2026 · 20:28 BRT",
+          "pub_date": "2026-11-29",
+          "pub_ts": 1795994897,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Israeli astrologers, psychics offer conflicting predictions on Iran war - The Jerusalem Post",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0RUlhd3owVnRzdzBDQjVlbDJxX0x2X3NKV3pnWkZxeUNVLXB5NzNIVjJuOUVoVHhDZnhBWVFMcnRyclBmY3B2UXlEYzhDX2NRVG9nMUN5dW45VXdG?oc=5",

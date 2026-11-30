@@ -6154,6 +6154,29 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-11-29"
+    },
+    "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-29"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-916465": {
+      "summary": "According to Iranian currency tracking websites, the exchange rate stood at approximately 3.05 million rials to the dollar by midday, representing a decline of around 1.6% in the currency's value.",
+      "tags": [
+        "Iran",
+        "Tehran",
+        "economy",
+        "iran sanctions",
+        "iranian economy"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-11-29"
     }
   },
   "last_digest_success": true,

@@ -5622,7 +5622,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-11-26"
+      "pub_date": "2026-11-27"
     },
     "https://www.reuters.com/world/china/trump-nato-chief-urge-russia-avoid-actions-that-widen-ukraine-war-2026-11-26/": {
       "summary": "",
@@ -6360,6 +6360,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-01"
+    },
+    "https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-01"
     }
   },
   "last_digest_success": true,
@@ -6500,7 +6510,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-01T11:04:47.702300+00:00",
   "last_generated_date": "2026-12-01",
-  "last_generated_time": "2026-12-01T08:02:19.670796+00:00",
+  "last_generated_time": "2026-12-01T09:01:48.637361+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

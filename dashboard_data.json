@@ -6559,52 +6559,69 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-02"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-916850": {
+      "summary": "According to the Wall Street Journal, Russian engineers from the Roscosmos agency are developing launchers alongside Iran, which could help the regime to develop intercontinental missiles.",
+      "tags": [
+        "Russia",
+        "Iran Conflict",
+        "iran missiles",
+        "russia and iran",
+        "russia iran"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-02"
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-01T11:04:01.962332+00:00",
+  "last_digest_time": "2026-12-02T11:03:35.528932+00:00",
   "digest": {
-    "digest": "Iran's security chief has threatened a severe economic crisis for the US, comparable to the Great Depression, should the United States initiate a new war. This statement was made while the official was in uniform, suggesting a direct link between military readiness and economic impact. Concurrently, Iran is reportedly attacking tugboats crucial for maintaining open shipping lanes in the Strait of Hormuz, indicating a direct challenge to maritime commerce. In a separate development, Iran has claimed seized Starlink equipment as 'lawful spoils of war.' Meanwhile, a UN investigation has concluded that Israel committed war crimes, including murder and forcible transfer, in Lebanon. Former US President Trump has advised against an Israeli attack on Iran before a new government is formed, potentially influencing regional diplomatic calculations. The ongoing conflict and associated tensions are already impacting global trade, with companies like India's Raymond taking measures to hedge against rising costs and currency fluctuations due to the Iran war. Iran's leadership has also claimed victory over Israel and the US, and warned of readiness for further conflict.",
+    "digest": "Recent reports indicate that Russian engineers are assisting Iran in developing intercontinental ballistic missile (ICBM) technologies, including launchers and engine improvements, with the potential to reach the United States. This collaboration, reportedly involving key materials and blueprints from North Korea, aims to overcome Iran's current limitations in guidance systems and shielding for long-range flights. Despite a U.S. naval blockade and previous operations, Iranian oil continues to be exported. U.S. defenses reportedly failed to detect an Iranian drone that resulted in casualties, with a forthcoming report detailing the evasion. Diplomatic efforts continue, with the UN chief suggesting a potential agreement is possible and calling a U.S. attack on Iran a 'miscalculation.' Meanwhile, U.S. political discourse includes proposals to block funding for the Iran war, and former President Trump has stated his ability to end the conflict while seeking a long-term solution, though the U.S. is reportedly not seeking an agreement with Iran at this time. The potential for new strikes on Iran is also being considered in light of Israeli political developments.",
     "top_themes": [
-      "Iran's Military Posturing",
-      "Economic Ramifications of Conflict",
-      "International Diplomatic Stance"
+      "Iran's Missile Development",
+      "US-Iran Relations",
+      "International Involvement in Iran Conflict"
     ],
     "next_events": [
       {
-        "title": "Escalation in the Strait of Hormuz",
-        "description": "Recent reports indicate Iran is attacking tugboats crucial for keeping the Strait of Hormuz open, leading to increased global freight costs. Analysts should monitor any further Iranian aggression in this critical chokepoint, as it directly impacts global shipping and energy markets, potentially triggering broader international responses."
+        "title": "LNG Flow and Energy Market Risk Premiums",
+        "description": "Vitol indicates that the ongoing conflict with Iran will create a lasting risk premium for liquefied natural gas (LNG) flows. Analysts should monitor energy pricing trends and supply chain rerouting to gauge the long-term economic fallout on global markets."
       },
       {
-        "title": "Iran's Economic Retaliation Threats",
-        "description": "Iran's security chief has explicitly threatened an economic crisis 'akin to the Great Depression' for the US if war restarts, claiming the 'heart of the US economy is now right under our feet.' Watch for any specific Iranian actions or rhetoric targeting US economic interests or global financial stability, as these threats signal a potential shift towards economic warfare."
+        "title": "U.S. Air Defense Vulnerabilities After Kuwait Incident",
+        "description": "Following a military finding that U.S. defenses failed to detect an Iranian drone resulting in troop fatalities in Kuwait, a forthcoming Army report is anticipated. Observers should track defense upgrades and posture adjustments at regional bases to prevent similar detection failures."
       },
       {
-        "title": "Israeli Government Formation and Iran Strategy",
-        "description": "Former President Trump's comments suggest that Israel's approach to Iran, including potential military action, is contingent on the formation of a new government. Analysts should closely track the progress and outcome of Israeli government formation, as a stable or new coalition could significantly alter Israel's strategic posture and actions concerning Iran."
+        "title": "Hormuz Naval Blockade Efficacy and Illicit Oil Flows",
+        "description": "Reports show Iranian oil is continuing to trickle through the U.S. blockade of the Strait of Hormuz despite enforcement measures. Analysts should watch for shifts in naval patrol strategies and secondary sanctions enforcement to cut off these revenue streams."
       },
       {
-        "title": "Iranian Justification for Seizing International Assets",
-        "description": "Iran's declaration of seized Starlink gear as 'lawful spoils of war' sets a concerning precedent for its treatment of international property and infrastructure. Monitor for any further seizures of foreign assets or technology, and the international community's response, as this could indicate a broader strategy of asset appropriation under the guise of conflict."
+        "title": "U.S. Political Divide Over Iran War Funding",
+        "description": "Senate Democrats have drafted a legislative proposal aimed at blocking funding for the Iran war, reflecting domestic political friction. Key indicators to watch include congressional voting alignments and administration pushback regarding executive war powers."
       },
       {
-        "title": "Iranian Leadership's War Rhetoric and Posturing",
-        "description": "High-ranking Iranian officials are claiming victory over Israel and the US while explicitly stating Tehran's readiness for another war. Observe the consistency and intensity of such rhetoric from Iranian leadership, alongside any corresponding military drills or deployments, as these signals often precede or accompany significant strategic shifts and potential escalations."
+        "title": "Russian Technical Assistance for Iranian ICBM Development",
+        "description": "Reports reveal that Russian engineers are collaborating with Iran to develop advanced booster and launcher technologies like the Sarir to achieve intercontinental capabilities. Intelligence analysts should monitor technical milestones, particularly regarding guidance systems and shielding components, which could accelerate the timeline toward a viable ICBM arsenal."
+      },
+      {
+        "title": "Diplomatic Stance and Potential Escalation with European Targets",
+        "description": "While President Trump claims he is not looking for a formal agreement with Iran, Iranian officials have signaled potential retaliatory threats against European bases supporting U.S. operations. Watch for diplomatic maneuvers involving European allies and any new regional strikes or posture changes."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-01T11:04:47.100782+00:00",
+  "last_watch_time": "2026-12-02T11:03:37.555107+00:00",
   "relevant_news": [
     {
-      "title": "Iran calls seized Starlink gear ‘lawful spoils’ of war - The Washington Post",
-      "url": "https://www.washingtonpost.com/world/2026/11/30/iran-calls-seized-starlink-gear-lawful-spoils-war/",
+      "title": "U.S. defenses failed to detect Iranian drone that killed 6 troops, military finds - The Washington Post",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/01/us-defenses-failed-detect-iranian-drone-that-killed-6-troops-military-finds/",
       "source": "The Washington Post",
       "domain": "washingtonpost.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
-      "published": "Dec 01, 2026 · 01:23 BRT",
-      "pub_date": "2026-12-01",
-      "pub_ts": 1796099035,
+      "published": "Dec 02, 2026 · 00:29 BRT",
+      "pub_date": "2026-12-02",
+      "pub_ts": 1796182140,
       "summary": "",
       "tags": [
         "extracted",
@@ -6616,54 +6633,14 @@
       "sentiment_success": false
     },
     {
-      "title": "Iran's security chief threatens economic crisis if US restarts war, 'akin to the Great Depression' - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-916574",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Nov 30, 2026 · 17:22 BRT",
-      "pub_date": "2026-11-30",
-      "pub_ts": 1796070133,
-      "summary": "“The heart of the US economy is now right under our feet,” Supreme National Security Council Secretary Mohsen Rezaei told CNN, while wearing an IRGC uniform.",
-      "tags": [
-        "Iran",
-        "United States",
-        "Donald Trump",
-        "blockade",
-        "IRGC"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "sentiment_success": false
-    },
-    {
-      "title": "India's Raymond locks in freight, fully hedges FX as Iran war lifts costs - Reuters",
-      "url": "https://www.reuters.com/world/india/indias-raymond-locks-freight-fully-hedges-fx-iran-war-lifts-costs-2026-12-01/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 01, 2026 · 00:18 BRT",
-      "pub_date": "2026-12-01",
-      "pub_ts": 1796095080,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open - WSJ",
-      "url": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd",
+      "title": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz - WSJ",
+      "url": "https://www.wsj.com/world/middle-east/iranian-oil-is-trickling-through-the-u-s-blockade-of-hormuz-34b7a863",
       "source": "WSJ",
       "domain": "wsj.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
-      "published": "Nov 30, 2026 · 22:00 BRT",
-      "pub_date": "2026-11-30",
-      "pub_ts": 1796086800,
+      "published": "Dec 01, 2026 · 23:00 BRT",
+      "pub_date": "2026-12-01",
+      "pub_ts": 1796176800,
       "summary": "",
       "tags": [
         "extracted",
@@ -6675,21 +6652,78 @@
       "sentiment_success": false
     },
     {
-      "title": "Iran's Ghalibaf claims victory over Israel, US, warns Tehran ready for another war - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-916530",
+      "title": "Trump says he can end Iran war whenever he wants, but looking for long-term solution - The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-he-can-end-iran-war-whenever-he-wants-but-looking-for-long-term-solution/",
+      "source": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=timesofisrael.com",
+      "published": "Dec 01, 2026 · 14:07 BRT",
+      "pub_date": "2026-12-01",
+      "pub_ts": 1796144829,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Senate Democrats Draft Proposal to Block Iran War Funding - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/senate-democrats-draft-proposal-to-block-iran-war-funding",
+      "source": "Bloomberg.com",
+      "domain": "bloomberg.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
+      "published": "Dec 01, 2026 · 15:50 BRT",
+      "pub_date": "2026-12-01",
+      "pub_ts": 1796151056,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "UN chief calls US attack on Iran 'miscalculation,' sees deal possible - Reuters",
+      "url": "https://www.reuters.com/world/un-chief-says-trump-attack-iran-was-miscalculation-2026-12-01/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 01, 2026 · 11:58 BRT",
+      "pub_date": "2026-12-01",
+      "pub_ts": 1796137080,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iranian drone evaded US detection systems in deadly attack in Kuwait during war - The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-916823",
       "source": "The Jerusalem Post",
       "domain": "jpost.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Nov 30, 2026 · 03:06 BRT",
-      "pub_date": "2026-11-30",
-      "pub_ts": 1796018808,
-      "summary": "Ghalibaf made the comments while hosting over 50 Iranian news outlet managing editors at an event commemorating both the death of Ayatollah Seyyed Hassan Modarres and the country's \"Parliament Day.\"",
+      "published": "Dec 02, 2026 · 05:26 BRT",
+      "pub_date": "2026-12-02",
+      "pub_ts": 1796200014,
+      "summary": "A forthcoming Army report is expected to conclude that the drone evaded all detection capabilities at the facility, though technical details about how it bypassed US defenses will not be shared.",
       "tags": [
-        "Israel",
         "Iran",
         "United States",
-        "Tehran",
-        "Middle East"
+        "US military",
+        "US Army",
+        "kuwait"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -6697,9 +6731,9 @@
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-01T11:04:47.702300+00:00",
-  "last_generated_date": "2026-12-01",
-  "last_generated_time": "2026-12-01T23:01:31.233543+00:00",
+  "last_relevant_time": "2026-12-02T11:03:37.944953+00:00",
+  "last_generated_date": "2026-12-02",
+  "last_generated_time": "2026-12-02T08:01:30.013854+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

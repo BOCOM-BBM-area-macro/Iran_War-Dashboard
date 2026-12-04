@@ -6748,6 +6748,18 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-03"
+    },
+    "https://www.jpost.com/international/article-917072": {
+      "summary": "The negotiations come ahead of the expiration of temporary government funding on December 11. No agreement has yet been reached between Republicans and Democrats.",
+      "tags": [
+        "Congress",
+        "republicans",
+        "Democrats",
+        "Pentagon"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-03"
     }
   },
   "last_digest_success": true,
@@ -6842,7 +6854,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-03T13:03:08.821402+00:00",
   "last_generated_date": "2026-12-03",
-  "last_generated_time": "2026-12-03T20:01:39.508727+00:00",
+  "last_generated_time": "2026-12-03T21:01:43.147803+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -6885,6 +6897,20 @@
           "published": "Dec 03, 2026 · 04:00 BRT",
           "pub_date": "2026-12-03",
           "pub_ts": 1796281200,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeUswaU10bzFLcVFiUXB4MEtidi1ZOWs0Wk03c0xvYVIzd3V1U1NLMEVvQVpDcUlXYzAwUmkweDQzSy1JX24xLWpBUG00LVE5OWZMWE5HaG5NVzZVQ3pYRDZWYlRFTWV1eEtkQThldGNEWnktOTRxYUZ6WE1iWDJXakVMZWpxaGFsRGthNWxNWjh6aXRPN1lxNHVxSy15MERJZVR6czZmSjRkZHVucmZORWJBaEJuLXhMUlNETjJyV281ZXh2YURmRC1uY1V6QQ?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 02, 2026 · 16:03 BRT",
+          "pub_date": "2026-12-02",
+          "pub_ts": 1796238224,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",

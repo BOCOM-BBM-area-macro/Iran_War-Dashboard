@@ -7043,7 +7043,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-06"
+      "pub_date": "2026-12-07"
     },
     "https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/": {
       "summary": "",
@@ -7104,107 +7104,96 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-07"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-07/uk-startup-reveals-new-satellite-images-as-iran-war-boosts-need": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-07"
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-06T11:03:34.714974+00:00",
+  "last_digest_time": "2026-12-07T11:04:04.746123+00:00",
   "digest": {
-    "digest": "Recent developments indicate a heightened risk of escalation in the Iran conflict. A U.S. military jet crashed near Iran, though the pilot was safely recovered, underscoring ongoing military activity in the region. Simultaneously, statements from U.S. leadership suggest a willingness to consider a full-scale conflict, with the political costs of such a war being deemed acceptable. In contrast, Iran's diplomatic posture indicates a readiness to resume negotiations, contingent on the U.S. meeting specific demands, including an end to the war in Lebanon as part of a potential interim agreement. Economic pressures are also mounting, with intelligence suggesting Iran may lose all oil revenue by the end of the year. These converging factors present a complex and volatile geopolitical landscape, characterized by military incidents, assertive political rhetoric, and conditional diplomatic overtures, all while significant economic sanctions loom.",
+    "digest": "Recent developments indicate heightened geopolitical tensions surrounding Iran, with a rare public debate occurring between top Saudi and Iranian officials regarding the ongoing war. Simultaneously, diplomatic efforts are being observed, as evidenced by hopes for Iran-US diplomacy amidst regional fighting. The security of vital trade routes remains a concern, as attacks on tankers near Fujairah pose a threat to oil shuttling operations. In parallel, there are reports of advancements in satellite imagery capabilities, driven by the increased demand stemming from the Iran war context. Separately, Iran has resolved a legal status for women using motorcycles. The mixed performance of Gulf markets reflects the complex regional dynamics at play, influenced by both conflict and diplomatic overtures.",
     "top_themes": [
-      "US-Iran Relations",
-      "Military Operations",
-      "Diplomatic Negotiations"
+      "Geopolitical Tensions",
+      "Regional Diplomacy",
+      "Maritime Security"
     ],
     "next_events": [
       {
-        "title": "U.S. Political Rhetoric and Escalation Signals",
-        "description": "Following Donald Trump's remarks hinting at a full-scale war, analysts should monitor U.S. political discourse and administration policy shifts. Watch for any formal authorization of military force or further rhetoric signaling a transition from localized skirmishes to a broader campaign."
+        "title": "Satellite Surveillance and Defense Tech Demand",
+        "description": "The surge in demand for advanced satellite imaging driven by conflict risks in Iran highlights the militarization of space assets. Analysts should monitor defense tech procurement trends and commercial satellite deployments for early indicators of military buildup."
       },
       {
-        "title": "Military Posture and Aircraft Incidents",
-        "description": "The recent crash of a U.S. military jet near Iran highlights the heightened risk of operational friction and accidental escalation in the theater. Watch for changes in U.S. flight paths, rules of engagement, and potential retaliatory or defensive postures by Iranian forces."
+        "title": "Saudi-Iran Diplomatic and Public Posturing",
+        "description": "Rare public sparring between top Saudi and Iranian officials underscores persistent regional tensions despite underlying diplomatic channels. Observers should track upcoming bilateral exchanges and rhetorical shifts for signs of escalating hostility or potential de-escalation."
       },
       {
-        "title": "Diplomatic Track and Interim Agreement Viability",
-        "description": "Iranian Foreign Minister Abbas Araghchi's indication of readiness to restart diplomacy tied to Lebanon raises the possibility of back-channel negotiations. Watch for the U.S. response to Tehran's demands and whether mediators can leverage this opening to de-escalate regional hostilities."
+        "title": "Maritime Security and Gulf Oil Transit",
+        "description": "Attacks on tankers near Fujairah present a direct threat to critical oil shipping lanes and global energy supplies. Intelligence teams must watch for increased naval patrols, asymmetric maritime tactics, and insurance rate spikes affecting the Strait of Hormuz and adjacent waters."
       },
       {
-        "title": "Economic Warfare and Oil Market Impacts",
-        "description": "CIA assessments pointing to the total loss of Iranian oil revenue by year-end indicate intensifying economic strangulation. Watch for Tehran's asymmetric responses to these sanctions, including potential disruptions to regional shipping lanes, as well as the broader impact on global energy markets."
+        "title": "Yemen Conflict and US-Iran Diplomacy Interplay",
+        "description": "The delicate balance between ongoing Saudi-Houthi fighting and nascent Iran-US diplomatic hopes will dictate broader Middle Eastern stability. Analysts should look for progress in diplomatic talks and shifts in proxy group activities that could derail peace initiatives."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-06T11:03:36.297278+00:00",
+  "last_watch_time": "2026-12-07T11:04:06.351831+00:00",
   "relevant_news": [
     {
-      "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 05, 2026 · 00:11 BRT",
-      "pub_date": "2026-12-05",
-      "pub_ts": 1796440316,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "U.S. military jet goes down near Iran; pilot is safely rescued - The Washington Post",
-      "url": "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
-      "source": "The Washington Post",
-      "domain": "washingtonpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
-      "published": "Dec 05, 2026 · 15:53 BRT",
-      "pub_date": "2026-12-05",
-      "pub_ts": 1796496811,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "washingtonpost.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran ready to restart diplomacy if US agrees to Tehran's demands - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-917190",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 05, 2026 · 17:31 BRT",
-      "pub_date": "2026-12-05",
-      "pub_ts": 1796502661,
-      "summary": "Iranian Foreign Minister Abbas Araghchi said in Doha that Iran wants to end the war in Lebanon as part of an interim agreement with the US.",
-      "tags": [
-        "Israel",
-        "Hezbollah",
-        "Iran",
-        "Lebanon",
-        "Abbas Araghchi"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+      "title": "UK Startup Reveals New Satellite Images as Iran War Boosts Need - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-startup-reveals-new-satellite-images-as-iran-war-boosts-need",
       "source": "Bloomberg",
       "domain": "bloomberg.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
-      "published": "Dec 05, 2026 · 21:13 BRT",
-      "pub_date": "2026-12-05",
-      "pub_ts": 1796515980,
+      "published": "Dec 07, 2026 · 07:00 BRT",
+      "pub_date": "2026-12-07",
+      "pub_ts": 1796637600,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Top Saudi and Iran Officials Spar in Rare Public Debate on War - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/top-saudi-and-iran-officials-spar-in-rare-public-debate-on-war",
+      "source": "Bloomberg",
+      "domain": "bloomberg.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
+      "published": "Dec 07, 2026 · 06:01 BRT",
+      "pub_date": "2026-12-07",
+      "pub_ts": 1796634082,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade",
+      "source": "Bloomberg",
+      "domain": "bloomberg.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
+      "published": "Dec 07, 2026 · 01:57 BRT",
+      "pub_date": "2026-12-07",
+      "pub_ts": 1796619420,
       "summary": "",
       "tags": [
         "extracted",
@@ -7217,9 +7206,9 @@
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-06T11:03:36.713780+00:00",
-  "last_generated_date": "2026-12-06",
-  "last_generated_time": "2026-12-06T23:01:26.229181+00:00",
+  "last_relevant_time": "2026-12-07T11:04:06.761830+00:00",
+  "last_generated_date": "2026-12-07",
+  "last_generated_time": "2026-12-07T08:01:38.977455+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

@@ -7134,6 +7134,28 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-07"
+    },
+    "https://www.jpost.com/business-and-innovation/article-917384": {
+      "summary": "Several airlines have announced insolvency proceedings or introduced emergency financial measures since the outbreak of the Iran war due to rising fuel costs.",
+      "tags": [
+        "Iran",
+        "Middle East",
+        "Airport",
+        "Plane"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-07"
+    },
+    "https://www.washingtonpost.com/opinions/2026/12/07/kushner-witkoff-fumble-iran-russia/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-07"
     }
   },
   "last_digest_success": true,
@@ -7228,7 +7250,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-07T11:04:06.761830+00:00",
   "last_generated_date": "2026-12-07",
-  "last_generated_time": "2026-12-07T10:01:25.060225+00:00",
+  "last_generated_time": "2026-12-07T11:01:28.752779+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

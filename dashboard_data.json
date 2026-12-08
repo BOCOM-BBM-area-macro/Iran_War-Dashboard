@@ -7262,6 +7262,39 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-08"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-08/trafigura-profits-soared-213-as-iran-war-drove-trading-boom": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-08"
+    },
+    "https://www.jpost.com/middle-east/article-917493": {
+      "summary": "The threats by the Trump administration have raised concerns about US support for Ukraine and also the US long-term plan to shift forces to focus on China and the Asian sphere.",
+      "tags": [
+        "Israel",
+        "United States",
+        "Russia",
+        "China",
+        "Ukraine"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-08"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-08/iran-declares-national-holiday-to-save-fuel-under-us-blockade": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-08"
     }
   },
   "last_digest_success": true,
@@ -7429,12 +7462,26 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-08T11:04:03.898459+00:00",
   "last_generated_date": "2026-12-08",
-  "last_generated_time": "2026-12-08T08:01:27.921778+00:00",
+  "last_generated_time": "2026-12-08T09:01:31.438284+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "Trafigura Profits Soared 213% as Iran War Drove Trading Boom - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2JjWVZYZnZGX1VwVWladDBzUnEwZVhzSEF0OE9nRHg5bWtwaS1VY0hnam85Qjlmb2dIMGtlVzBDd3A4RjZXZDNGVkN2d1R4LTA5Vng4ZkxscEE3ZFY5dERsVnhqVjhkVHQzMzB6ZDlOblFKWFNSTlU0LU5YMXppZWIyQnJucEI0VWYybm9CRUZRTjMwT2NjQ0dVakRPWHNDSGo2U2hNaVFNUXJud3FV?oc=5",
+          "source": "Bloomberg.com",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 08, 2026 · 07:58 BRT",
+          "pub_date": "2026-12-08",
+          "pub_ts": 1796727504,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "How the Iran War Is Pushing ‘Shadow Tankers’ to Go Legit - WSJ",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUjZ3NWNjSUdNYTlsakFyQ1JUZWdmU21XUVp4MDYwaUpBTEFua0VvMmxPNWFHUVNKemdDRDhqUFQ5bGdKR1NLSW8wNE1sanRSc2tKTUN1UDFSY3AwbjVTbVptdUJOMWVOVjNqWGYtVXF3N2xIdFNvcmhfSkdGM3B2blpkQTVSaEd3dFJ6SElWU2pYT3I0SjZzeVAzbFBidmZiLVE3OQ?oc=5",

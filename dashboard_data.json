@@ -7265,45 +7265,135 @@
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-07T11:04:04.746123+00:00",
+  "last_digest_time": "2026-12-08T11:03:47.291690+00:00",
   "digest": {
-    "digest": "Recent developments indicate heightened geopolitical tensions surrounding Iran, with a rare public debate occurring between top Saudi and Iranian officials regarding the ongoing war. Simultaneously, diplomatic efforts are being observed, as evidenced by hopes for Iran-US diplomacy amidst regional fighting. The security of vital trade routes remains a concern, as attacks on tankers near Fujairah pose a threat to oil shuttling operations. In parallel, there are reports of advancements in satellite imagery capabilities, driven by the increased demand stemming from the Iran war context. Separately, Iran has resolved a legal status for women using motorcycles. The mixed performance of Gulf markets reflects the complex regional dynamics at play, influenced by both conflict and diplomatic overtures.",
+    "digest": "Recent developments indicate a complex geopolitical landscape surrounding Iran. US officials have denied plans for strikes on Iran, accusing Israeli leadership of attempting to 'manufacture war' due to concerns about losing support from Arab parliament members. Concurrently, US military assessments reveal a 'glaring lack of strategy' in the ongoing conflict with Iran, with some administration officials maintaining the effectiveness of economic pressure. In parallel, Chinese experts have reportedly installed machinery at an Iranian factory operated by a US-sanctioned aerospace firm. The need for independent investigations into the Iran war, similar to the 9/11 Commission, has been proposed by Senate Democrats. The conflict is also influencing global markets, with a UK startup revealing satellite imagery as the demand for such services increases due to the Iran war. Furthermore, the war is impacting domestic US policy discussions, with mentions in legislative debates concerning a 'mega bill' to avert a government shutdown. The conflict is also driving changes in maritime logistics, pushing 'shadow tankers' towards more legitimate operations.",
     "top_themes": [
-      "Geopolitical Tensions",
-      "Regional Diplomacy",
-      "Maritime Security"
+      "US-Iran Relations",
+      "Military Strategy",
+      "International Involvement"
     ],
     "next_events": [
       {
-        "title": "Satellite Surveillance and Defense Tech Demand",
-        "description": "The surge in demand for advanced satellite imaging driven by conflict risks in Iran highlights the militarization of space assets. Analysts should monitor defense tech procurement trends and commercial satellite deployments for early indicators of military buildup."
+        "title": "Shadow Tanker Fleet Legitimation",
+        "description": "Watch for shifts in maritime compliance as 'shadow tankers' previously used to evade sanctions on Iranian oil begin transitioning to legitimate operations. This shift could signal changing enforcement mechanisms, altered global shipping dynamics, and new economic leverage points for policymakers."
       },
       {
-        "title": "Saudi-Iran Diplomatic and Public Posturing",
-        "description": "Rare public sparring between top Saudi and Iranian officials underscores persistent regional tensions despite underlying diplomatic channels. Observers should track upcoming bilateral exchanges and rhetorical shifts for signs of escalating hostility or potential de-escalation."
+        "title": "US Congressional Budget and Shutdown Negotiations",
+        "description": "Monitor the inclusion of Iran-related provisions within the upcoming 'mega bill' as Congress weighs measures to avert a government shutdown. The legislative debate will reveal the depth of domestic political division and could constrain or expand executive funding for ongoing operations."
       },
       {
-        "title": "Maritime Security and Gulf Oil Transit",
-        "description": "Attacks on tankers near Fujairah present a direct threat to critical oil shipping lanes and global energy supplies. Intelligence teams must watch for increased naval patrols, asymmetric maritime tactics, and insurance rate spikes affecting the Strait of Hormuz and adjacent waters."
+        "title": "Sino-Iranian Aerospace Collaboration",
+        "description": "Track reports and intelligence regarding Chinese machinery installations at Iranian aerospace facilities linked to US-sanctioned firms. This activity highlights potential sanctions evasion networks and could prompt secondary economic penalties or diplomatic friction between Washington and Beijing."
       },
       {
-        "title": "Yemen Conflict and US-Iran Diplomacy Interplay",
-        "description": "The delicate balance between ongoing Saudi-Houthi fighting and nascent Iran-US diplomatic hopes will dictate broader Middle Eastern stability. Analysts should look for progress in diplomatic talks and shifts in proxy group activities that could derail peace initiatives."
+        "title": "US-Israel Strategic Friction on Iran Strikes",
+        "description": "Observe political rhetoric and back-channel communications between US officials and Israeli leadership regarding potential preemptive strikes. Accusations of manufacturing war indicate diverging threat perceptions and coalition politics that could severely impact joint military planning."
+      },
+      {
+        "title": "Calls for an Independent 9/11-Style Commission",
+        "description": "Follow Senate Democrats' push for an independent investigation into the handling of the Iran conflict. A bipartisan or high-profile probe could lead to retroactive accountability measures, public disclosures of strategic miscalculations, and increased oversight on executive war powers."
+      },
+      {
+        "title": "Commercial Satellite Imagery Demand Surge",
+        "description": "Keep an eye on defense tech startups and commercial satellite providers capitalizing on the heightened demand for reconnaissance data. Increased reliance on private space intelligence will likely shape battlefield transparency and influence intelligence-sharing between governments and private contractors."
+      },
+      {
+        "title": "US Military Strategy and Victory Definition",
+        "description": "Monitor internal Pentagon assessments and congressional briefings regarding the lack of a defined victory condition against Tehran. The ongoing debate between relying on economic pressure versus military objectives exposes strategic vulnerabilities that will dictate the long-term trajectory of the campaign."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-07T11:04:06.351831+00:00",
+  "last_watch_time": "2026-12-08T11:04:03.556140+00:00",
   "relevant_news": [
     {
-      "title": "UK Startup Reveals New Satellite Images as Iran War Boosts Need - Bloomberg",
+      "title": "How the Iran War Is Pushing ‘Shadow Tankers’ to Go Legit - WSJ",
+      "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3",
+      "source": "WSJ",
+      "domain": "wsj.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
+      "published": "Dec 08, 2026 · 00:01 BRT",
+      "pub_date": "2026-12-08",
+      "pub_ts": 1796698896,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "EXCLUSIVE: Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm, sources say - Reuters",
+      "url": "https://www.reuters.com/world/chinese-experts-installed-machinery-iranian-factory-run-by-us-sanctioned-2026-12-08/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 08, 2026 · 04:17 BRT",
+      "pub_date": "2026-12-08",
+      "pub_ts": 1796714225,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "US officials deny plans for strikes on Iran, accuse Netanyahu of attempting to 'manufacture war' - The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-917482",
+      "source": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
+      "published": "Dec 08, 2026 · 06:38 BRT",
+      "pub_date": "2026-12-08",
+      "pub_ts": 1796722735,
+      "summary": "The officials' comments follow accusations by Katz that the Eisenkot bloc is attempting to prevent potential joint US-Israel strikes on Iran over fears of losing support from Arab MKs.",
+      "tags": [
+        "Benjamin Netanyahu",
+        "Iran",
+        "Likud",
+        "United States",
+        "Israel Katz"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran war needs independent probe similar to 9/11 Commission, Senate Democrats say - The Washington Post",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/",
+      "source": "The Washington Post",
+      "domain": "washingtonpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
+      "published": "Dec 07, 2026 · 16:00 BRT",
+      "pub_date": "2026-12-07",
+      "pub_ts": 1796670000,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "UK Startup Reveals Satellite Images as Iran War Boosts Need - Bloomberg.com",
       "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-startup-reveals-new-satellite-images-as-iran-war-boosts-need",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "domain": "bloomberg.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
-      "published": "Dec 07, 2026 · 07:00 BRT",
+      "published": "Dec 07, 2026 · 13:22 BRT",
       "pub_date": "2026-12-07",
-      "pub_ts": 1796637600,
+      "pub_ts": 1796660554,
       "summary": "",
       "tags": [
         "extracted",
@@ -7315,48 +7405,31 @@
       "sentiment_success": false
     },
     {
-      "title": "Top Saudi and Iran Officials Spar in Rare Public Debate on War - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/top-saudi-and-iran-officials-spar-in-rare-public-debate-on-war",
-      "source": "Bloomberg",
-      "domain": "bloomberg.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
-      "published": "Dec 07, 2026 · 06:01 BRT",
-      "pub_date": "2026-12-07",
-      "pub_ts": 1796634082,
-      "summary": "",
+      "title": "US military struggles to define victory over Tehran - The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-917461",
+      "source": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
+      "published": "Dec 08, 2026 · 02:47 BRT",
+      "pub_date": "2026-12-08",
+      "pub_ts": 1796708868,
+      "summary": "US officials described a \"glaring lack of strategy\" in the war with Iran, as some administration officials continue to insist on the effectiveness of the economic pressure campaign, CNN reported.",
       "tags": [
-        "extracted",
-        "bloomberg.com"
+        "Iran",
+        "White House",
+        "Middle East",
+        "Donald Trump",
+        "US military"
       ],
       "sentiment": "neutral",
       "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Attacks on Tankers Near Fujairah a Threat to Oil Shuttling Trade - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/attacks-on-tankers-near-fujairah-a-threat-to-oil-shuttling-trade",
-      "source": "Bloomberg",
-      "domain": "bloomberg.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
-      "published": "Dec 07, 2026 · 01:57 BRT",
-      "pub_date": "2026-12-07",
-      "pub_ts": 1796619420,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "bloomberg.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
       "sentiment_success": false
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-07T11:04:06.761830+00:00",
-  "last_generated_date": "2026-12-07",
-  "last_generated_time": "2026-12-07T23:01:32.588277+00:00",
+  "last_relevant_time": "2026-12-08T11:04:03.898459+00:00",
+  "last_generated_date": "2026-12-08",
+  "last_generated_time": "2026-12-08T08:01:27.921778+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -10471,6 +10544,34 @@
     {
       "theme": "Jet Fuel",
       "articles": [
+        {
+          "title": "Global airline profits tumble on record jet fuel costs, IATA says - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUk1ndDVfM1hIa09YX3hxWm5EOXdzc1hkWW44dmFPNDl2MmJucXlNY0M3VHF0Qy0zNmVIZ1RvNXhrLUNjbUVnaTllV0xLNjl6TllWVnpPb19CcWppeW9reTJhTmRydFpsRDNBUzRoenBibG52Zzl3UkI3WFJpXzl0eFgxX2VxOV9JVHJDUEN1MTJhblZ5WVBVM2c5TFREcVNCMktxaU1rWjhESHg4ZkVKbERkUXp5eE96bXJhb2J5Z3V0Rk0?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 08, 2026 · 07:28 BRT",
+          "pub_date": "2026-12-08",
+          "pub_ts": 1796725682,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Airline Profit Set to Decline in 2027 on Record Jet-Fuel Bill - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemNBUmlBMXFFRUY4eFNScHlaNjNSYXBWd1ZfNC03dGh5dzgyOG9hNEFzeGpuV2xzb1hYRE5reVVrZG50MnF5Tkw5OWpaMHhISGhNQmtvVXpwSzBKTDRRRDlOSUZEeDRPM2NPR0p1bG9yeVlNcjhNTkdiMjMySnBUSllfUVA5NEpJa2llTGJEdGlaVHVQUnEwaHItYjI1RHpDRExXRUk5ZDQ5U0RYMC1Cb2p3?oc=5",
+          "source": "Bloomberg.com",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 08, 2026 · 05:45 BRT",
+          "pub_date": "2026-12-08",
+          "pub_ts": 1796719500,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Nigeria jet fuel export earnings more than double in Q3, stats office says - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcEExdUN2a1lmR3EwWHhkdkxIUDFxWTF4LU1LRFBZeGxMNjVjNUFMbmZGN3B4c2RqQWc1N3g4Vjdrc0NBSDRfMlhwVnVFc0JrUGkydEcwVWRablE4MW1IQ29vMzJ3Y1NXNVptdDFZZHhNb3hFNW03Z1UyRklJVm83YnZCUGptSVByc2VYUS1WdDNHcnhKNXJUVEFBaVBRbWVTLS00NHJSUnJ6a0xmd3NhZGJsbDBOZmt5UlpB?oc=5",

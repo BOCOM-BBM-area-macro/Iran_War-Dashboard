@@ -7534,6 +7534,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-09"
+    },
+    "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-09"
     }
   },
   "last_digest_success": true,
@@ -7695,7 +7705,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-09T11:04:21.180697+00:00",
   "last_generated_date": "2026-12-09",
-  "last_generated_time": "2026-12-09T18:02:00.270726+00:00",
+  "last_generated_time": "2026-12-09T19:01:49.897110+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -7710,6 +7720,20 @@
           "published": "Dec 09, 2026 · 12:30 BRT",
           "pub_date": "2026-12-09",
           "pub_ts": 1796830200,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 09, 2026 · 09:04 BRT",
+          "pub_date": "2026-12-09",
+          "pub_ts": 1796817882,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",

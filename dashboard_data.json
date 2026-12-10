@@ -7637,128 +7637,45 @@
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-09T11:04:17.473316+00:00",
+  "last_digest_time": "2026-12-10T11:03:11.832488+00:00",
   "digest": {
-    "digest": "The ongoing US-Iran conflict is characterized by continued attacks in the Strait of Hormuz, with Washington considering further strikes against Iran. Iran's government offices and businesses have been shut down to conserve fuel due to war-related energy supply strains. Internally, US political developments are impacting the conflict, with Democrats seeking to halt funding for the war and House Republicans omitting war limits from a stopgap measure. Benjamin Netanyahu's government is accused by US officials of attempting to 'manufacture war' with Iran, potentially influenced by internal political considerations regarding support from Arab MKs. Israel remains on high alert due to potential escalation with Iran, exacerbated by US budget disputes that threaten defense preparedness and military aid. The US-Iran military assistance agreement, valued at $38 billion over ten years, is scheduled to expire at the end of fiscal year 2028, with discussions about its potential termination already underway. Airlines have significantly increased flight distances and durations to avoid Middle East airspace during the conflict, though these deviations have narrowed over time. Iraqi leader Zaidi has agreed to allow Iran-backed militias to remain in place for the time being, indicating a complex regional diplomatic landscape. Separately, the US Navy reported a significant number of suicides and attempts across its aircraft carrier groups over a nine-month period.",
+    "digest": "Recent developments indicate a significant impact of the Iran war on global operations, with airspace restrictions forcing airlines to fly an additional 73.3 million kilometers, according to IATA. This disruption highlights the extensive logistical and economic fallout from the conflict. Commentary suggests that the ongoing war risks fracturing the oil pact between Saudi Arabia and Russia, underscoring the potential for broader geopolitical realignments and economic instability. Discussions among US Democrats regarding ending the Iran war have resurfaced, raising questions about potential shifts in policy and international engagement. The broader context of escalating global tensions is also being examined, with concerns that the current geopolitical climate may bring the world closer to a wider conflict. These events collectively point to a complex and evolving situation with far-reaching consequences for international relations and the global economy.",
     "top_themes": [
-      "US-Iran Conflict Dynamics",
-      "Israeli Political Landscape and Iran",
-      "US Budgetary Impact on Defense Preparedness",
-      "Regional Airspace Security and Logistics"
+      "Iran War Impact",
+      "Geopolitical Ramifications",
+      "Economic Consequences"
     ],
     "next_events": [
       {
-        "title": "US Government Shutdown and Budget Battle",
-        "description": "Analysts must closely monitor the impending December 11 deadline for the federal budget and potential government shutdown. The outcome of this dispute between President Trump and Congress directly impacts the Department of Defense's $1.5 trillion budget request, US troop deployments globally, and critical defense assistance for Israel."
+        "title": "US Political Shift and War Powers",
+        "description": "With US Democrats vowing to end the conflict, analysts should monitor upcoming legislative battles and executive policy shifts regarding military engagement. Watch for congressional votes on war powers and rhetoric from key political figures regarding troop deployments or diplomatic exits."
       },
       {
-        "title": "Strait of Hormuz Naval Confrontations",
-        "description": "Observers need to track ongoing skirmishes and blockades in the Strait of Hormuz as Iran continues to challenge US naval presence and energy supplies are strained. Tehran's actions are prompting weighed US military strikes and severely impacting regional stability and maritime logistics."
+        "title": "OPEC+ Stability and Saudi-Russia Relations",
+        "description": "The ongoing conflict threatens to fracture the critical oil pact between Saudi Arabia and Russia as market pressures and supply disruptions mount. Observers should track upcoming OPEC+ meetings and shifts in production quotas or bilateral energy agreements."
       },
       {
-        "title": "Congressional Shift and Iran War Funding Legislation",
-        "description": "The shifting balance of power in Washington, including upcoming changes in Congress on January 3, requires careful tracking. Democrats pushing to halt funding for the Iran war and House GOP legislative maneuvering will shape Washington's military room to maneuver."
+        "title": "Global Escalation and Wider Conflict Potential",
+        "description": "Heightened tensions raise serious concerns about the trajectory of the conflict potentially cascading into a broader global confrontation. Intelligence professionals should look for proxy retaliations, allied military mobilizations, and diplomatic breakdowns between major global powers."
       },
       {
-        "title": "Israeli Leadership Transitions and Defense Preparedness",
-        "description": "Intelligence analysts should evaluate how potential shifts in Israeli leadership will impact military strategies regarding Iran, amid accusations of manufactured conflict and internal political friction. Additionally, Israel's ability to replenish missile interceptor stockpiles under changing US military aid policies remains a crucial vulnerability."
+        "title": "Aviation Sector Strain and Route Adaptations",
+        "description": "Severe airspace curbs resulting from the war have forced commercial airlines to accumulate millions of excess kilometers in detours, severely impacting operating costs. Track IATA updates, airline financial reports, and regional airspace reopening or closure announcements."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-09T11:04:20.760566+00:00",
+  "last_watch_time": "2026-12-10T11:03:13.448474+00:00",
   "relevant_news": [
     {
-      "title": "Iran shuts government offices, businesses to conserve fuel as war strains energy supplies - The Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog_entry/iran-shuts-government-offices-businesses-to-conserve-fuel-as-war-strains-energy-supplies/",
-      "source": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=timesofisrael.com",
-      "published": "Dec 09, 2026 · 04:57 BRT",
-      "pub_date": "2026-12-09",
-      "pub_ts": 1796803049,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "timesofisrael.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "US-Iran war not over, experts say, as Hormuz attacks continue - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-917523",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 08, 2026 · 12:42 BRT",
-      "pub_date": "2026-12-08",
-      "pub_ts": 1796744542,
-      "summary": "Washington weighs further strikes against Iran as Tehran challenges the US blockade, Israel prepares for a new government, and Congress changes hands on January 3.",
-      "tags": [
-        "Benjamin Netanyahu",
-        "Iran",
-        "Tehran",
-        "Gadi Eisenkot",
-        "Donald Trump"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "sentiment_success": false
-    },
-    {
-      "title": "Benjamin Netanyahu attempting to 'manufacture war' with Iran, US officials say - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-917482",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 08, 2026 · 13:20 BRT",
-      "pub_date": "2026-12-08",
-      "pub_ts": 1796746849,
-      "summary": "The officials' comments follow accusations by Katz that the Eisenkot bloc is attempting to prevent potential joint US-Israel strikes on Iran over fears of losing support from Arab MKs.",
-      "tags": [
-        "Benjamin Netanyahu",
-        "Iran",
-        "Likud",
-        "United States",
-        "Israel Katz"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "sentiment_success": false
-    },
-    {
-      "title": "Airlines flew an extra 73.3 million km to avoid Middle East airspace during Iran war, IATA says - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-917574",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 09, 2026 · 02:48 BRT",
-      "pub_date": "2026-12-09",
-      "pub_ts": 1796795285,
-      "summary": "Flights studied averaged 461 km farther and 22 minutes longer in the air than their monthly benchmarks in March, though by October those gaps had narrowed to 19 km and 6 minutes.",
-      "tags": [
-        "Iran",
-        "iran air defense",
-        "Middle East",
-        "drone",
-        "missiles"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "sentiment_success": false
-    },
-    {
-      "title": "What Israel's new leadership could mean for the Iran war - Reuters",
-      "url": "https://www.reuters.com/video/watch/idRW399308122026RP1/",
+      "title": "US Democrats vowed to end the Iran war. Is now their time? - Reuters",
+      "url": "https://www.reuters.com/legal/transactional/us-democrats-vowed-end-iran-war-is-now-their-time-2026-12-09/",
       "source": "Reuters",
       "domain": "reuters.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 08, 2026 · 10:30 BRT",
-      "pub_date": "2026-12-08",
-      "pub_ts": 1796736632,
+      "published": "Dec 09, 2026 · 21:55 BRT",
+      "pub_date": "2026-12-09",
+      "pub_ts": 1796864132,
       "summary": "",
       "tags": [
         "extracted",
@@ -7770,32 +7687,67 @@
       "sentiment_success": false
     },
     {
-      "title": "Israel on alert over Iran as US budget crisis threatens defense preparedness - The Jerusalem Post",
-      "url": "https://www.jpost.com/israel-news/defense-news/article-917573",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 09, 2026 · 04:38 BRT",
-      "pub_date": "2026-12-09",
-      "pub_ts": 1796801923,
-      "summary": "The existing US-Israel military assistance agreement, signed in 2016, provides for $38 billion in military aid over a 10-year period and is scheduled to expire at the end of fiscal year 2028.",
+      "title": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact - Reuters",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/iran-war-risks-fracturing-saudi-russia-oil-pact-2026-12-10/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 10, 2026 · 04:08 BRT",
+      "pub_date": "2026-12-10",
+      "pub_ts": 1796886514,
+      "summary": "",
       "tags": [
-        "Iran",
-        "United States",
-        "israel defense news",
-        "Middle East",
-        "Donald Trump"
+        "extracted",
+        "reuters.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
-      "full_text": "Israel\non\nalert\nover\nIran\nas\nUS\nbudget\ncrisis\nthreatens\ndefense\npreparedness\n|\nThe\nJerusalem\nPost\nIsrael\non\nhigh\nalert\nover\nIran\nas\nTrump’s\nbudget\nbattle\nwith\nCongress\nraises\nmilitary\nconcerns\nThe\nexisting\nUS-Israel\nmilitary\nassistance\nagreement,\nsigned\nin\n2016,\nprovides\nfor\n$38\nbillion\nin\nmilitary\naid\nover\na\n10-year\nperiod\nand\nis\nscheduled\nto\nexpire\nat\nthe\nend\nof\nfiscal\nyear\n2028.\nFollow\nus\non\nGoogle\nIsrael's\nIron\nDome\nanti-missile\nsystem\nintercepts\nrockets\nlaunched\nfrom\nthe\nGaza\nStrip,\nas\nseen\nfrom\nthe\ncity\nof\nAshkelon,\nIsrael,\nOctober\n9,\n2023.\n(\nphoto\ncredit\n:\nREUTERS/AMIR\nCOHEN\n)\nBy\nAMIR\nBOHBOT\nDECEMBER\n9,\n2026\n07:21\nUpdated\n:\nDECEMBER\n9,\n2026\n09:38\nIsrael's\ndefense\nestablishment\nwas\non\nheightened\nalert\non\nTuesday\namid\nconcerns\nover\na\npossible\nescalation\nwith\nIran,\nclosely\nmonitoring\ndevelopments\nbetween\nthe\nUS\nmilitary\nand\nIran\nin\nthe\nStrait\nof\nHormuz\n,\nas\nwell\nas\nthe\nunfolding\nbudget\ndispute\nbetween\nUS\nPresident\nDonald\nTrump\nand\nCongress.\nIsrael's\nintelligence\ncommunity\nis\nalso\nmonitoring\ndevelopments\nin\nTehran\nand\nelsewhere\nin\nthe\nMiddle\nEast,\nmaintaining\nheightened\nvigilance\nover\nthe\npotential\nfor\na\ndeterioration\nin\nthe\nsecurity\nsituation\nwith\nIran.\nOn\nMonday,\nTrump\nlashed\nout\nat\nCongress\non\nhis\nTruth\nSocial\nplatform\nahead\nof\nthe\ndeadline\nfor\napproving\nthe\nfederal\nbudget,\nthreatening\nthat\na\ngovernment\nshutdown\nwould\nlead\nto\nthe\nwithdrawal\nof\nUS\ntroops\nfrom\nvarious\nregions\naround\nthe\nworld\nand\nthe\nsuspension\nof\nforeign\naid.\nTrump\nclaimed\nthat\na\ngovernment\nshutdown\non\nDecember\n11\nwould\nforce\nthe\nUS\nto\nwithdraw\ntroops\nfrom\nAsia,\nEurope,\nand\nUkraine.\nThe\nUS\npresident\nalso\nsharply\ncriticized\ncongressional\nopposition\nto\nthe\nDefense\nDepartment's\n$1.5\ntrillion\nbudget\nrequest\nfor\n2027.\nThe\nUS\nbudget\nnegotiations\nalso\nhave\ndirect\nimplications\nfor\nthe\nconfrontation\nwith\nIran.\nWith\nthe\nnew\nCongress\nset\nto\nbe\nsworn\nin\nin\nJanuary,\nWashington's\nmilitary\nroom\nto\nmaneuver\ncould\nnarrow,\npotentially\ninfluencing\nIran's\nstrategic\ncalculations\nand\nits\nnegotiating\npositions.\nIranian-made\nZolfaghar\nmissiles\nare\ndisplayed\nat\nAzadi\nSquare\nin\nTehran\non\nAugust\n2,\n2026.\n(credit:\nATTA\nKENARE\n/\nAFP\nvia\nGetty\nImages)\nIsrael\nassesses\nimplications\nfor\nreplenishing\nmissile\ninterceptor\nstockpiles\nFollowing\nreports\non\nMonday\nregarding\nthe\nsuspension\nof\nfunding\nfor\nIsrael's\ndelegation\nin\nNew\nYork,\nthe\nDefense\nMinistry\nand\nthe\nIDF\nare\nexamining\nthe\nimplications\nfor\ncontinued\nmilitary\npreparedness\nagainst\nIran,\nparticularly\nin\nthe\nareas\nof\nair\ndefense\nand\nreplenishing\nmissile\ninterceptor\nstockpiles\n,\nas\nwell\nas\nfinancing\nand\nprocuring\nweapons\nsystems\nand\nother\ncritical\nequipment.\nThis\ncomes\nagainst\nthe\nbackdrop\nof\nTrump's\nannouncement\nin\nNovember\nthat\nhe\nintended\nto\ndiscontinue\ndirect\nannual\nUS\nmilitary\nassistance\nto\nIsrael\nbeginning\nin\n2027.\nLast\nmonth,\nTrump\nrevealed\nthat\nhe\nhad\nheld\ndiscussions\nwith\nPrime\nMinister\nBenjamin\nNetanyahu\nover\na\nfour-month\nperiod\nregarding\nthe\ntermination\nof\nUS\nmilitary\naid\nto\nIsrael\n.\nAccording\nto\nTrump,\nIsrael\nis\nnow\ncapable\nof\nfinancing\nits\nown\ndefense\nneeds,\nand\nNetanyahu\ndid\nnot\nexpress\nsignificant\nopposition\nto\nthe\nmove.\nTrump\nclarified\nthat\nIsrael\nwould\nstill\nbe\nable\nto\npurchase\nweapons\nfrom\nthe\nUS\nafter\nfinancial\nassistance\nended.\nHowever,\nat\nthe\ntime,\nthe\npresident\ndid\nnot\nelaborate\non\nhow\nthe\nmove\nwould\nbe\nimplemented\nor\nspecify\nexactly\nwhen\nthe\ntransfer\nof\nfunds\nwould\ncease.\nThe\nexisting\nUS-Israel\nmilitary\nassistance\nagreement,\nsigned\nin\n2016,\nprovides\nfor\n$38\nbillion\nin\nmilitary\naid\nover\na\n10-year\nperiod\nand\nis\nscheduled\nto\nexpire\nat\nthe\nend\nof\nfiscal\nyear\n2028.\nTrump\nfaces\nshifting\nbalance\nof\npower\nin\nCongress\nMeanwhile,\nfollowing\nthe\nRepublicans'\ndefeat\nin\nthe\ncongressional\nmidterm\nelections,\nTrump\ndeclared\nhimself\nthe\n\"veto\npresident,\"\nsignaling\nhis\nintention\nto\nblock\nDemocratic\nlegislative\ninitiatives.\nThe\nshifting\nbalance\nof\npower\nin\nWashington\ncould\nmake\nit\nmore\ndifficult\nfor\nthe\npresident\nto\nadvance\nhis\npolicies\nduring\nthe\nremaining\ntwo\nyears\nof\nhis\nterm,\nas\ntensions\nwith\nIran\npersist.\nSee\nmore\non\nIran\n|\nUnited\nStates\n|\nisrael\ndefense\nnews\n|\nMiddle\nEast\n|\nDonald\nTrump\nFollow\nus\non\nGoogle",
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Is World War III Closer Than We Think? - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
+      "published": "Dec 09, 2026 · 17:56 BRT",
+      "pub_date": "2026-12-09",
+      "pub_ts": 1796849783,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/iran-war-airspace-curbs-forced-airlines-fly-extra-733-million-kilometers-iata-2026-12-09/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 09, 2026 · 01:47 BRT",
+      "pub_date": "2026-12-09",
+      "pub_ts": 1796791668,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
       "sentiment_success": false
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-09T11:04:21.180697+00:00",
-  "last_generated_date": "2026-12-09",
-  "last_generated_time": "2026-12-09T23:01:44.618343+00:00",
+  "last_relevant_time": "2026-12-10T11:03:13.887226+00:00",
+  "last_generated_date": "2026-12-10",
+  "last_generated_time": "2026-12-10T08:01:43.975941+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

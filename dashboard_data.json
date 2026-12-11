@@ -7759,7 +7759,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-10"
+      "pub_date": "2026-12-11"
     },
     "https://www.timesofisrael.com/us-house-demands-end-to-iran-war-in-fresh-symbolic-rebuke-to-trump/amp/": {
       "summary": "",
@@ -7839,6 +7839,16 @@
       "tags": [
         "extracted",
         "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-11"
+    },
+    "https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "axios.com"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
@@ -7994,7 +8004,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-11T11:05:23.574699+00:00",
   "last_generated_date": "2026-12-11",
-  "last_generated_time": "2026-12-11T17:01:56.004341+00:00",
+  "last_generated_time": "2026-12-11T18:01:55.324878+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

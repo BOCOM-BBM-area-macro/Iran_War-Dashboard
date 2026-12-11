@@ -6832,7 +6832,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-05"
+      "pub_date": "2026-12-04"
     },
     "https://www.jpost.com/middle-east/iran-news/article-917145": {
       "summary": "The meeting marked another reported effort by Vance to establish a potential diplomatic off-ramp with Iran, following his involvement in previous attempts to restart negotiations.",
@@ -7717,6 +7717,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-10"
+    },
+    "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-10"
     }
   },
   "last_digest_success": true,
@@ -7830,7 +7840,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-10T11:03:13.887226+00:00",
   "last_generated_date": "2026-12-10",
-  "last_generated_time": "2026-12-10T20:01:51.166280+00:00",
+  "last_generated_time": "2026-12-10T21:01:54.080716+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

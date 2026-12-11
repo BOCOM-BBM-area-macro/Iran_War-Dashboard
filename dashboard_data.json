@@ -7727,6 +7727,29 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-10"
+    },
+    "https://www.timesofisrael.com/liveblog_entry/us-house-demands-end-to-iran-war-in-fresh-symbolic-rebuke-to-trump/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-10"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-917702": {
+      "summary": "In an email sent 13 days before the war, revealed on Thursday, Cooper warned that Iran could emerge from the conflict with a more radical regime.",
+      "tags": [
+        "Iran",
+        "Middle East",
+        "Donald Trump",
+        "Bradley Cooper",
+        "CENTCOM"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-10"
     }
   },
   "last_digest_success": true,
@@ -7840,7 +7863,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-10T11:03:13.887226+00:00",
   "last_generated_date": "2026-12-10",
-  "last_generated_time": "2026-12-10T21:01:54.080716+00:00",
+  "last_generated_time": "2026-12-10T22:01:56.314561+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

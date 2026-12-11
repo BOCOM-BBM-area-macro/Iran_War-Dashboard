@@ -7770,6 +7770,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-11"
+    },
+    "https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-11"
     }
   },
   "last_digest_success": true,
@@ -7889,6 +7899,20 @@
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 11, 2026 · 01:07 BRT",
+          "pub_date": "2026-12-11",
+          "pub_ts": 1796962035,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "IDF operations officers discuss third Iran war, future threats against Israel - The Jerusalem Post",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zQTRPLXhiVDJ1Vm9EOXJXUGg0dW9JRzVXcmstWXRkSVd4WndXeWVrcXZTRXB4NTJkLVhjV2h6R3lldUd0ZkZjWmVvT0VKaWRhU2VPVFBZSGgtaEhBTzVnUERISjhxUk05MkhLM1Zn?oc=5",

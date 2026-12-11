@@ -7750,6 +7750,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-10"
+    },
+    "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-10"
     }
   },
   "last_digest_success": true,
@@ -7863,7 +7873,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-10T11:03:13.887226+00:00",
   "last_generated_date": "2026-12-10",
-  "last_generated_time": "2026-12-10T22:01:56.314561+00:00",
+  "last_generated_time": "2026-12-10T23:01:50.507915+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -11487,6 +11497,20 @@
     {
       "theme": "Fertilizers/food",
       "articles": [
+        {
+          "title": "Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHBOX3B6cnlQX0gtU2JDX0pkS0diWFZURmR1V0t2QmMxYXJhV09Sc3FHVXBqSnZtR0QwdVRCQ1hBeU8yeHlOVkdwM0lfNS01Ny1MTWNheHQwbF8yZXg3al8zUW1lc1puclhMdzNoYk5wSU1feGV4NDdrV2JlamZFdGxPQW5WdDhDcFhwYW5CX210VjNwYWlJ?oc=5",
+          "source": "The New York Times",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 10, 2026 · 20:14 BRT",
+          "pub_date": "2026-12-10",
+          "pub_ts": 1796944497,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Top fertilizer makers face antitrust allegations from Missouri - Reuters",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmdReEt0MjBfcy0zbk5xQ0lpLTZiR18wN2F3dzJTUkltZWMyS29uNGFKUEdjNkRwTVp4SmNVb01McVRacDhTTzJCZXd0WmZPLVQwZkpEcDBMaHVLcndiWk5TSVdlaGl4d19MeW9RajhwWFVmZEJzNXlybGtYY1YyakFwUlZvLUoxdkl6UXpZc0t0cVdQa0Fod0NPcDFoQjdiRXFrQ3ZzTFFOUXpZUnkw?oc=5",

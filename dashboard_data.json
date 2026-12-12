@@ -7603,7 +7603,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-11"
+      "pub_date": "2026-12-12"
     },
     "https://www.bloomberg.com/opinion/articles/2026-12-10/iran-can-t-stop-the-oil-in-hormuz-without-an-all-out-war": {
       "summary": "",
@@ -7882,6 +7882,19 @@
       "tags": [
         "extracted",
         "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-11"
+    },
+    "https://www.jpost.com/opinion/article-917806": {
+      "summary": "Trump's economic pressure is hitting Iran's oil revenues, weakening its ability to finance terrorism and exposing the regime's growing vulnerabilities.",
+      "tags": [
+        "Hezbollah",
+        "Iran",
+        "Tehran",
+        "economy",
+        "president"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,

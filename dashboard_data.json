@@ -7759,7 +7759,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-11"
+      "pub_date": "2026-12-10"
     },
     "https://www.timesofisrael.com/us-house-demands-end-to-iran-war-in-fresh-symbolic-rebuke-to-trump/amp/": {
       "summary": "",
@@ -7852,7 +7852,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-12"
+      "pub_date": "2026-12-11"
     },
     "https://www.jpost.com/middle-east/iran-news/article-917893": {
       "summary": "“The 12-day war was a success, militarily...the rest has been a waste of time and a mistake,” Grossi said.",
@@ -7935,6 +7935,36 @@
       "tags": [
         "extracted",
         "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-12"
+    },
+    "https://www.washingtonpost.com/politics/2026/12/12/democrats-split-over-decision-pass-spending-bill-without-limits-iran-war/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-12"
+    },
+    "https://www.reuters.com/world/middle-east/houthi-run-media-says-55-killed-saudi-strikes-yemens-saada-2026-12-12/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-12"
+    },
+    "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
@@ -8073,7 +8103,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-12T11:04:11.144052+00:00",
   "last_generated_date": "2026-12-12",
-  "last_generated_time": "2026-12-12T19:01:53.110289+00:00",
+  "last_generated_time": "2026-12-12T20:01:52.062217+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -8270,6 +8300,20 @@
           "published": "Dec 08, 2026 · 17:54 BRT",
           "pub_date": "2026-12-08",
           "pub_ts": 1796763269,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Iran Will Soon Be Unable to Sell Any Oil Because of Blockade, U.S. Officials Say - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbUYtV0N5YXlwblJKNUhBM3BvOXBpTVZFSlBZT2wtZGRPcUlQN0k4RVF4X2lLRzNwSnhBcDFqZng0a0g0UXdlcnhFTENqRVhrcWVHSl8zbktHSERDZHc3YUxkLTFlaVV1Qlh4SmhRYjRMS0tJbGZDQUpPcFkxa3ZRNjlSVXIyVHFfV0s1MmpYdDFBekFNYlNId053bkdnYnFGZG1IdjFKNzIydzBTcmNoMEhVbE1nUmpXaE1ZYVBMcy1HeUU?oc=5",
+          "source": "WSJ",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 08, 2026 · 12:30 BRT",
+          "pub_date": "2026-12-08",
+          "pub_ts": 1796743800,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",

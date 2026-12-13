@@ -7999,39 +7999,72 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-11"
+    },
+    "https://www.timesofisrael.com/liveblog_entry/authorities-cut-gas-supply-to-irans-largest-shopping-mall-amid-shortages/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-13"
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-12T11:04:09.264573+00:00",
+  "last_digest_time": "2026-12-13T11:05:31.732537+00:00",
   "digest": {
-    "digest": "Recent reports indicate a severe impact of economic pressures on Iran's health system, with the nation rejecting U.S. humanitarian aid offers amidst a worsening health crisis. Concurrently, Iran is experiencing internal challenges, including gas shortages leading to service shutdowns. In the United States, legislative bodies are addressing the potential for conflict, with the Senate passing a bill to avert a government shutdown, which indirectly delays a vote on Iran war measures. The House of Representatives has also issued a symbolic rebuke demanding an end to any potential Iran war. Regional tensions remain high, evidenced by a reported increase in casualties from an Iranian drone attack on a U.S. base in Kuwait, though U.S. military leadership maintains that decisions leading up to the attack were correct. The potential for conflict also raises questions about a new global energy order. U.S.-Israel relations are noted to be shaped by Israeli pushes for war with Iran.",
+    "digest": "Recent developments indicate a complex interplay of domestic political considerations and potential geopolitical shifts related to Iran. In the United States, legislative actions reveal divisions among Democrats regarding spending bills and their implications for potential military engagement with Iran. Concurrently, discussions surrounding the economic impact of potential conflict highlight the possibility of a significant restructuring of the global energy market. International diplomatic efforts appear to be focused on economic pressure, with one report suggesting a strategy of blockade aimed at compelling Iran to alter its behavior, though allied skepticism exists regarding its efficacy. Domestically, Iran faces internal challenges, including reported shortages leading to measures like gas supply cuts to major commercial centers. Furthermore, internal religious and political discourse within Iran continues, with the Supreme Leader rejecting calls to assume a broader religious authority. These events collectively point to a volatile situation characterized by internal pressures, international strategic maneuvering, and potential global economic repercussions.",
     "top_themes": [
-      "Iran's Health Crisis and Sanctions",
-      "US Congressional Actions on Iran",
-      "Regional Security and Energy Implications"
+      "Geopolitical Tensions",
+      "Energy Markets",
+      "Domestic Politics"
     ],
     "next_events": [
       {
-        "title": "Escalation of Domestic Economic and Health Crises in Iran",
-        "description": "The combination of severe economic sanctions, gas shortages, flu outbreaks, and government-mandated shutdowns highlights the vulnerability of Iran's internal infrastructure. Analysts should watch for potential civil unrest, further government crackdowns, or shifts in Tehran's willingness to accept international humanitarian aid."
+        "title": "US Congressional Divisions Over Iran War Funding",
+        "description": "Democrats are increasingly split regarding the passage of spending bills that lack explicit restrictions on potential military action against Iran. Analysts should monitor upcoming legislative votes and intra-party debates in Congress to gauge the executive branch's unchecked authority to wage or escalate conflict."
       },
       {
-        "title": "US Legislative Battles and Executive Oversight on Iran Policy",
-        "description": "Congressional actions, including Senate funding bills and symbolic House rebukes regarding the Iran conflict, indicate growing legislative friction over war powers. Observers should monitor upcoming congressional votes, debates on military authorizations, and how political pressure impacts the administration's strategic decisions."
+        "title": "Shifts in Global Energy Markets and Alliances",
+        "description": "The prospect of an Iran-related conflict threatens to completely reshape the global energy order. Observers should track oil price volatility, supply chain realignments, and how major energy importers adjust their diplomatic and economic positioning."
       },
       {
-        "title": "Direct Military Retaliation and Regional Force Protection",
-        "description": "Following reported casualties from an Iranian drone attack on a US base in Kuwait, military posture and force protection measures in the region are under intense scrutiny. Analysts must track US military responses, potential proxy escalations, and the posture of Israeli leadership regarding further engagements."
+        "title": "Impact of US Blockade Strategy and Ally Skepticism",
+        "description": "The Trump administration is betting that a stringent blockade will force Tehran to capitulate, though international allies remain deeply skeptical. Key metrics to watch include the economic degradation inside Iran, compliance levels from secondary nations, and pushback or divergence from traditional Western allies."
       },
       {
-        "title": "Shifts in Global Energy Markets and Geopolitical Alliances",
-        "description": "The ongoing conflict and domestic energy constraints within Iran threaten to disrupt global supply chains and usher in a new energy world order. Watch for fluctuations in oil markets, strategic realignments among major energy consumers, and policy responses from key international stakeholders."
+        "title": "Internal Iranian Leadership and Succession Dynamics",
+        "description": "Supreme Leader Ayatollah Ali Khamenei has formally rejected calls to act as the top Shi'ite Muslim authority, highlighting ongoing domestic and religious power struggles. Analysts should closely monitor clerical politics in Qom and shifts within the Iranian regime's inner circle that could affect internal stability and war-readiness."
+      },
+      {
+        "title": "Domestic Energy Shortages and Civil Unrest in Iran",
+        "description": "Authorities have begun cutting gas supplies to major commercial centers like Iran's largest shopping mall amid severe domestic shortages. Watch for worsening resource scarcity, public protests, and how the regime manages internal dissent while simultaneously preparing for external conflict."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-12T11:04:10.798264+00:00",
+  "last_watch_time": "2026-12-13T11:05:33.596822+00:00",
   "relevant_news": [
+    {
+      "title": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
+      "url": "https://www.washingtonpost.com/politics/2026/12/12/democrats-split-over-decision-pass-spending-bill-without-limits-iran-war/",
+      "source": "The Washington Post",
+      "domain": "washingtonpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
+      "published": "Dec 13, 2026 · 04:15 BRT",
+      "pub_date": "2026-12-13",
+      "pub_ts": 1797146100,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
     {
       "title": "Iran War Could Usher in a New Energy World Order - The New York Times",
       "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
@@ -8052,14 +8085,14 @@
       "sentiment_success": false
     },
     {
-      "title": "Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-12/senate-passes-bill-to-avert-shutdown-delaying-fight-on-iran-war",
-      "source": "Bloomberg",
+      "title": "Trump Bets Blockade Will Make Iran Buckle But Allies Skeptical - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/trump-bets-blockade-will-make-iran-buckle-but-allies-skeptical",
+      "source": "Bloomberg.com",
       "domain": "bloomberg.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
-      "published": "Dec 11, 2026 · 22:58 BRT",
-      "pub_date": "2026-12-11",
-      "pub_ts": 1797040680,
+      "published": "Dec 12, 2026 · 12:20 BRT",
+      "pub_date": "2026-12-12",
+      "pub_ts": 1797088836,
       "summary": "",
       "tags": [
         "extracted",
@@ -8071,33 +8104,14 @@
       "sentiment_success": false
     },
     {
-      "title": "Video: How Netanyahu’s Push for War With Iran Has Shaped U.S.-Israel Relations - The New York Times",
-      "url": "https://www.nytimes.com/video/us/100000011338822/how-netanyahus-push-for-war-with-iran-has-shaped-us-israel-relations.html",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 11, 2026 · 22:23 BRT",
-      "pub_date": "2026-12-11",
-      "pub_ts": 1797038626,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "US House demands end to Iran war in fresh, symbolic rebuke to Trump - The Times of Israel",
-      "url": "https://www.timesofisrael.com/us-house-demands-end-to-iran-war-in-fresh-symbolic-rebuke-to-trump/",
+      "title": "Authorities cut gas supply to Iran’s largest shopping mall amid shortages - The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/authorities-cut-gas-supply-to-irans-largest-shopping-mall-amid-shortages/",
       "source": "The Times of Israel",
       "domain": "timesofisrael.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=timesofisrael.com",
-      "published": "Dec 11, 2026 · 01:56 BRT",
-      "pub_date": "2026-12-11",
-      "pub_ts": 1796965002,
+      "published": "Dec 13, 2026 · 06:40 BRT",
+      "pub_date": "2026-12-13",
+      "pub_ts": 1797154838,
       "summary": "",
       "tags": [
         "extracted",
@@ -8107,33 +8121,12 @@
       "_rank": 0,
       "full_text": "",
       "sentiment_success": false
-    },
-    {
-      "title": "Casualty count increases from Iran's drone attack on US base in Kuwait that killed six - report - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/article-917875",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 11, 2026 · 12:46 BRT",
-      "pub_date": "2026-12-11",
-      "pub_ts": 1797003993,
-      "summary": "On Thursday, US Army Lt.-Gen. Patrick Frank testified before the Senate that the American military made the correct decisions leading up to the Iranian attack on the base, CBS reported.",
-      "tags": [
-        "Iran",
-        "United States",
-        "soldiers",
-        "Middle East",
-        "US military"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "sentiment_success": false
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-12T11:04:11.144052+00:00",
-  "last_generated_date": "2026-12-12",
-  "last_generated_time": "2026-12-12T23:01:49.710797+00:00",
+  "last_relevant_time": "2026-12-13T11:05:52.706233+00:00",
+  "last_generated_date": "2026-12-13",
+  "last_generated_time": "2026-12-13T08:01:59.173143+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

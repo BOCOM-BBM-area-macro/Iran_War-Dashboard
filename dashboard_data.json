@@ -8192,6 +8192,26 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-14"
+    },
+    "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-14"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-14/iran-targets-us-center-at-kuwait-base-for-aiding-oil-smuggling": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-14"
     }
   },
   "last_digest_success": true,
@@ -8343,7 +8363,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-14T11:07:08.788096+00:00",
   "last_generated_date": "2026-12-14",
-  "last_generated_time": "2026-12-14T10:01:31.580602+00:00",
+  "last_generated_time": "2026-12-14T11:01:28.697054+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -12228,6 +12248,20 @@
           "published": "Dec 10, 2026 · 20:14 BRT",
           "pub_date": "2026-12-10",
           "pub_ts": 1796944497,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "House Passes Measure to Limit Trump’s Power to Continue War With Iran - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU0ladWdtRUhmNHBRdGNON0tmVENxWXJYeTdmb2VmSVYwazBWSXcwQUxrZUZueHc1enNuMy1BS1pQY2NKeXdsYnBsWU5HSldtaGYtSU5vc0RrZUtyUmI2STV5OTlOUThvb3RDQzlkaG9oem9mRWw1aTY1RUN6M0VMZlM2UVJ6UQ?oc=5",
+          "source": "The New York Times",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 10, 2026 · 19:56 BRT",
+          "pub_date": "2026-12-10",
+          "pub_ts": 1796943362,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",

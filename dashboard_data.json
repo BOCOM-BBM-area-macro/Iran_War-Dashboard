@@ -8159,6 +8159,39 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-14"
+    },
+    "https://www.jpost.com/israel-news/defense-news/article-918121": {
+      "summary": "The IDF kicked off a five-day conference on Monday to analyze key strategic decisions and operational lessons from October 8, 2023, through September 2026, covering Gaza, Lebanon, and Iran.",
+      "tags": [
+        "Gaza",
+        "Hezbollah",
+        "IDF",
+        "Lebanon",
+        "IDF Israel"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-14"
+    },
+    "https://www.washingtonpost.com/opinions/2026/12/14/adm-brad-cooper-cant-escape-blame-iran-fiasco/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-14"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-14/iran-courts-pro-russia-african-states-to-counter-us-isolation": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-14"
     }
   },
   "last_digest_success": true,
@@ -8310,7 +8343,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-14T11:07:08.788096+00:00",
   "last_generated_date": "2026-12-14",
-  "last_generated_time": "2026-12-14T09:01:58.799996+00:00",
+  "last_generated_time": "2026-12-14T10:01:31.580602+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -12159,6 +12192,20 @@
       "theme": "Fertilizers/food",
       "articles": [
         {
+          "title": "Iran Courts Pro-Russia African States to Counter US Isolation - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa29KNzdlX1UzU0s5Z2R2dTFWeV9HOElMeWszckNTUnJtUmhwQ2JPVGJnVW41WjZyM2hCS3BoYnNkcmRHU2VVZWtpWHFlYWx0TjVBcXd2VW9QZDhzYXh3ZU5wNFlyTXNHMVdOZ2pUWnF6cGZTb1ViN2NBYkl2NjNpaml5TTJTc1AxVDlwLUwyNlcwUlJpbnJ5cXdYU09LWUxMVHQ5QlYtenRkUkZ3cVRxRFBn?oc=5",
+          "source": "Bloomberg",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 14, 2026 · 07:43 BRT",
+          "pub_date": "2026-12-14",
+          "pub_ts": 1797245003,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
           "title": "Senate Moves Toward Passing Spending Bill to Avert Government Shutdown - The New York Times",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0dxWndfOEpSa3I2UmdTN20zcm1BVWlzeDVPYklrcGcwVlZvQUR5R21WaDBybDJDNGZqZG1BVmNFSnlsWVE1UGFuZXVDSnhiSFA3OWhTWEFGWFBPQWhia2lSeS04amxBTFZvSGNMaThzaFNnSkpOcHBHTWg1RHNyT2JJN2ZHSHNBcl9SZGFZZFRUMmNsTGd2UUhveXl0dw?oc=5",
           "source": "The New York Times",
@@ -12611,6 +12658,20 @@
           "published": "Dec 11, 2026 · 17:43 BRT",
           "pub_date": "2026-12-11",
           "pub_ts": 1797021837,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Indonesia’s China-Backed Aluminum Boom May Worsen a Coming Glut - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFZIS1VsZmdOZjd1c1FzWlZiQkttcThqUnNWcGF5QzYyRVhoQ0U5QzZ0ZEdUVjF5b0ZpdGJCSTRNQXhYWHo3TzBYN2RDUlZ5b0RoLVpKb2o2bmJIYXBqRHJUS1pQbHJwSEFhclotVHpmTEdESXVvLXRwWVNVNWNDb054S2lkQXk1bnhlU2FSVzkxRS1IU3NwZFVKNVNfV1dDLUE2N0pFbTFpVjFuWm5ndHQzZlM?oc=5",
+          "source": "Bloomberg.com",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 11, 2026 · 03:00 BRT",
+          "pub_date": "2026-12-11",
+          "pub_ts": 1796968800,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",

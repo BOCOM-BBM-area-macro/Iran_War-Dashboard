@@ -8308,102 +8308,41 @@
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-14T11:07:06.597366+00:00",
+  "last_digest_time": "2026-12-15T11:04:53.341828+00:00",
   "digest": {
-    "digest": "Recent developments indicate a significant focus on potential US military actions concerning Iran, with President Trump signaling a possible veto of the defense spending bill if it restricts military operations. This stance suggests a readiness to escalate offensive capabilities to 'finish' the conflict. Concurrently, Iran's actions are evolving, as evidenced by reports of the IRGC targeting a US drone communication center in Kuwait and expanding its tanker strike range, which is impacting Gulf oil exports. The international economic repercussions are becoming more pronounced, with Germany's Ifo institute cutting growth forecasts due to Iran war-fueled inflation, and the Bank of England preparing for further interest rate hikes to combat similar inflationary risks. Diplomatic discussions are also underway, with President Trump scheduled to meet with Israel's Eisenkot, while internal Israeli political dynamics regarding Iran strategy are being highlighted. Democrats in the US are reportedly divided on the decision to pass the spending bill without specific limitations on Iran war actions, underscoring the complex political landscape surrounding the conflict.",
+    "digest": "Naval tensions in the Strait of Hormuz have escalated with reports of five tankers ablaze, attributed by Iran to mines, and Iran issuing orders to break a US naval blockade. The US military has experienced losses in the Iran War, prompting General Atomics to reopen Reaper drone production. A tanker was attacked twice by Iran, highlighting the ongoing risks to maritime traffic. The potential for sustained conflict raises significant inflation risks, prompting the Bank of England to consider further interest rate hikes. Lessons from the Iraq surge are being considered in the context of the Iran War, suggesting a focus on strategic approaches to potential military engagements. The situation underscores a complex geopolitical environment with direct military confrontations and significant economic repercussions.",
     "top_themes": [
-      "US Defense Policy and Iran",
-      "Iran's Covert Operations",
-      "Global Economic Impact of Iran Conflict"
+      "Naval Blockade and Strait of Hormuz Incidents",
+      "Military Preparedness and Drone Production",
+      "Economic Impact and Inflation Risks"
     ],
     "next_events": [
       {
-        "title": "US Defense Bill Veto and Legislative Showdown",
-        "description": "President Trump's threat to veto the defense spending bill over restrictions on military action highlights a major domestic constitutional friction point. Analysts should monitor whether Congress can override a potential veto and how Democratic splits over passing the bill without Iran war limitations will impact future legislative constraints on the executive branch."
+        "title": "Strait of Hormuz Naval Blockade and Tanker Security",
+        "description": "With multiple tankers ablaze and Iran issuing orders to break the U.S. naval blockade, maritime security in the Strait of Hormuz has reached a critical juncture. Analysts should monitor military escorts, mine-clearing operations, and potential retaliatory strikes that could completely sever critical global energy supply routes."
       },
       {
-        "title": "Escalation of Regional Attacks and Gulf Oil Disruption",
-        "description": "Iran's expansion of tanker strike ranges has stalled critical Gulf oil exports, creating severe global economic shockwaves. Intelligence teams should watch for further IRGC asymmetric operations targeting regional infrastructure, such as the reported drone communication center strike in Kuwait, and assess the freedom of movement for commercial shipping."
+        "title": "U.S. Military Drone Supply and Replenishment",
+        "description": "General Atomics is reopening Reaper drone production following significant U.S. combat losses in the conflict. Tracking the speed of manufacturing ramp-ups and drone deployments will offer key insights into the intensity of the air war and the Pentagon's long-term attrition sustainability."
       },
       {
-        "title": "US-Israel Strategic Alignment on Iran Strikes",
-        "description": "Trump's meeting with former Israeli military chief Eisenkot at Mar-a-Lago signals potential shifts in military coordination regarding direct strikes on Iran. Analysts should track whether Eisenkot's perspective diverges from Netanyahu's current strategy and how this influences Washington's calculus on transitioning from a defensive posture to an offensive campaign to 'finish' the war."
-      },
-      {
-        "title": "Global Central Bank Monetary Policy Shifts",
-        "description": "The ongoing conflict is directly fueling inflationary pressures, forcing institutions like the Bank of England to raise rates and prompting the Ifo institute to slash German growth forecasts. Observers must monitor macroeconomic indicators and central bank emergency measures as energy supply bottlenecks in the Persian Gulf continue to strain Western economies."
+        "title": "Global Inflation and Central Bank Monetary Policy",
+        "description": "The economic fallout from the conflict is already driving energy and supply shocks, prompting institutions like the Bank of England to prepare for aggressive rate hikes to combat war-induced inflation. Observers must watch upcoming central bank announcements, commodity pricing trends, and broader macroeconomic indicators for signs of stagflation."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-14T11:07:08.431538+00:00",
+  "last_watch_time": "2026-12-15T11:04:56.379970+00:00",
   "relevant_news": [
     {
-      "title": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
-      "url": "https://www.reuters.com/world/us/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-2026-12-14/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 14, 2026 · 05:17 BRT",
-      "pub_date": "2026-12-14",
-      "pub_ts": 1797236276,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Trump says US may go on offensive to 'finish' Iran war - Reuters",
-      "url": "https://www.reuters.com/video/watch/idRW531414122026RP1/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 14, 2026 · 06:09 BRT",
-      "pub_date": "2026-12-14",
-      "pub_ts": 1797239384,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range - Reuters",
-      "url": "https://www.reuters.com/commentary/reuters-open-interest/gulf-oil-exports-stall-iran-expands-tanker-strike-range-2026-12-14/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 14, 2026 · 04:06 BRT",
-      "pub_date": "2026-12-14",
-      "pub_ts": 1797231965,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War - WSJ",
-      "url": "https://www.wsj.com/world/iran-uk-airbase-attack-plan-872c1b6c",
+      "title": "Exclusive | General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War - WSJ",
+      "url": "https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e",
       "source": "WSJ",
       "domain": "wsj.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
-      "published": "Dec 13, 2026 · 13:00 BRT",
-      "pub_date": "2026-12-13",
-      "pub_ts": 1797177659,
+      "published": "Dec 14, 2026 · 22:32 BRT",
+      "pub_date": "2026-12-14",
+      "pub_ts": 1797298320,
       "summary": "",
       "tags": [
         "extracted",
@@ -8415,14 +8354,14 @@
       "sentiment_success": false
     },
     {
-      "title": "Iran's IRGC says it targeted US drone communication centre in Kuwait - Reuters",
-      "url": "https://www.reuters.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-kuwait-2026-12-14/",
+      "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says-2026-12-14/",
       "source": "Reuters",
       "domain": "reuters.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 14, 2026 · 00:42 BRT",
+      "published": "Dec 14, 2026 · 17:17 BRT",
       "pub_date": "2026-12-14",
-      "pub_ts": 1797219741,
+      "pub_ts": 1797279463,
       "summary": "",
       "tags": [
         "extracted",
@@ -8434,18 +8373,56 @@
       "sentiment_success": false
     },
     {
-      "title": "Democrats split over decision to pass spending bill without limits on Iran war - The Washington Post",
-      "url": "https://www.washingtonpost.com/politics/2026/12/12/democrats-split-over-decision-pass-spending-bill-without-limits-iran-war/",
-      "source": "The Washington Post",
-      "domain": "washingtonpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
-      "published": "Dec 13, 2026 · 03:15 BRT",
-      "pub_date": "2026-12-13",
-      "pub_ts": 1797142500,
+      "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran - WSJ",
+      "url": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3",
+      "source": "WSJ",
+      "domain": "wsj.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
+      "published": "Dec 14, 2026 · 21:31 BRT",
+      "pub_date": "2026-12-14",
+      "pub_ts": 1797294679,
       "summary": "",
       "tags": [
         "extracted",
-        "washingtonpost.com"
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Bank of England set to raise rates again to tackle Iran war inflation risks - Reuters",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/bank-england-set-raise-rates-again-tackle-iran-war-inflation-risks-2026-12-14/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 14, 2026 · 04:23 BRT",
+      "pub_date": "2026-12-14",
+      "pub_ts": 1797233001,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 14, 2026 · 13:30 BRT",
+      "pub_date": "2026-12-14",
+      "pub_ts": 1797265859,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -8454,9 +8431,9 @@
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-14T11:07:08.788096+00:00",
-  "last_generated_date": "2026-12-14",
-  "last_generated_time": "2026-12-14T23:01:34.897538+00:00",
+  "last_relevant_time": "2026-12-15T11:04:56.835854+00:00",
+  "last_generated_date": "2026-12-15",
+  "last_generated_time": "2026-12-15T08:02:02.359635+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

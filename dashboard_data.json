@@ -8438,6 +8438,46 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-16"
+    },
+    "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-16"
+    },
+    "https://www.timesofisrael.com/liveblog_entry/top-us-senate-republican-sees-no-path-for-iran-war-restrictions-in-funding-talks/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-16"
+    },
+    "https://www.washingtonpost.com/opinions/2026/12/16/trump-puts-buildings-ahead-military-ending-war/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-16"
+    },
+    "https://www.nytimes.com/live/2026/world/us-israel-iran-attack-maps": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-14"
     }
   },
   "last_digest_success": true,
@@ -8505,12 +8545,26 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-16T11:04:00.819462+00:00",
   "last_generated_date": "2026-12-16",
-  "last_generated_time": "2026-12-16T17:01:54.378230+00:00",
+  "last_generated_time": "2026-12-16T18:01:52.477575+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3?oc=5",
+          "source": "Bloomberg.com",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 16, 2026 · 14:26 BRT",
+          "pub_date": "2026-12-16",
+          "pub_ts": 1797442010,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Iran War Sets Up Trump-Congress Clashes for New Year - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGlNWnlidXlMLU0tTkI3Nm5FUjh4dmtVVWR6QUJaWXVyUHFjU09DWjZBVVhLMkZYTF9yWURjeXlnbmRDd0QzR1AySVdWR1d1QTRKc0pFRDdlVU5vQjB2cldwTUFxdF9BOXVsdlNHeUtSQW13Y1c1MUVHSE9wR2JHOW1rSG03OGJIbDVOc3JfZ0U4aWtEc3dzU3BqMG16Q3lsTS0wYk9kZHJEZw?oc=5",
@@ -11632,6 +11686,20 @@
         {
           "title": "U.S. Military Attacks Iran’s Oil Export Hub, Trump Says - The New York Times",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsbTAydmVETEVIUkpKc1NIY1A2RWdwa1pYZkhfckdGNk9UX3pWRlBidlZ0bEhGZnNJR1pPNDdBY2x6N3BrOGphdm56U01CSzBXNWYxSk12OFVSQ1VZZnJ4dGtMUFJoQkl4bkJ0WGpvb2JKUkY1R2tsUVFIaw?oc=5",
+          "source": "The New York Times",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 14, 2026 · 05:00 BRT",
+          "pub_date": "2026-12-14",
+          "pub_ts": 1797235200,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Iran War Maps: Tracking the Mideast Conflict - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uUWpBOUw3b05zUlRrZFVqbThvSTc1elBsdzItdm4tR0M0eUYzSWN1Qm45RGp0R0pLbzJLekxiZ3JBODRlSjB5T2hIMThDVG12NG1zcnVKYzJNYnhqdFE0MVUtcU5VUWR1UkJ6dWthdVRvcW5t?oc=5",
           "source": "The New York Times",
           "domain": "news.google.com",
           "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",

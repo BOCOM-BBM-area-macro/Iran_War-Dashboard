@@ -8381,60 +8381,37 @@
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-15T11:04:53.341828+00:00",
+  "last_digest_time": "2026-12-16T11:03:55.563274+00:00",
   "digest": {
-    "digest": "Naval tensions in the Strait of Hormuz have escalated with reports of five tankers ablaze, attributed by Iran to mines, and Iran issuing orders to break a US naval blockade. The US military has experienced losses in the Iran War, prompting General Atomics to reopen Reaper drone production. A tanker was attacked twice by Iran, highlighting the ongoing risks to maritime traffic. The potential for sustained conflict raises significant inflation risks, prompting the Bank of England to consider further interest rate hikes. Lessons from the Iraq surge are being considered in the context of the Iran War, suggesting a focus on strategic approaches to potential military engagements. The situation underscores a complex geopolitical environment with direct military confrontations and significant economic repercussions.",
+    "digest": "Recent developments indicate an escalation in regional tensions surrounding Iran. The Prime Minister of Iraq has intensified efforts to suppress powerful militias operating within the country, which are reportedly backed by Iran. This action suggests a move by Iraqi authorities to assert control over non-state armed groups. Concurrently, in the United States, the prospect of conflict involving Iran is creating significant political friction between the President and Congress, particularly as the new year begins. These domestic political divisions highlight differing approaches to foreign policy and potential military engagement. Separately, a significant ruling has occurred in a legal dispute involving Mercuria, a key player in energy trading, concerning tanker rates. While the specifics of the ruling and its direct link to the broader Iran conflict are not detailed, it points to potential disruptions or complexities within the maritime trade sector, which is often sensitive to geopolitical instability. The ongoing situation underscores the multifaceted nature of the Iran conflict, encompassing regional security operations, international political dynamics, and economic considerations within global trade.",
     "top_themes": [
-      "Naval Blockade and Strait of Hormuz Incidents",
-      "Military Preparedness and Drone Production",
-      "Economic Impact and Inflation Risks"
+      "Iran-backed militia crackdown",
+      "US political divisions on Iran policy",
+      "Maritime trade implications"
     ],
     "next_events": [
       {
-        "title": "Strait of Hormuz Naval Blockade and Tanker Security",
-        "description": "With multiple tankers ablaze and Iran issuing orders to break the U.S. naval blockade, maritime security in the Strait of Hormuz has reached a critical juncture. Analysts should monitor military escorts, mine-clearing operations, and potential retaliatory strikes that could completely sever critical global energy supply routes."
+        "title": "Iraqi Crackdown on Iran-Backed Militias",
+        "description": "The Iraqi Prime Minister is escalating efforts to rein in powerful Iran-backed armed groups within its borders. Analysts should monitor potential kinetic retaliations by these militias against state security forces and U.S. interests, as well as the broader stability of the Iraqi government."
       },
       {
-        "title": "U.S. Military Drone Supply and Replenishment",
-        "description": "General Atomics is reopening Reaper drone production following significant U.S. combat losses in the conflict. Tracking the speed of manufacturing ramp-ups and drone deployments will offer key insights into the intensity of the air war and the Pentagon's long-term attrition sustainability."
-      },
-      {
-        "title": "Global Inflation and Central Bank Monetary Policy",
-        "description": "The economic fallout from the conflict is already driving energy and supply shocks, prompting institutions like the Bank of England to prepare for aggressive rate hikes to combat war-induced inflation. Observers must watch upcoming central bank announcements, commodity pricing trends, and broader macroeconomic indicators for signs of stagflation."
+        "title": "US Congressional Clashes Over War Powers",
+        "description": "Rising tensions and conflict risks involving Iran are setting the stage for intense constitutional clashes between the White House and Congress in the new year. Watch for legislative initiatives aimed at restricting executive war-making powers and congressional oversight hearings on Middle East strategy."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-15T11:04:56.379970+00:00",
+  "last_watch_time": "2026-12-16T11:04:00.393983+00:00",
   "relevant_news": [
     {
-      "title": "Exclusive | General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War - WSJ",
-      "url": "https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e",
-      "source": "WSJ",
-      "domain": "wsj.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
-      "published": "Dec 14, 2026 · 22:32 BRT",
-      "pub_date": "2026-12-14",
-      "pub_ts": 1797298320,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "wsj.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says - Reuters",
-      "url": "https://www.reuters.com/world/middle-east/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says-2026-12-14/",
+      "title": "Iraq PM escalates crackdown on powerful Iran-backed militia - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/iraq-pm-orders-disbandment-three-kataib-hezbollah-linked-brigades-2026-12-15/",
       "source": "Reuters",
       "domain": "reuters.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 14, 2026 · 17:17 BRT",
-      "pub_date": "2026-12-14",
-      "pub_ts": 1797279463,
+      "published": "Dec 15, 2026 · 19:13 BRT",
+      "pub_date": "2026-12-15",
+      "pub_ts": 1797372806,
       "summary": "",
       "tags": [
         "extracted",
@@ -8446,56 +8423,18 @@
       "sentiment_success": false
     },
     {
-      "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran - WSJ",
-      "url": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3",
-      "source": "WSJ",
-      "domain": "wsj.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
-      "published": "Dec 14, 2026 · 21:31 BRT",
-      "pub_date": "2026-12-14",
-      "pub_ts": 1797294679,
+      "title": "Iran War Sets Up Trump-Congress Clashes for New Year - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/iran-war-sets-up-trump-congress-clashes-for-new-year",
+      "source": "Bloomberg.com",
+      "domain": "bloomberg.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
+      "published": "Dec 15, 2026 · 09:22 BRT",
+      "pub_date": "2026-12-15",
+      "pub_ts": 1797337348,
       "summary": "",
       "tags": [
         "extracted",
-        "wsj.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Bank of England set to raise rates again to tackle Iran war inflation risks - Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/bank-england-set-raise-rates-again-tackle-iran-war-inflation-risks-2026-12-14/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 14, 2026 · 04:23 BRT",
-      "pub_date": "2026-12-14",
-      "pub_ts": 1797233001,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters",
-      "url": "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 14, 2026 · 13:30 BRT",
-      "pub_date": "2026-12-14",
-      "pub_ts": 1797265859,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
+        "bloomberg.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -8504,9 +8443,9 @@
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-15T11:04:56.835854+00:00",
-  "last_generated_date": "2026-12-15",
-  "last_generated_time": "2026-12-15T23:01:45.062199+00:00",
+  "last_relevant_time": "2026-12-16T11:04:00.819462+00:00",
+  "last_generated_date": "2026-12-16",
+  "last_generated_time": "2026-12-16T08:01:54.047090+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

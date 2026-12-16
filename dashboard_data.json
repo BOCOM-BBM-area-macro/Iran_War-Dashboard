@@ -8068,7 +8068,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-13"
+      "pub_date": "2026-12-16"
     },
     "https://www.bloomberg.com/news/articles/2026-12-14/trump-signals-possible-veto-of-key-defense-bill-over-iran-limits": {
       "summary": "",
@@ -8274,7 +8274,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-14"
+      "pub_date": "2026-12-16"
     },
     "https://www.nytimes.com/live/2026/03/01/world/iran-attack-khamenei-trump?smtyp=cur": {
       "summary": "",
@@ -8478,6 +8478,29 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-14"
+    },
+    "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-16"
+    },
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918437": {
+      "summary": "Since Eisenkot took the premier's chair on Thursday, nearly every day either Netanyahu, Katz, or anonymous leaks from Netanyahu cabinet meetings have slammed the new government for not attacking.",
+      "tags": [
+        "Israel",
+        "Benjamin Netanyahu",
+        "IDF",
+        "Iran",
+        "iran israel"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-16"
     }
   },
   "last_digest_success": true,
@@ -8545,12 +8568,26 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-16T11:04:00.819462+00:00",
   "last_generated_date": "2026-12-16",
-  "last_generated_time": "2026-12-16T19:01:28.362556+00:00",
+  "last_generated_time": "2026-12-16T20:01:57.654827+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 16, 2026 · 17:17 BRT",
+          "pub_date": "2026-12-16",
+          "pub_ts": 1797452242,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZFJQZ2hsVlFveTMwRWwtWXVxdENuSWlUbkFuUWMyUks3UmQzZW5felJIRHVnZEFTeFRfR0F6SHNURDlkUHJhV2hpbjRfcVlyeTZMMHdJVW1yMXhsMFpSSmlYWFdTaXJFVEd5MTdKcGJJMTJpR2ZHVEJiajI0WUsyX1FSdnFKdHRWTFM1QUJIWEdqWk03TmNzWFB0V2k0cXpEMFZoQVlCUm1FQUR6SnNCSjd3?oc=5",

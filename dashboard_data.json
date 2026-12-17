@@ -8437,7 +8437,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-16"
+      "pub_date": "2026-12-17"
     },
     "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/": {
       "summary": "",
@@ -8553,6 +8553,26 @@
       "pub_date": "2026-12-17"
     },
     "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-17"
+    },
+    "https://www.reuters.com/world/top-us-senate-republican-sees-no-path-iran-war-restrictions-funding-talks-2026-12-16/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-16"
+    },
+    "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html": {
       "summary": "",
       "tags": [
         "extracted",
@@ -8712,7 +8732,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-17T11:03:12.622111+00:00",
   "last_generated_date": "2026-12-17",
-  "last_generated_time": "2026-12-17T08:01:29.184328+00:00",
+  "last_generated_time": "2026-12-17T09:01:28.840002+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -12555,6 +12575,20 @@
     {
       "theme": "Jet Fuel",
       "articles": [
+        {
+          "title": "EXCLUSIVE: Canada's WestJet to cut flights, citing fuel costs and government loans to rivals - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWFN3cE85bXc4dXFxdVFZeFF0bmxFbTdOTEJrNHZUZHJSQjJROFpKWERuazMwVnhCRVNHcDZ3ODNVTzJnUG5LdlRsWXVqaE5waGVsOTduUjlTdHc4M0pZWXphQzJqRHFWek5SWnNDc3hKSUdMQ2lXV3hCd05mbklueU5UQmRnQzlZcUFIV1d3VmxyY0dObWtMWWVtSzFjQVFxNmNZVmF6aFZXWUlPUWRGNkEyVnJTYkFEZDRYRWNZbndzdXJsZlk4bmxXOTg?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 17, 2026 · 08:11 BRT",
+          "pub_date": "2026-12-17",
+          "pub_ts": 1797505908,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Airlines strained by Iran-war fuel price shock - Reuters",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObzJsemFKOU5HaUN6aExJWW1EU0xMaldQRWNDR25Md2RzS2ZXeFVXWkxhbm5mQnZRX3FfS3V4MHdwVVl1MFk4eG1zZHRqLVJZQ09ibmlMYzlCSUFFNkRYOERjeG0tSDZDVl94N0dpWnQ4UWVXR0EyTlc3VUxTRzJXVjVtMHR5NFhtanBYekYzYnItOWFETVA4bnNzanVwQXJR?oc=5",

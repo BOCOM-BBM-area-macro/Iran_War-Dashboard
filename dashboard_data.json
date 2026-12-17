@@ -8564,37 +8564,140 @@
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-16T11:03:55.563274+00:00",
+  "last_digest_time": "2026-12-17T11:03:10.089824+00:00",
   "digest": {
-    "digest": "Recent developments indicate an escalation in regional tensions surrounding Iran. The Prime Minister of Iraq has intensified efforts to suppress powerful militias operating within the country, which are reportedly backed by Iran. This action suggests a move by Iraqi authorities to assert control over non-state armed groups. Concurrently, in the United States, the prospect of conflict involving Iran is creating significant political friction between the President and Congress, particularly as the new year begins. These domestic political divisions highlight differing approaches to foreign policy and potential military engagement. Separately, a significant ruling has occurred in a legal dispute involving Mercuria, a key player in energy trading, concerning tanker rates. While the specifics of the ruling and its direct link to the broader Iran conflict are not detailed, it points to potential disruptions or complexities within the maritime trade sector, which is often sensitive to geopolitical instability. The ongoing situation underscores the multifaceted nature of the Iran conflict, encompassing regional security operations, international political dynamics, and economic considerations within global trade.",
+    "digest": "The ongoing Iran conflict continues to exert significant global economic pressure, pushing global coal use to a record high and contributing to inflation that has led to downward revisions of economic growth forecasts, notably in Germany. The conflict's impact on energy markets is evident, with Japan's oil import prices in yen reaching a record high due to the prolonged disruption. Maritime activity in the region has also been affected, with Iran widening its strikes to target a broader range of vessels. Reports have emerged detailing the endangerment of civilians by U.S. troops during operations related to the conflict. Diplomatic efforts to impose restrictions on the war appear to face significant political hurdles, with no clear path for such measures in current funding talks among key U.S. Senate Republicans. The situation underscores the multifaceted consequences of the Iran war, extending from economic stability and energy security to civilian safety and international political maneuvering.",
     "top_themes": [
-      "Iran-backed militia crackdown",
-      "US political divisions on Iran policy",
-      "Maritime trade implications"
+      "Economic Impact of Iran War",
+      "Geopolitical Ramifications of Iran Conflict",
+      "Civilian Impact of Military Operations"
     ],
     "next_events": [
       {
-        "title": "Iraqi Crackdown on Iran-Backed Militias",
-        "description": "The Iraqi Prime Minister is escalating efforts to rein in powerful Iran-backed armed groups within its borders. Analysts should monitor potential kinetic retaliations by these militias against state security forces and U.S. interests, as well as the broader stability of the Iraqi government."
+        "title": "Maritime Security and Global Shipping Disruptions",
+        "description": "Iran's escalation of strikes against commercial vessels carrying diverse cargo from gas to livestock threatens vital global supply chains. Analysts should monitor shipping insurance rates, naval escort deployments, and potential rerouting around high-risk zones like the Persian Gulf."
       },
       {
-        "title": "US Congressional Clashes Over War Powers",
-        "description": "Rising tensions and conflict risks involving Iran are setting the stage for intense constitutional clashes between the White House and Congress in the new year. Watch for legislative initiatives aimed at restricting executive war-making powers and congressional oversight hearings on Middle East strategy."
+        "title": "Global Energy Markets and Coal Dependency",
+        "description": "The prolonged conflict has driven global coal use to record highs and spiked oil import prices for major economies like Japan as traditional energy infrastructure is strained. Observers must track shifting energy mix policies, liquefied natural gas (LNG) availability, and industrial adaptation strategies."
+      },
+      {
+        "title": "European Economic Stagflation Pressures",
+        "description": "Spillover effects from the conflict are already forcing institutions like Germany's Ifo institute to slash growth forecasts amid renewed inflationary pressures. Analysts need to watch upcoming European Central Bank monetary policy shifts and quarterly GDP data for deeper recessionary signals."
+      },
+      {
+        "title": "U.S. Congressional Funding and War Powers Debates",
+        "description": "Despite civilian safety concerns regarding military deployments in hotels and mounting economic costs, Senate leadership indicates little appetite for legislative war restrictions. Key indicators include upcoming federal funding bill negotiations and bipartisan amendments concerning executive war-making authorities."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-16T11:04:00.393983+00:00",
+  "last_watch_time": "2026-12-17T11:03:12.176003+00:00",
   "relevant_news": [
     {
-      "title": "Iraq PM escalates crackdown on powerful Iran-backed militia - Reuters",
-      "url": "https://www.reuters.com/world/middle-east/iraq-pm-orders-disbandment-three-kataib-hezbollah-linked-brigades-2026-12-15/",
+      "title": "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
+      "source": "The Washington Post",
+      "domain": "washingtonpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
+      "published": "Dec 17, 2026 · 00:01 BRT",
+      "pub_date": "2026-12-17",
+      "pub_ts": 1797476460,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran War Pushed Global Coal Use to a Record High - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
+      "published": "Dec 17, 2026 · 03:00 BRT",
+      "pub_date": "2026-12-17",
+      "pub_ts": 1797487206,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Top US Senate Republican sees no path for Iran war restrictions in funding talks - The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/top-us-senate-republican-sees-no-path-for-iran-war-restrictions-in-funding-talks/",
+      "source": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=timesofisrael.com",
+      "published": "Dec 16, 2026 · 17:05 BRT",
+      "pub_date": "2026-12-16",
+      "pub_ts": 1797451503,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ",
+      "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b",
+      "source": "WSJ",
+      "domain": "wsj.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
+      "published": "Dec 16, 2026 · 23:00 BRT",
+      "pub_date": "2026-12-16",
+      "pub_ts": 1797472800,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Ifo Cuts German Growth Forecasts as Iran War Fuels Inflation - WSJ",
+      "url": "https://www.wsj.com/world/europe/ifo-cuts-german-growth-forecasts-as-iran-war-fuels-inflation-d5c2bf1c",
+      "source": "WSJ",
+      "domain": "wsj.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
+      "published": "Dec 16, 2026 · 20:24 BRT",
+      "pub_date": "2026-12-16",
+      "pub_ts": 1797463475,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Japan's November oil import price in yen hits record as Iran war drags on - Reuters",
+      "url": "https://www.reuters.com/business/energy/japans-november-oil-import-price-yen-hits-record-iran-war-drags-2026-12-16/",
       "source": "Reuters",
       "domain": "reuters.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 15, 2026 · 19:13 BRT",
-      "pub_date": "2026-12-15",
-      "pub_ts": 1797372806,
+      "published": "Dec 16, 2026 · 01:30 BRT",
+      "pub_date": "2026-12-16",
+      "pub_ts": 1797395409,
       "summary": "",
       "tags": [
         "extracted",
@@ -8604,31 +8707,12 @@
       "_rank": 0,
       "full_text": "",
       "sentiment_success": false
-    },
-    {
-      "title": "Iran War Sets Up Trump-Congress Clashes for New Year - Bloomberg.com",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/iran-war-sets-up-trump-congress-clashes-for-new-year",
-      "source": "Bloomberg.com",
-      "domain": "bloomberg.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
-      "published": "Dec 15, 2026 · 09:22 BRT",
-      "pub_date": "2026-12-15",
-      "pub_ts": 1797337348,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "bloomberg.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-16T11:04:00.819462+00:00",
-  "last_generated_date": "2026-12-16",
-  "last_generated_time": "2026-12-16T23:02:02.519155+00:00",
+  "last_relevant_time": "2026-12-17T11:03:12.622111+00:00",
+  "last_generated_date": "2026-12-17",
+  "last_generated_time": "2026-12-17T08:01:29.184328+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

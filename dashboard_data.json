@@ -8730,140 +8730,49 @@
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-17T11:03:10.089824+00:00",
+  "last_digest_time": "2026-12-18T11:05:40.785465+00:00",
   "digest": {
-    "digest": "The ongoing Iran conflict continues to exert significant global economic pressure, pushing global coal use to a record high and contributing to inflation that has led to downward revisions of economic growth forecasts, notably in Germany. The conflict's impact on energy markets is evident, with Japan's oil import prices in yen reaching a record high due to the prolonged disruption. Maritime activity in the region has also been affected, with Iran widening its strikes to target a broader range of vessels. Reports have emerged detailing the endangerment of civilians by U.S. troops during operations related to the conflict. Diplomatic efforts to impose restrictions on the war appear to face significant political hurdles, with no clear path for such measures in current funding talks among key U.S. Senate Republicans. The situation underscores the multifaceted consequences of the Iran war, extending from economic stability and energy security to civilian safety and international political maneuvering.",
+    "digest": "Recent developments indicate a significant escalation in maritime conflict, with reports of Iran targeting at least eight oil tankers. This aggressive action has direct implications for global energy markets and shipping routes. Concurrently, the Iranian economy, despite facing considerable pressure, is demonstrating resilience and resisting collapse. The conflict's broader impact is evident in global energy consumption, with coal use reaching a record high, potentially linked to shifts in energy sourcing due to the instability. Furthermore, the geopolitical fallout extends to international relations, as evidenced by a US Senate decision impacting a top general's promotion, attributed to the ongoing Iran war. A specific Iranian port city is identified as being on the front line, highlighting the localized intensity of the conflict and its strategic importance. These events collectively underscore the multifaceted nature of the Iran war, encompassing direct military actions, economic consequences, and international political repercussions.",
     "top_themes": [
-      "Economic Impact of Iran War",
-      "Geopolitical Ramifications of Iran Conflict",
-      "Civilian Impact of Military Operations"
+      "Geopolitical Impact",
+      "Economic Strain",
+      "Maritime Security"
     ],
     "next_events": [
       {
-        "title": "Maritime Security and Global Shipping Disruptions",
-        "description": "Iran's escalation of strikes against commercial vessels carrying diverse cargo from gas to livestock threatens vital global supply chains. Analysts should monitor shipping insurance rates, naval escort deployments, and potential rerouting around high-risk zones like the Persian Gulf."
+        "title": "Global Energy Market and Coal Dependency Shifts",
+        "description": "With the ongoing conflict pushing global coal use to record highs due to energy disruptions, analysts must monitor future energy consumption trends and the long-term impact on global green transition timelines. Watch for shifting trade routes and emergency energy stockpiling by major economies."
       },
       {
-        "title": "Global Energy Markets and Coal Dependency",
-        "description": "The prolonged conflict has driven global coal use to record highs and spiked oil import prices for major economies like Japan as traditional energy infrastructure is strained. Observers must track shifting energy mix policies, liquefied natural gas (LNG) availability, and industrial adaptation strategies."
+        "title": "Maritime Security and Persian Gulf Oil Tanker Attacks",
+        "description": "The recent escalation involving at least eight oil tankers hit in a single day highlights extreme vulnerabilities in critical maritime choke points. Intelligence personnel should track naval deployments, insurance risk premiums for shipping, and potential retaliatory strikes to gauge risks of severe crude supply shocks."
       },
       {
-        "title": "European Economic Stagflation Pressures",
-        "description": "Spillover effects from the conflict are already forcing institutions like Germany's Ifo institute to slash growth forecasts amid renewed inflationary pressures. Analysts need to watch upcoming European Central Bank monetary policy shifts and quarterly GDP data for deeper recessionary signals."
+        "title": "Iranian Domestic Economic Resilience and Sanctions Evasion",
+        "description": "Despite severe economic siege, Iran's economy is currently resisting total collapse. Analysts should closely monitor informal trade channels, currency stability, and potential internal civil unrest as the population bears the brunt of wartime conditions."
       },
       {
-        "title": "U.S. Congressional Funding and War Powers Debates",
-        "description": "Despite civilian safety concerns regarding military deployments in hotels and mounting economic costs, Senate leadership indicates little appetite for legislative war restrictions. Key indicators include upcoming federal funding bill negotiations and bipartisan amendments concerning executive war-making authorities."
+        "title": "Frontline Port City Stability and Military Posture",
+        "description": "Iranian port cities acting as frontline zones in the conflict are crucial nodes for regional logistics and military staging. Watch for localized humanitarian crises, infrastructural damage assessments, and any sudden shifts in defensive or offensive military postures in these key coastal areas."
+      },
+      {
+        "title": "Political Fallout and Military Leadership Changes in Washington",
+        "description": "The derailment of a top general's promotion by the Senate demonstrates direct political fallout within the U.S. government regarding the war's management. Analysts need to watch for congressional friction, debates over military strategy, and potential shifts in command appointments affecting future operations."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-17T11:03:12.176003+00:00",
+  "last_watch_time": "2026-12-18T11:05:46.244395+00:00",
   "relevant_news": [
     {
-      "title": "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post",
-      "url": "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
-      "source": "The Washington Post",
-      "domain": "washingtonpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
-      "published": "Dec 17, 2026 · 00:01 BRT",
-      "pub_date": "2026-12-17",
-      "pub_ts": 1797476460,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "washingtonpost.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran War Pushed Global Coal Use to a Record High - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 17, 2026 · 03:00 BRT",
-      "pub_date": "2026-12-17",
-      "pub_ts": 1797487206,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Top US Senate Republican sees no path for Iran war restrictions in funding talks - The Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog_entry/top-us-senate-republican-sees-no-path-for-iran-war-restrictions-in-funding-talks/",
-      "source": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=timesofisrael.com",
-      "published": "Dec 16, 2026 · 17:05 BRT",
-      "pub_date": "2026-12-16",
-      "pub_ts": 1797451503,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "timesofisrael.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ",
-      "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b",
-      "source": "WSJ",
-      "domain": "wsj.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
-      "published": "Dec 16, 2026 · 23:00 BRT",
-      "pub_date": "2026-12-16",
-      "pub_ts": 1797472800,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "wsj.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Ifo Cuts German Growth Forecasts as Iran War Fuels Inflation - WSJ",
-      "url": "https://www.wsj.com/world/europe/ifo-cuts-german-growth-forecasts-as-iran-war-fuels-inflation-d5c2bf1c",
-      "source": "WSJ",
-      "domain": "wsj.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
-      "published": "Dec 16, 2026 · 20:24 BRT",
-      "pub_date": "2026-12-16",
-      "pub_ts": 1797463475,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "wsj.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Japan's November oil import price in yen hits record as Iran war drags on - Reuters",
-      "url": "https://www.reuters.com/business/energy/japans-november-oil-import-price-yen-hits-record-iran-war-drags-2026-12-16/",
+      "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
+      "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
       "source": "Reuters",
       "domain": "reuters.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 16, 2026 · 01:30 BRT",
-      "pub_date": "2026-12-16",
-      "pub_ts": 1797395409,
+      "published": "Dec 17, 2026 · 15:40 BRT",
+      "pub_date": "2026-12-17",
+      "pub_ts": 1797532811,
       "summary": "",
       "tags": [
         "extracted",
@@ -8873,12 +8782,50 @@
       "_rank": 0,
       "full_text": "",
       "sentiment_success": false
+    },
+    {
+      "title": "The Iranian port city on the front line of the war - Financial Times",
+      "url": "https://www.ft.com/content/f69aa407-4797-4e67-9143-47ade47a6c57?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "domain": "ft.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=ft.com",
+      "published": "Dec 18, 2026 · 02:00 BRT",
+      "pub_date": "2026-12-18",
+      "pub_ts": 1797570013,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "ft.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
+      "source": "The Washington Post",
+      "domain": "washingtonpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
+      "published": "Dec 17, 2026 · 01:15 BRT",
+      "pub_date": "2026-12-17",
+      "pub_ts": 1797480926,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-17T11:03:12.622111+00:00",
-  "last_generated_date": "2026-12-17",
-  "last_generated_time": "2026-12-17T23:02:01.865644+00:00",
+  "last_relevant_time": "2026-12-18T11:05:46.646997+00:00",
+  "last_generated_date": "2026-12-18",
+  "last_generated_time": "2026-12-18T08:01:53.453532+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

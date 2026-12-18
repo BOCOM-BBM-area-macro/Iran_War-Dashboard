@@ -8068,7 +8068,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-18"
+      "pub_date": "2026-12-13"
     },
     "https://www.bloomberg.com/news/articles/2026-12-14/trump-signals-possible-veto-of-key-defense-bill-over-iran-limits": {
       "summary": "",
@@ -8737,6 +8737,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-18"
+    },
+    "https://www.reuters.com/world/middle-east/uae-stocks-slide-iran-strikes-oil-tankers-denies-serious-us-talks-2026-12-18/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-18"
     }
   },
   "last_digest_success": true,
@@ -8835,12 +8845,26 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-18T11:05:46.646997+00:00",
   "last_generated_date": "2026-12-18",
-  "last_generated_time": "2026-12-18T15:02:12.516069+00:00",
+  "last_generated_time": "2026-12-18T16:02:00.291079+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 18, 2026 · 10:34 BRT",
+          "pub_date": "2026-12-18",
+          "pub_ts": 1797600879,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Iran's economy is under siege, but resisting collapse - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",

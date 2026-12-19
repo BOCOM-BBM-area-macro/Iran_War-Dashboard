@@ -8770,49 +8770,41 @@
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-18T11:05:40.785465+00:00",
+  "last_digest_time": "2026-12-19T11:03:41.097719+00:00",
   "digest": {
-    "digest": "Recent developments indicate a significant escalation in maritime conflict, with reports of Iran targeting at least eight oil tankers. This aggressive action has direct implications for global energy markets and shipping routes. Concurrently, the Iranian economy, despite facing considerable pressure, is demonstrating resilience and resisting collapse. The conflict's broader impact is evident in global energy consumption, with coal use reaching a record high, potentially linked to shifts in energy sourcing due to the instability. Furthermore, the geopolitical fallout extends to international relations, as evidenced by a US Senate decision impacting a top general's promotion, attributed to the ongoing Iran war. A specific Iranian port city is identified as being on the front line, highlighting the localized intensity of the conflict and its strategic importance. These events collectively underscore the multifaceted nature of the Iran war, encompassing direct military actions, economic consequences, and international political repercussions.",
+    "digest": "Recent developments indicate heightened geopolitical tensions surrounding Iran, with the United States issuing new sanctions targeting Iran's petroleum and petrochemical products trade. This action follows reports of Iran striking oil tankers, leading to a notable slide in UAE stock markets. The sanctions aim to disrupt revenue streams associated with these key Iranian export sectors. Concurrently, there are indications of stalled diplomatic engagement, with denials of serious US talks by Iranian officials. These events underscore the ongoing volatility in the region and its potential impact on global energy markets and regional economic stability. The interplay between sanctions, alleged direct actions, and diplomatic communication continues to shape the current landscape.",
     "top_themes": [
-      "Geopolitical Impact",
-      "Economic Strain",
-      "Maritime Security"
+      "Iran Sanctions",
+      "Oil Market Impact",
+      "Geopolitical Tensions"
     ],
     "next_events": [
       {
-        "title": "Global Energy Market and Coal Dependency Shifts",
-        "description": "With the ongoing conflict pushing global coal use to record highs due to energy disruptions, analysts must monitor future energy consumption trends and the long-term impact on global green transition timelines. Watch for shifting trade routes and emergency energy stockpiling by major economies."
+        "title": "Escalation in Maritime Chokepoints and Energy Infrastructure",
+        "description": "Recent reports indicate Iran has targeted oil tankers, directly impacting regional market stability as seen in UAE stock declines. Analysts should closely monitor maritime traffic in the Persian Gulf and Strait of Hormuz for further disruptions to petroleum transport and potential kinetic escalations."
       },
       {
-        "title": "Maritime Security and Persian Gulf Oil Tanker Attacks",
-        "description": "The recent escalation involving at least eight oil tankers hit in a single day highlights extreme vulnerabilities in critical maritime choke points. Intelligence personnel should track naval deployments, insurance risk premiums for shipping, and potential retaliatory strikes to gauge risks of severe crude supply shocks."
+        "title": "Enforcement and Evasion of US Petroleum Sanctions",
+        "description": "The United States has issued new Iran-related sanctions specifically targeting the trade of petroleum and petrochemical products. Intelligence professionals need to track the efficacy of these economic measures, potential Iranian countermeasures, and shifts in secondary trade routes used to bypass restrictions."
       },
       {
-        "title": "Iranian Domestic Economic Resilience and Sanctions Evasion",
-        "description": "Despite severe economic siege, Iran's economy is currently resisting total collapse. Analysts should closely monitor informal trade channels, currency stability, and potential internal civil unrest as the population bears the brunt of wartime conditions."
-      },
-      {
-        "title": "Frontline Port City Stability and Military Posture",
-        "description": "Iranian port cities acting as frontline zones in the conflict are crucial nodes for regional logistics and military staging. Watch for localized humanitarian crises, infrastructural damage assessments, and any sudden shifts in defensive or offensive military postures in these key coastal areas."
-      },
-      {
-        "title": "Political Fallout and Military Leadership Changes in Washington",
-        "description": "The derailment of a top general's promotion by the Senate demonstrates direct political fallout within the U.S. government regarding the war's management. Analysts need to watch for congressional friction, debates over military strategy, and potential shifts in command appointments affecting future operations."
+        "title": "Diplomatic Stalling and Direct US-Iran Backchannels",
+        "description": "Iran's recent denial of serious diplomatic engagement with the US signals a hardening stance amid rising economic pressures. Observers should watch for any shifts in regional mediation efforts, backchannel communications, or retaliatory geopolitical maneuvering by Tehran."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-18T11:05:46.244395+00:00",
+  "last_watch_time": "2026-12-19T11:03:42.326059+00:00",
   "relevant_news": [
     {
-      "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
-      "url": "https://www.reuters.com/business/energy/iran-hits-least-eight-oil-tankers-day-sources-say-2026-12-17/",
+      "title": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/us-issues-iran-related-sanctions-targeting-petroleum-petrochemical-products-2026-12-18/",
       "source": "Reuters",
       "domain": "reuters.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 17, 2026 · 15:40 BRT",
-      "pub_date": "2026-12-17",
-      "pub_ts": 1797532811,
+      "published": "Dec 18, 2026 · 15:11 BRT",
+      "pub_date": "2026-12-18",
+      "pub_ts": 1797617509,
       "summary": "",
       "tags": [
         "extracted",
@@ -8824,37 +8816,18 @@
       "sentiment_success": false
     },
     {
-      "title": "The Iranian port city on the front line of the war - Financial Times",
-      "url": "https://www.ft.com/content/f69aa407-4797-4e67-9143-47ade47a6c57?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "domain": "ft.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=ft.com",
-      "published": "Dec 18, 2026 · 02:00 BRT",
+      "title": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/uae-stocks-slide-iran-strikes-oil-tankers-denies-serious-us-talks-2026-12-18/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 18, 2026 · 10:34 BRT",
       "pub_date": "2026-12-18",
-      "pub_ts": 1797570013,
+      "pub_ts": 1797600879,
       "summary": "",
       "tags": [
         "extracted",
-        "ft.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Top general’s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
-      "url": "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
-      "source": "The Washington Post",
-      "domain": "washingtonpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
-      "published": "Dec 17, 2026 · 01:15 BRT",
-      "pub_date": "2026-12-17",
-      "pub_ts": 1797480926,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "washingtonpost.com"
+        "reuters.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -8863,9 +8836,9 @@
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-18T11:05:46.646997+00:00",
-  "last_generated_date": "2026-12-18",
-  "last_generated_time": "2026-12-18T23:01:48.107568+00:00",
+  "last_relevant_time": "2026-12-19T11:03:42.631516+00:00",
+  "last_generated_date": "2026-12-19",
+  "last_generated_time": "2026-12-19T08:01:29.823836+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

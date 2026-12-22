@@ -8944,7 +8944,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-22"
+      "pub_date": "2026-12-21"
     },
     "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war": {
       "summary": "",
@@ -9096,74 +9096,155 @@
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-21T11:02:26.347640+00:00",
+  "last_digest_time": "2026-12-22T11:02:23.933860+00:00",
   "digest": {
-    "digest": "Iran has reportedly imported over $1 billion in gold for its Central Bank, signaling preparations to withstand potential economic blockades amidst ongoing conflict. This move by the Iranian regime and associated entities suggests a strategic effort to secure financial resilience. Concurrently, Iran appears to be escalating its engagement in proxy warfare, with reports indicating the opening of a new front on its own soil. This strategy leverages perceived European reluctance to engage directly, positioning Iran to exert influence. The situation highlights a complex geopolitical dynamic where economic maneuvering and indirect conflict are primary tools of statecraft. These developments underscore Iran's proactive measures in both financial and military spheres to navigate international pressures and advance its strategic objectives within the current geopolitical landscape.",
+    "digest": "Recent developments indicate a significant focus on Iran's military capabilities and funding mechanisms. Reports highlight the utilization of the country's oil wealth to finance a war machine, suggesting a strategic allocation of national resources towards military expansion. Concurrently, discussions surrounding potential military actions and their broader implications are emerging, with specific mention of a strike ordered by Netanyahu on the eve of Eisenkot's swearing-in. International engagement is also a key aspect, evidenced by a planned meeting between Trump and Israel's Eisenkot, with Iran and Gaza on the agenda. Furthermore, the intricate network of international arms deals involving Iran is being scrutinized, particularly concerning Russia's involvement and the role of key financial figures. The economic ramifications of these geopolitical tensions are also a point of concern, with projections that an Iran war could lead to increased grocery prices. Understanding the scale and sources of Iran's military budget is crucial in assessing the current geopolitical landscape and its potential future trajectory.",
     "top_themes": [
-      "Iran's Economic Preparations",
-      "Proxy Warfare and European Response"
+      "Iran's Military Funding",
+      "International Relations",
+      "Economic Impact"
     ],
     "next_events": [
       {
-        "title": "Sanction Evasion and Gold Accumulation",
-        "description": "Iran's aggressive importation of over $1 billion in gold signals preparation for a severe economic blockade and prolonged conflict. Analysts should monitor international trade routes, customs data, and secondary sanctions enforcement to see if global financial watchdogs can effectively stem these reserves."
+        "title": "US-Israel Policy Alignment on Iran",
+        "description": "Upcoming meetings between Donald Trump and Israeli figures like Gadi Eisenkot signal potential shifts in joint strategy regarding Iran and Gaza. Analysts should monitor any emerging consensus on military actions, diplomatic pressures, or red lines that could escalate regional hostilities."
       },
       {
-        "title": "Escalation of the European Shadow War",
-        "description": "Tehran is increasingly exploiting European hesitancy by opening a second proxy war front directly on European soil. Intelligence agencies must track asymmetric activities, cyber threats, and covert operations targeting European infrastructure as a barometer of widening conflict dynamics."
+        "title": "Escalation of Economic and Supply Chain Pressures",
+        "description": "Experts highlight that an ongoing Iran conflict will likely impact global commodities, directly raising everyday costs like grocery bills. Observers should track energy market fluctuations, shipping disruptions in critical Middle Eastern waterways, and inflation metrics linked to geopolitical instability."
+      },
+      {
+        "title": "Iran's Military Budget and Resource Control",
+        "description": "Recent reports reveal how Iran's military has seized domestic oil wealth and structured its budget to fuel a sustained war machine. Analysts must watch for internal financial vulnerabilities, oil export enforcement, and signs of economic strain on Tehran's proxy networks and military capabilities."
+      },
+      {
+        "title": "Russia-Iran Defense and Weapons Procurement",
+        "description": "Investigations into billionaires facilitating weapons deals between Russia and Iran underscore deepening military cooperation. Intelligence dashboards should track arms transfers, financial transactions, and technological exchanges that strengthen both nations' defense postures amid ongoing sanctions."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-21T11:02:31.716303+00:00",
+  "last_watch_time": "2026-12-22T11:02:25.657989+00:00",
   "relevant_news": [
     {
-      "title": "Iran imported gold at start of conflict in preparation for weathering economic blockade - report - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-918829",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 21, 2026 · 03:04 BRT",
-      "pub_date": "2026-12-21",
-      "pub_ts": 1797833096,
-      "summary": "According to the NYT, the Iranian regime, oil companies, and other groups associated with Iran's government have imported over $1 billion in gold for the Iranian Central Bank.",
+      "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 22, 2026 · 07:24 BRT",
+      "pub_date": "2026-12-22",
+      "pub_ts": 1797935062,
+      "summary": "",
       "tags": [
-        "Iran",
-        "United States",
-        "China",
-        "iranian economy",
-        "Turkey Iran"
+        "extracted",
+        "reuters.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
+      "full_text": "",
       "sentiment_success": false
     },
     {
-      "title": "Europe and Iran are engaged in a shadow war, and Tehran is winning – opinion - The Jerusalem Post",
-      "url": "https://www.jpost.com/opinion/article-918393",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 20, 2026 · 14:49 BRT",
-      "pub_date": "2026-12-20",
-      "pub_ts": 1797788968,
-      "summary": "Knowing that Europeans fear confronting it directly, Iran has opened a second proxy war front on its soil.",
+      "title": "Opinion | The Iran War Will Raise Your Grocery Bill - WSJ",
+      "url": "https://www.wsj.com/opinion/the-iran-war-will-raise-your-grocery-bill-209a09d2",
+      "source": "WSJ",
+      "domain": "wsj.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
+      "published": "Dec 21, 2026 · 14:47 BRT",
+      "pub_date": "2026-12-21",
+      "pub_ts": 1797875220,
+      "summary": "",
       "tags": [
-        "European Union",
-        "Iran",
-        "Europe",
-        "Tehran",
-        "Israel Iran War"
+        "extracted",
+        "wsj.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in - Axios",
+      "url": "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot",
+      "source": "Axios",
+      "domain": "axios.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=axios.com",
+      "published": "Dec 21, 2026 · 16:54 BRT",
+      "pub_date": "2026-12-21",
+      "pub_ts": 1797882894,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "axios.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
+      "published": "Dec 21, 2026 · 07:17 BRT",
+      "pub_date": "2026-12-21",
+      "pub_ts": 1797848279,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
+      "published": "Dec 21, 2026 · 07:01 BRT",
+      "pub_date": "2026-12-21",
+      "pub_ts": 1797847278,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "What We Know About Iran’s Military Budget - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
+      "published": "Dec 21, 2026 · 07:17 BRT",
+      "pub_date": "2026-12-21",
+      "pub_ts": 1797848279,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
       "sentiment_success": false
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-21T11:02:32.257411+00:00",
-  "last_generated_date": "2026-12-21",
-  "last_generated_time": "2026-12-21T23:01:51.263400+00:00",
+  "last_relevant_time": "2026-12-22T11:02:26.094748+00:00",
+  "last_generated_date": "2026-12-22",
+  "last_generated_time": "2026-12-22T08:01:31.674277+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

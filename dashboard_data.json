@@ -9156,6 +9156,29 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-22"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-22/empowered-democrats-summon-hegseth-before-congress-over-iran-war": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-22"
+    },
+    "https://www.jpost.com/israel-news/defense-news/article-919035": {
+      "summary": "Eisenkot and Zamir understand Netanyahu’s argument about Iran moving weapons assets underground, but believe the costs of acting with no imminent threat far exceed the questionable benefits.",
+      "tags": [
+        "Benjamin Netanyahu",
+        "IDF",
+        "Iran",
+        "Gadi Eisenkot",
+        "Donald Trump"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-22"
     }
   },
   "last_digest_success": true,
@@ -9307,7 +9330,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-22T11:02:26.094748+00:00",
   "last_generated_date": "2026-12-22",
-  "last_generated_time": "2026-12-22T16:01:48.281537+00:00",
+  "last_generated_time": "2026-12-22T17:01:36.483990+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -12627,6 +12650,20 @@
     {
       "theme": "LNG",
       "articles": [
+        {
+          "title": "Adnoc Seeks to Purchase Two Older LNG Ships for Hormuz Runs - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWEJXQ2RKY2toYkNTakdNdUxxWEp3MkZXenR2UjhKODhRQzBablQ1aUhCTWJjR19PU2Vfbm1uMmRsSURaTEpSVnlyUHRGUk1kUVJrUWNFTWhTckRyRGplR2lRTnYyNE9ETnlsbHVhYjJSOUtidTlfZmJHSG9RV0x5amdGT1ZuSFY4X3dsOTZsMG9fOTRPT3I4VkxMV3dBSUM2UENJS3g0cmhTdkhRM3dJ?oc=5",
+          "source": "Bloomberg.com",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 22, 2026 · 12:05 BRT",
+          "pub_date": "2026-12-22",
+          "pub_ts": 1797951906,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Australia’s LNG Exports Set to Eclipse Gold as War Lifts Prices - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjhsRDJTNUdQQTAydldlZncxbUxBX0ZRMFIwTjhwWlExZUlBUTlaQXR1di1DTFpiN0JnMnJHY2tsUW4telRMM0V5ZHE3dWpSQXJGTmJicFFfUHNaaGhqenBwZ2xSLWUydzNJUDJ6eTJ1a25NTUUxRjhYRkxWX1Y0NGFPMXhVZXFLZkVBNm1yQkFERnJiZlMwVjhTWVZ3N2dhV1Z5ZktjVVI4d2ZpbGI3SnlMSXI?oc=5",

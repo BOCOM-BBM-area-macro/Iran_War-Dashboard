@@ -8944,7 +8944,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-21"
+      "pub_date": "2026-12-22"
     },
     "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war": {
       "summary": "",
@@ -9056,6 +9056,16 @@
       "tags": [
         "extracted",
         "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-22"
+    },
+    "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
@@ -13622,6 +13632,20 @@
     {
       "theme": "Fertilizers/food",
       "articles": [
+        {
+          "title": "Iran Turns to Caspian Trade Route as US Tries to Expand Blockade - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONl91NnEyS0tGZUhaUGo5bl9LRFA3UjdfSnVNTlUxbXNTODMxS2pZc1FsUmFMZXpZampQb1BCY2VrRDVTTE9GUkNleFdySG5pWEprR213QTZLV0NaYzBfWE9CblV5ZDVmTFR2a2FEUXhndXR0OHBnelF0cHJEVllFVUd1NV9va1JnMzJ1WWoyT1cyQnlvSVRwcE9MczJ0c0JfTmkwc2xYdkhnTVRpdnIxa0Q4LXNzdw?oc=5",
+          "source": "Bloomberg.com",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 22, 2026 · 02:15 BRT",
+          "pub_date": "2026-12-22",
+          "pub_ts": 1797916500,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Opinion | The Iran War Will Raise Your Grocery Bill - WSJ",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd092VEE0WlZudFF6b2lDUVhReDVkQkhEalMyd1pGcEIxWWJSSGkzZUxMRUczUDZWQ3RPQktRM1Vtdl9RSDhncWlvaUNzTHYzdE5IdVdRT0xTZ0RGRUdjS25OOGtCXzdJcDE4MWxGaGFUWHdYQlZ5LXdDeGUtQ0p6NWVyZ3k?oc=5",

@@ -9069,7 +9069,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-22"
+      "pub_date": "2026-12-23"
     },
     "https://www.bloomberg.com/news/articles/2026-12-22/iran-turns-to-caspian-trade-route-as-us-tries-to-expand-blockade": {
       "summary": "",
@@ -9319,6 +9319,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-23"
+    },
+    "https://www.reuters.com/world/europe/2027-year-unfinished-wars-2026-12-23/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-23"
     }
   },
   "last_digest_success": true,
@@ -9472,12 +9482,26 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-23T12:04:19.048460+00:00",
   "last_generated_date": "2026-12-23",
-  "last_generated_time": "2026-12-23T12:01:58.632279+00:00",
+  "last_generated_time": "2026-12-23T13:01:44.420975+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlZWdnl1dXhXRjNEbHlfNVAwcnN2TGFJY3dVUF9LNlJxTENjQkZjNjI1eFNsTFdLMTBEaGdWTm9SLURSLXZOQ1lvSC1xUEJ6aXUwd3dvLXR3RGhzZmYyLXVOTV9SQ3NnMDRLMTRQbjB3elBTZjN5dXFDQW84M0dpOWp6Wmt1NGpKcWQzY0M3WnV5TUMxM3JHc0JhdmItdw?oc=5",
+          "source": "Bloomberg.com",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 23, 2026 · 12:14 BRT",
+          "pub_date": "2026-12-23",
+          "pub_ts": 1798038841,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord - Axios",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMDA0NTlITmhaaWdjN0libE9hMHhfQUJid2FLMFlLMG9NSVl0b2VFRTVaaVQtRXRjTW5JeVM2TWZheWFWUTZySW9qOUlmbnVFbHhwc0tUUmRmanRVV0JHT005TkZ1TEk1aU4zcWdRM3dHVWJzSmtJR1dXaVk4WUtqWENn?oc=5",

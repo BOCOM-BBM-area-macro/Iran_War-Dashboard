@@ -8921,7 +8921,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-22"
+      "pub_date": "2026-12-21"
     },
     "https://www.jpost.com/middle-east/article-918870": {
       "summary": "Iraqi Prime Minister Ali al Zaidi has pledged to end internal displacement by 2027 and instructed the governors of Nineveh, Anbar, and Saladin to expedite the return of displaced families.",
@@ -9209,6 +9209,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-22"
+    },
+    "https://www.reuters.com/business/energy/us-iran-war-triggers-profound-shift-energy-markets-iea-chief-tells-ft-2026-12-23/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-23"
     }
   },
   "last_digest_success": true,
@@ -9366,6 +9376,20 @@
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 23, 2026 · 02:23 BRT",
+          "pub_date": "2026-12-23",
+          "pub_ts": 1798003390,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Oil Prices Rise as Middle East Shipping Risks Escalate - WSJ",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
@@ -12694,6 +12718,20 @@
     {
       "theme": "LNG",
       "articles": [
+        {
+          "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1dNMnJuMnRzZERvTHIxMGtfeEt6VHpnTkRjNmtmdTE3MnFJMGpmMXdoUGxFVW16RGNzTFBPeWd3M1dkWm44SFdENE95elJneDhPLWd6bDh0UlVmbUZFaFVTOTVNNGpYYWtLZVkxbXVVTTJGaHZETVNuWDBRV0dTYm96RGM?oc=5",
+          "source": "Financial Times",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 23, 2026 · 02:00 BRT",
+          "pub_date": "2026-12-23",
+          "pub_ts": 1798002059,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Adnoc Seeks to Purchase Two Older LNG Ships for Hormuz Runs - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWEJXQ2RKY2toYkNTakdNdUxxWEp3MkZXenR2UjhKODhRQzBablQ1aUhCTWJjR19PU2Vfbm1uMmRsSURaTEpSVnlyUHRGUk1kUVJrUWNFTWhTckRyRGplR2lRTnYyNE9ETnlsbHVhYjJSOUtidTlfZmJHSG9RV0x5amdGT1ZuSFY4X3dsOTZsMG9fOTRPT3I4VkxMV3dBSUM2UENJS3g0cmhTdkhRM3dJ?oc=5",

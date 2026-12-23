@@ -9281,7 +9281,7 @@
       "pub_date": "2026-12-23"
     }
   },
-  "last_digest_success": true,
+  "last_digest_success": false,
   "last_digest_time": "2026-12-22T11:02:23.933860+00:00",
   "digest": {
     "digest": "Recent developments indicate a significant focus on Iran's military capabilities and funding mechanisms. Reports highlight the utilization of the country's oil wealth to finance a war machine, suggesting a strategic allocation of national resources towards military expansion. Concurrently, discussions surrounding potential military actions and their broader implications are emerging, with specific mention of a strike ordered by Netanyahu on the eve of Eisenkot's swearing-in. International engagement is also a key aspect, evidenced by a planned meeting between Trump and Israel's Eisenkot, with Iran and Gaza on the agenda. Furthermore, the intricate network of international arms deals involving Iran is being scrutinized, particularly concerning Russia's involvement and the role of key financial figures. The economic ramifications of these geopolitical tensions are also a point of concern, with projections that an Iran war could lead to increased grocery prices. Understanding the scale and sources of Iran's military budget is crucial in assessing the current geopolitical landscape and its potential future trajectory.",
@@ -9309,7 +9309,7 @@
       }
     ]
   },
-  "last_watch_success": true,
+  "last_watch_success": false,
   "last_watch_time": "2026-12-22T11:02:25.657989+00:00",
   "relevant_news": [
     {
@@ -9427,15 +9427,29 @@
       "sentiment_success": false
     }
   ],
-  "last_relevant_success": true,
+  "last_relevant_success": false,
   "last_relevant_time": "2026-12-22T11:02:26.094748+00:00",
-  "last_generated_date": "2026-12-22",
-  "last_generated_time": "2026-12-22T23:01:33.726689+00:00",
-  "last_run_success": true,
+  "last_generated_date": "2026-12-23",
+  "last_generated_time": "2026-12-23T08:01:42.254975+00:00",
+  "last_run_success": false,
   "themed_news_cache": [
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord - Axios",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMDA0NTlITmhaaWdjN0libE9hMHhfQUJid2FLMFlLMG9NSVl0b2VFRTVaaVQtRXRjTW5JeVM2TWZheWFWUTZySW9qOUlmbnVFbHhwc0tUUmRmanRVV0JHT005TkZ1TEk1aU4zcWdRM3dHVWJzSmtJR1dXaVk4WUtqWENn?oc=5",
+          "source": "Axios",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 23, 2026 · 07:15 BRT",
+          "pub_date": "2026-12-23",
+          "pub_ts": 1798020951,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
@@ -9613,6 +9627,20 @@
           "published": "Dec 17, 2026 · 15:39 BRT",
           "pub_date": "2026-12-17",
           "pub_ts": 1797532768,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Iran reportedly hits at least 8 oil tankers across Mideast within 24 hours - The Times of Israel",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWtPdVdEdDMwRG1aZTY5VThTMUEtNGlpb1VwODJDTnFxc2RhVHZDd0hJNV90SlBFcU9qb0ZlaEpyYmNHRWRsX2ZkTUV3WjhIUnFkVDV1MXl5Y1I3UmduNHh0WG9Ld2JEZGVYSU02X2VVcWI1YklJNWRTUDVDSmlXR25Jc25NcHdJS180ZGdCel9KSk9xWGZFZVUwMk5oNjZnWjBHSlVGOGnSAa4BQVVfeXFMTk5kV3VwYzJwQVBIZDB0b1J6TWliNC1ZM2NLTi1ZNC12c1UtV1V6T0tCTHcxMC1QTHlZRW5kU2FvT3F5dnhKR2tyTjR4ZzdKekRBSFF3VXlmOXhyYTBpY2pKNHRRaVdDSkwwa0djLXpGaHo0Y0hyNFFMdEx4WFliY0o3aTdLbXJsblE5UTN0V0hxd0ZBOGEtLXdWM1lOXzFlTzRjRjBHOENpcXdWN2tR?oc=5",
+          "source": "The Times of Israel",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 17, 2026 · 14:19 BRT",
+          "pub_date": "2026-12-17",
+          "pub_ts": 1797527940,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",

@@ -9279,6 +9279,36 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-23"
+    },
+    "https://www.reuters.com/world/americas/fertilizer-maker-cf-faces-dimmer-outlook-after-iran-war-windfall-2026-12-23/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-23"
+    },
+    "https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "axios.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-23"
+    },
+    "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685": {
+      "summary": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+      "tags": [
+        "extracted",
+        "cbc.ca"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-22"
     }
   },
   "last_digest_success": true,
@@ -9432,7 +9462,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-23T12:04:19.048460+00:00",
   "last_generated_date": "2026-12-23",
-  "last_generated_time": "2026-12-23T09:01:56.148672+00:00",
+  "last_generated_time": "2026-12-23T10:02:02.283312+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -9475,6 +9505,20 @@
           "published": "Dec 22, 2026 · 17:10 BRT",
           "pub_date": "2026-12-22",
           "pub_ts": 1797970200,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Several tankers hit off Iraq and UAE in latest Gulf escalation - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 22, 2026 · 11:38 BRT",
+          "pub_date": "2026-12-22",
+          "pub_ts": 1797950284,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",

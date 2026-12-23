@@ -8921,7 +8921,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-21"
+      "pub_date": "2026-12-22"
     },
     "https://www.jpost.com/middle-east/article-918870": {
       "summary": "Iraqi Prime Minister Ali al Zaidi has pledged to end internal displacement by 2027 and instructed the governors of Nineveh, Anbar, and Saladin to expedite the return of displaced families.",
@@ -9245,6 +9245,26 @@
       "tags": [
         "extracted",
         "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-22"
+    },
+    "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-23"
+    },
+    "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "ft.com"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,

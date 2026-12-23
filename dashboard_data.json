@@ -9281,46 +9281,65 @@
       "pub_date": "2026-12-23"
     }
   },
-  "last_digest_success": false,
-  "last_digest_time": "2026-12-22T11:02:23.933860+00:00",
+  "last_digest_success": true,
+  "last_digest_time": "2026-12-23T12:04:17.101377+00:00",
   "digest": {
-    "digest": "Recent developments indicate a significant focus on Iran's military capabilities and funding mechanisms. Reports highlight the utilization of the country's oil wealth to finance a war machine, suggesting a strategic allocation of national resources towards military expansion. Concurrently, discussions surrounding potential military actions and their broader implications are emerging, with specific mention of a strike ordered by Netanyahu on the eve of Eisenkot's swearing-in. International engagement is also a key aspect, evidenced by a planned meeting between Trump and Israel's Eisenkot, with Iran and Gaza on the agenda. Furthermore, the intricate network of international arms deals involving Iran is being scrutinized, particularly concerning Russia's involvement and the role of key financial figures. The economic ramifications of these geopolitical tensions are also a point of concern, with projections that an Iran war could lead to increased grocery prices. Understanding the scale and sources of Iran's military budget is crucial in assessing the current geopolitical landscape and its potential future trajectory.",
+    "digest": "Recent reports indicate Iran has stated that an attack resulting in Iranian casualties in Iraq will not go unanswered, signaling a potential escalation. Concurrently, oil prices have seen a decrease as President Trump downplayed the immediate likelihood of military action against Iran. The International Energy Agency has warned of a significant and prolonged \"dark and long shadow\" on energy supplies should a conflict with Iran occur. In Israel, internal political discourse regarding a potential war with Iran is ongoing, with differing views on the strategic benefits and costs of military action, particularly concerning Iran's underground weapons facilities. Discussions regarding military aid to Israel are also on the agenda, with President Trump set to confer with Israeli official Gadi Eisenkot. Furthermore, attention is being drawn to Iran's military budget and its strategic planning. The political landscape in the US concerning Iran is also evolving, with Democrats preparing to take control of the Senate, potentially influencing policy discussions.",
     "top_themes": [
-      "Iran's Military Funding",
-      "International Relations",
-      "Economic Impact"
+      "Iran-US Tensions",
+      "Energy Market Impact",
+      "Israeli Political Dynamics"
     ],
     "next_events": [
       {
-        "title": "US-Israel Policy Alignment on Iran",
-        "description": "Upcoming meetings between Donald Trump and Israeli figures like Gadi Eisenkot signal potential shifts in joint strategy regarding Iran and Gaza. Analysts should monitor any emerging consensus on military actions, diplomatic pressures, or red lines that could escalate regional hostilities."
+        "title": "Iranian Retaliation for Iraq Strike",
+        "description": "Iran has vowed that the attack resulting in the deaths of Iranians in Iraq will not go unanswered. Analysts should monitor for proxy strikes or direct asymmetric responses against regional targets, which could trigger a wider military escalation."
       },
       {
-        "title": "Escalation of Economic and Supply Chain Pressures",
-        "description": "Experts highlight that an ongoing Iran conflict will likely impact global commodities, directly raising everyday costs like grocery bills. Observers should track energy market fluctuations, shipping disruptions in critical Middle Eastern waterways, and inflation metrics linked to geopolitical instability."
+        "title": "US Political Shifts and Hegseth Testimony",
+        "description": "With Democrats preparing to take Senate control, Hegseth has been called to testify regarding the Iran war posture. This proceeding will provide critical insights into future US military commitments, oversight, and legislative constraints on executive war powers."
       },
       {
-        "title": "Iran's Military Budget and Resource Control",
-        "description": "Recent reports reveal how Iran's military has seized domestic oil wealth and structured its budget to fuel a sustained war machine. Analysts must watch for internal financial vulnerabilities, oil export enforcement, and signs of economic strain on Tehran's proxy networks and military capabilities."
+        "title": "Global Energy Market and IEA Supply Shock Warnings",
+        "description": "The IEA has warned of a 'dark and long shadow' from an energy supply shock resulting from conflict with Iran. Watch for volatility in oil prices, inventory shifts, and OPEC+ production adjustments despite temporary price drops driven by political rhetoric."
       },
       {
-        "title": "Russia-Iran Defense and Weapons Procurement",
-        "description": "Investigations into billionaires facilitating weapons deals between Russia and Iran underscore deepening military cooperation. Intelligence dashboards should track arms transfers, financial transactions, and technological exchanges that strengthen both nations' defense postures amid ongoing sanctions."
+        "title": "Israeli Political Debates on Preemptive Action",
+        "description": "Internal disagreements between figures like Benjamin Netanyahu and Gadi Eisenkot highlight the debate over acting against Iran's underground weapon assets without an imminent threat. Observers should track Israeli defense posture changes and discussions surrounding US military aid."
       }
     ]
   },
-  "last_watch_success": false,
-  "last_watch_time": "2026-12-22T11:02:25.657989+00:00",
+  "last_watch_success": true,
+  "last_watch_time": "2026-12-23T12:04:18.631664+00:00",
   "relevant_news": [
     {
-      "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
-      "url": "https://www.reuters.com/world/middle-east/trump-israels-eisenkot-meet-first-time-with-iran-gaza-agenda-2026-12-22/",
+      "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA - Financial Times",
+      "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "domain": "ft.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=ft.com",
+      "published": "Dec 23, 2026 · 02:00 BRT",
+      "pub_date": "2026-12-23",
+      "pub_ts": 1798002059,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "ft.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/iran-condemns-us-attack-iraq-that-killed-three-iranians-2026-12-22/",
       "source": "Reuters",
       "domain": "reuters.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 22, 2026 · 07:24 BRT",
+      "published": "Dec 22, 2026 · 21:52 BRT",
       "pub_date": "2026-12-22",
-      "pub_ts": 1797935062,
+      "pub_ts": 1797987128,
       "summary": "",
       "tags": [
         "extracted",
@@ -9332,14 +9351,14 @@
       "sentiment_success": false
     },
     {
-      "title": "Opinion | The Iran War Will Raise Your Grocery Bill - WSJ",
-      "url": "https://www.wsj.com/opinion/the-iran-war-will-raise-your-grocery-bill-209a09d2",
+      "title": "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran - WSJ",
+      "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52",
       "source": "WSJ",
       "domain": "wsj.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
-      "published": "Dec 21, 2026 · 14:47 BRT",
-      "pub_date": "2026-12-21",
-      "pub_ts": 1797875220,
+      "published": "Dec 23, 2026 · 05:48 BRT",
+      "pub_date": "2026-12-23",
+      "pub_ts": 1798015680,
       "summary": "",
       "tags": [
         "extracted",
@@ -9351,18 +9370,18 @@
       "sentiment_success": false
     },
     {
-      "title": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in - Axios",
-      "url": "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot",
-      "source": "Axios",
-      "domain": "axios.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=axios.com",
-      "published": "Dec 21, 2026 · 16:54 BRT",
-      "pub_date": "2026-12-21",
-      "pub_ts": 1797882894,
+      "title": "Hegseth Called to Testify on Iran War as Democrats Prepare to Take Senate Control - WSJ",
+      "url": "https://www.wsj.com/politics/national-security/hegseth-called-to-testify-on-iran-war-as-democrats-prepare-to-take-senate-control-77eac695",
+      "source": "WSJ",
+      "domain": "wsj.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
+      "published": "Dec 22, 2026 · 16:28 BRT",
+      "pub_date": "2026-12-22",
+      "pub_ts": 1797967680,
       "summary": "",
       "tags": [
         "extracted",
-        "axios.com"
+        "wsj.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -9370,56 +9389,39 @@
       "sentiment_success": false
     },
     {
-      "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 21, 2026 · 07:17 BRT",
-      "pub_date": "2026-12-21",
-      "pub_ts": 1797848279,
-      "summary": "",
+      "title": "Why are Benjamin Netanyahu, Gadi Eisenkot battling it out over possible war with Iran? - The Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-919035",
+      "source": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
+      "published": "Dec 22, 2026 · 13:43 BRT",
+      "pub_date": "2026-12-22",
+      "pub_ts": 1797957834,
+      "summary": "Eisenkot and Zamir understand Netanyahu’s argument about Iran moving weapons assets underground, but believe the costs of acting with no imminent threat far exceed the questionable benefits.",
       "tags": [
-        "extracted",
-        "nytimes.com"
+        "Benjamin Netanyahu",
+        "IDF",
+        "Iran",
+        "Gadi Eisenkot",
+        "Donald Trump"
       ],
       "sentiment": "neutral",
       "_rank": 0,
-      "full_text": "",
       "sentiment_success": false
     },
     {
-      "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 21, 2026 · 07:01 BRT",
-      "pub_date": "2026-12-21",
-      "pub_ts": 1797847278,
+      "title": "Trump Says He’ll Discuss Military Aid With Israel’s Eisenkot - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/trump-says-he-ll-discuss-military-aid-with-israel-s-eisenkot",
+      "source": "Bloomberg",
+      "domain": "bloomberg.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
+      "published": "Dec 23, 2026 · 05:58 BRT",
+      "pub_date": "2026-12-23",
+      "pub_ts": 1798016334,
       "summary": "",
       "tags": [
         "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "What We Know About Iran’s Military Budget - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 21, 2026 · 07:17 BRT",
-      "pub_date": "2026-12-21",
-      "pub_ts": 1797848279,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
+        "bloomberg.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -9427,11 +9429,11 @@
       "sentiment_success": false
     }
   ],
-  "last_relevant_success": false,
-  "last_relevant_time": "2026-12-22T11:02:26.094748+00:00",
+  "last_relevant_success": true,
+  "last_relevant_time": "2026-12-23T12:04:19.048460+00:00",
   "last_generated_date": "2026-12-23",
-  "last_generated_time": "2026-12-23T08:01:42.254975+00:00",
-  "last_run_success": false,
+  "last_generated_time": "2026-12-23T09:01:56.148672+00:00",
+  "last_run_success": true,
   "themed_news_cache": [
     {
       "theme": "Oil",
@@ -12820,6 +12822,20 @@
     {
       "theme": "LNG",
       "articles": [
+        {
+          "title": "Fertilizer maker CF faces dimmer outlook after Iran war windfall - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSm10LS1hVjVUV2N3QmZTRklfU2FDZ2tRb3JBWGpSREtTN3d2TWJORlk3T3V2MnBVQzNhVUZBY2luaE1wMUhkenlzWDhxbFpRUHBONzAtWm1PUVhncnduSGZnTHZlVElpdWJrdmlIaWo2ZFpCNHNCM2FQeTlNbWk1ekZDMDlrNGdCdXhDYjlOTnQxMjBHbERnRUp4WXdTQ193LUt6QnFzRHJiTWJ0eE95V01NY2hmQQ?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 23, 2026 · 08:14 BRT",
+          "pub_date": "2026-12-23",
+          "pub_ts": 1798024474,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA - Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1dNMnJuMnRzZERvTHIxMGtfeEt6VHpnTkRjNmtmdTE3MnFJMGpmMXdoUGxFVW16RGNzTFBPeWd3M1dkWm44SFdENE95elJneDhPLWd6bDh0UlVmbUZFaFVTOTVNNGpYYWtLZVkxbXVVTTJGaHZETVNuWDBRV0dTYm96RGM?oc=5",

@@ -9359,48 +9359,92 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-24"
+    },
+    "https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-real-losers-of-the-iran-war.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-24"
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-23T12:04:17.101377+00:00",
+  "last_digest_time": "2026-12-24T11:03:10.218025+00:00",
   "digest": {
-    "digest": "Recent reports indicate Iran has stated that an attack resulting in Iranian casualties in Iraq will not go unanswered, signaling a potential escalation. Concurrently, oil prices have seen a decrease as President Trump downplayed the immediate likelihood of military action against Iran. The International Energy Agency has warned of a significant and prolonged \"dark and long shadow\" on energy supplies should a conflict with Iran occur. In Israel, internal political discourse regarding a potential war with Iran is ongoing, with differing views on the strategic benefits and costs of military action, particularly concerning Iran's underground weapons facilities. Discussions regarding military aid to Israel are also on the agenda, with President Trump set to confer with Israeli official Gadi Eisenkot. Furthermore, attention is being drawn to Iran's military budget and its strategic planning. The political landscape in the US concerning Iran is also evolving, with Democrats preparing to take control of the Senate, potentially influencing policy discussions.",
+    "digest": "Recent developments indicate heightened military readiness concerning Iran, with the IDF chief signaling potential imminent action to new pilots. This comes amidst ongoing discussions about the potential economic fallout of an Iran war, with warnings of a significant and prolonged energy supply shock. Oil prices experienced a decline following statements ruling out immediate military intervention against Iran. The broader implications of unfinished conflicts in 2027 are also being considered. While specific diplomatic updates from involved parties are not detailed in the provided information, the economic impact extends to sectors beyond energy, with fertilizer manufacturers facing altered market conditions. The potential losers of such a conflict are also a subject of analysis, suggesting a wide-ranging impact.",
     "top_themes": [
-      "Iran-US Tensions",
-      "Energy Market Impact",
-      "Israeli Political Dynamics"
+      "Geopolitical Tensions",
+      "Energy Markets",
+      "Military Readiness"
     ],
     "next_events": [
       {
-        "title": "Iranian Retaliation for Iraq Strike",
-        "description": "Iran has vowed that the attack resulting in the deaths of Iranians in Iraq will not go unanswered. Analysts should monitor for proxy strikes or direct asymmetric responses against regional targets, which could trigger a wider military escalation."
+        "title": "US Military Posture and Trump Administration Policy Shifts",
+        "description": "Although recent reports indicate that immediate military action has been ruled out, markets and analysts remain highly sensitive to potential policy reversals. Watch for changes in rhetoric from Washington, intelligence assessments regarding proxy threats, and any sudden deployments that could signal a pivot toward direct conflict."
       },
       {
-        "title": "US Political Shifts and Hegseth Testimony",
-        "description": "With Democrats preparing to take Senate control, Hegseth has been called to testify regarding the Iran war posture. This proceeding will provide critical insights into future US military commitments, oversight, and legislative constraints on executive war powers."
+        "title": "IDF Readiness and Regional Escalation Indicators",
+        "description": "Statements from military leadership, such as the IDF chief's remarks to new pilots, suggest active preparations for potential confrontations with Iran. Observers should monitor northern border tensions, troop movements, and allied intelligence sharing for signs of an imminent pre-emptive or retaliatory strike."
       },
       {
-        "title": "Global Energy Market and IEA Supply Shock Warnings",
-        "description": "The IEA has warned of a 'dark and long shadow' from an energy supply shock resulting from conflict with Iran. Watch for volatility in oil prices, inventory shifts, and OPEC+ production adjustments despite temporary price drops driven by political rhetoric."
-      },
-      {
-        "title": "Israeli Political Debates on Preemptive Action",
-        "description": "Internal disagreements between figures like Benjamin Netanyahu and Gadi Eisenkot highlight the debate over acting against Iran's underground weapon assets without an imminent threat. Observers should track Israeli defense posture changes and discussions surrounding US military aid."
+        "title": "Global Energy Markets and Supply Chain Volatility",
+        "description": "The IEA's warnings regarding a long-lasting energy supply shock underscore the vulnerability of global markets to Middle Eastern instability. Key indicators to watch include fluctuations in oil prices, disruptions in key shipping lanes like the Strait of Hormuz, and subsequent impacts on related commodities such as agricultural fertilizers."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-23T12:04:18.631664+00:00",
+  "last_watch_time": "2026-12-24T11:03:11.556546+00:00",
   "relevant_news": [
+    {
+      "title": "Video: Opinion | Tom Friedman Names the Real Losers of the Iran War - The New York Times",
+      "url": "https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-real-losers-of-the-iran-war.html",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
+      "published": "Dec 24, 2026 · 07:03 BRT",
+      "pub_date": "2026-12-24",
+      "pub_ts": 1798106617,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ",
+      "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52",
+      "source": "WSJ",
+      "domain": "wsj.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
+      "published": "Dec 23, 2026 · 17:13 BRT",
+      "pub_date": "2026-12-23",
+      "pub_ts": 1798056780,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
     {
       "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA - Financial Times",
       "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
       "source": "Financial Times",
       "domain": "ft.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=ft.com",
-      "published": "Dec 23, 2026 · 02:00 BRT",
+      "published": "Dec 23, 2026 · 02:01 BRT",
       "pub_date": "2026-12-23",
-      "pub_ts": 1798002059,
+      "pub_ts": 1798002076,
       "summary": "",
       "tags": [
         "extracted",
@@ -9412,14 +9456,14 @@
       "sentiment_success": false
     },
     {
-      "title": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
-      "url": "https://www.reuters.com/world/middle-east/iran-condemns-us-attack-iraq-that-killed-three-iranians-2026-12-22/",
+      "title": "Fertilizer maker CF faces dimmer outlook after Iran war windfall - Reuters",
+      "url": "https://www.reuters.com/world/americas/fertilizer-maker-cf-faces-dimmer-outlook-after-iran-war-windfall-2026-12-23/",
       "source": "Reuters",
       "domain": "reuters.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 22, 2026 · 21:52 BRT",
-      "pub_date": "2026-12-22",
-      "pub_ts": 1797987128,
+      "published": "Dec 23, 2026 · 08:38 BRT",
+      "pub_date": "2026-12-23",
+      "pub_ts": 1798025924,
       "summary": "",
       "tags": [
         "extracted",
@@ -9431,77 +9475,18 @@
       "sentiment_success": false
     },
     {
-      "title": "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran - WSJ",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52",
-      "source": "WSJ",
-      "domain": "wsj.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
-      "published": "Dec 23, 2026 · 05:48 BRT",
+      "title": "IDF chief tells new pilots they may be needed for action soon, hinting at war with Iran - The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/idf-chief-tells-new-pilots-they-may-be-needed-for-action-soon-hinting-at-war-with-iran/",
+      "source": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=timesofisrael.com",
+      "published": "Dec 23, 2026 · 10:16 BRT",
       "pub_date": "2026-12-23",
-      "pub_ts": 1798015680,
+      "pub_ts": 1798031808,
       "summary": "",
       "tags": [
         "extracted",
-        "wsj.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Hegseth Called to Testify on Iran War as Democrats Prepare to Take Senate Control - WSJ",
-      "url": "https://www.wsj.com/politics/national-security/hegseth-called-to-testify-on-iran-war-as-democrats-prepare-to-take-senate-control-77eac695",
-      "source": "WSJ",
-      "domain": "wsj.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
-      "published": "Dec 22, 2026 · 16:28 BRT",
-      "pub_date": "2026-12-22",
-      "pub_ts": 1797967680,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "wsj.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Why are Benjamin Netanyahu, Gadi Eisenkot battling it out over possible war with Iran? - The Jerusalem Post",
-      "url": "https://www.jpost.com/israel-news/defense-news/article-919035",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 22, 2026 · 13:43 BRT",
-      "pub_date": "2026-12-22",
-      "pub_ts": 1797957834,
-      "summary": "Eisenkot and Zamir understand Netanyahu’s argument about Iran moving weapons assets underground, but believe the costs of acting with no imminent threat far exceed the questionable benefits.",
-      "tags": [
-        "Benjamin Netanyahu",
-        "IDF",
-        "Iran",
-        "Gadi Eisenkot",
-        "Donald Trump"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "sentiment_success": false
-    },
-    {
-      "title": "Trump Says He’ll Discuss Military Aid With Israel’s Eisenkot - Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-22/trump-says-he-ll-discuss-military-aid-with-israel-s-eisenkot",
-      "source": "Bloomberg",
-      "domain": "bloomberg.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
-      "published": "Dec 23, 2026 · 05:58 BRT",
-      "pub_date": "2026-12-23",
-      "pub_ts": 1798016334,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "bloomberg.com"
+        "timesofisrael.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -9510,9 +9495,9 @@
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-23T12:04:19.048460+00:00",
-  "last_generated_date": "2026-12-23",
-  "last_generated_time": "2026-12-23T23:01:50.196686+00:00",
+  "last_relevant_time": "2026-12-24T11:03:11.873318+00:00",
+  "last_generated_date": "2026-12-24",
+  "last_generated_time": "2026-12-24T08:01:43.529120+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

@@ -9402,6 +9402,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-24"
+    },
+    "https://www.nytimes.com/video/opinion/100000011344083/trump-may-have-to-eat-crow-on-iran.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-24"
     }
   },
   "last_digest_success": true,
@@ -9530,7 +9540,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-24T11:03:11.873318+00:00",
   "last_generated_date": "2026-12-24",
-  "last_generated_time": "2026-12-24T19:01:40.546238+00:00",
+  "last_generated_time": "2026-12-24T20:01:51.674651+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

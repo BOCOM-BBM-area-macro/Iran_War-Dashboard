@@ -683,5 +683,74 @@
         }
       ]
     }
-  ]
+  ],
+  "last_digest_success": true,
+  "last_digest_time": "2026-12-25T11:01:42.699385+00:00",
+  "digest": {
+    "digest": "Recent reports indicate escalating threats against journalists reporting on Iran, with specific allegations of death threats and potential intelligence operations targeting BBC personnel. This situation highlights significant concerns regarding the safety of media professionals operating in or reporting on the region. The BBC has formally appealed to the United Nations concerning these threats, underscoring the severity of the situation and the international dimension of the issue. While one perspective suggests that the primary \"losers\" of a potential Iran conflict are not explicitly defined, the focus on journalist safety and international appeals points to a complex geopolitical environment. There are no explicit updates on diplomatic stances from the involved parties regarding the war itself, but the international appeal to the UN signifies a diplomatic engagement concerning the safety of reporting and the potential for silencing critical voices. The situation underscores the risks faced by those documenting events in volatile regions and the international bodies being engaged to address these concerns.",
+    "top_themes": [
+      "Journalist Safety",
+      "International Relations",
+      "Media Threats"
+    ],
+    "next_events": [
+      {
+        "title": "Escalation of Transnational Threats Against Media Personnel",
+        "description": "The BBC's urgent appeal to the UN highlights an alarming escalation in direct military threats, targeted harassment, and intelligence operations directed at journalists and their families. Analysts should monitor for potential physical attacks, cyber operations, or further diplomatic measures as international media organizations demand greater protection and accountability for state-sponsored intimidation."
+      },
+      {
+        "title": "Strategic Assessments of Regional Conflict Outcomes",
+        "description": "Opinion and strategic analysis from prominent commentators, such as Tom Friedman, are shifting focus toward the long-term geopolitical and economic fallout of the Iran conflict. Intelligence teams should track how these narratives influence Western policy debates, public opinion, and the diplomatic posture of regional actors regarding deterrence and future escalations."
+      }
+    ]
+  },
+  "last_watch_success": true,
+  "last_watch_time": "2026-12-25T11:01:45.584529+00:00",
+  "relevant_news": [
+    {
+      "title": "Video: Opinion | Tom Friedman Names the Real Losers of the Iran War - The New York Times",
+      "url": "https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-real-losers-of-the-iran-war.html",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
+      "published": "Dec 24, 2026 · 07:03 BRT",
+      "pub_date": "2026-12-24",
+      "pub_ts": 1798106617,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "BBC appeals to UN over Iranian military threats, 'unprecedented' death threats against journalists - The Jerusalem Post",
+      "url": "https://www.jpost.com/international/article-919345",
+      "source": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
+      "published": "Dec 25, 2026 · 02:59 BRT",
+      "pub_date": "2026-12-25",
+      "pub_ts": 1798178383,
+      "summary": "The BBC said its journalists and their families face escalating harassment, death threats, and potential intelligence operations aimed at silencing their reporting.",
+      "tags": [
+        "Iran",
+        "United Nations",
+        "Tehran",
+        "London",
+        "journalism"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "sentiment_success": false
+    }
+  ],
+  "last_relevant_success": true,
+  "last_relevant_time": "2026-12-25T11:01:45.879618+00:00",
+  "last_generated_date": "2026-12-25",
+  "last_generated_time": "2026-12-25T08:01:24.267766+00:00",
+  "last_run_success": true
 }

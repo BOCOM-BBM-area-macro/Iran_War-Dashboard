@@ -152,12 +152,79 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-19"
+    },
+    "https://www.nytimes.com/video/opinion/100000011344083/trump-may-have-to-eat-crow-on-iran.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-24"
+    },
+    "https://www.jpost.com/international/article-919345": {
+      "summary": "The BBC said its journalists and their families face escalating harassment, death threats, and potential intelligence operations aimed at silencing their reporting.",
+      "tags": [
+        "Iran",
+        "United Nations",
+        "Tehran",
+        "London",
+        "journalism"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-25"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-24"
+    },
+    "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "ft.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-25"
+    },
+    "https://www.wsj.com/opinion/the-iran-war-will-raise-your-grocery-bill-209a09d2": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-21"
     }
   },
   "themed_news_cache": [
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "Energy-importing countries paid $680bn extra for fuel in 2026 - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnR1N3FPaFdrYXBLelZKMjFMbUxHV1EtMnpDd3I3R3c4VHNyU21jcnJmRDNVVG00aktfUkZQSDZxcElyTGpmTW5udEtIV254bXFpUWt6WE1wbWtGMFpPU1BCbmlXSGFSVU9OWnVEMWRBczVXUTBhUWJhRlQxcE5OYlhUWWw?oc=5",
+          "source": "Financial Times",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 25, 2026 · 02:00 BRT",
+          "pub_date": "2026-12-25",
+          "pub_ts": 1798174818,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",

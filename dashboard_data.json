@@ -18,7 +18,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-25"
+      "pub_date": "2026-12-24"
     },
     "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html": {
       "summary": "",
@@ -318,6 +318,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-21"
+    },
+    "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-26"
     }
   },
   "themed_news_cache": [
@@ -911,6 +921,6 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-26T11:03:01.662334+00:00",
   "last_generated_date": "2026-12-26",
-  "last_generated_time": "2026-12-26T11:01:38.390773+00:00",
+  "last_generated_time": "2026-12-26T12:01:43.925493+00:00",
   "last_run_success": true
 }

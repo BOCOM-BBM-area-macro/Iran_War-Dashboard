@@ -787,37 +787,83 @@
     }
   ],
   "last_digest_success": true,
-  "last_digest_time": "2026-12-25T11:01:42.699385+00:00",
+  "last_digest_time": "2026-12-26T11:02:59.846753+00:00",
   "digest": {
-    "digest": "Recent reports indicate escalating threats against journalists reporting on Iran, with specific allegations of death threats and potential intelligence operations targeting BBC personnel. This situation highlights significant concerns regarding the safety of media professionals operating in or reporting on the region. The BBC has formally appealed to the United Nations concerning these threats, underscoring the severity of the situation and the international dimension of the issue. While one perspective suggests that the primary \"losers\" of a potential Iran conflict are not explicitly defined, the focus on journalist safety and international appeals points to a complex geopolitical environment. There are no explicit updates on diplomatic stances from the involved parties regarding the war itself, but the international appeal to the UN signifies a diplomatic engagement concerning the safety of reporting and the potential for silencing critical voices. The situation underscores the risks faced by those documenting events in volatile regions and the international bodies being engaged to address these concerns.",
+    "digest": "Recent reports indicate continued engagement by Iran-backed militias in regional conflicts, with an Iran-backed Iraqi militia claiming responsibility for an attack on a U.S. base in Kuwait. Concurrently, Iran is reportedly facing internal challenges, with a focus on its domestic suppression of dissent alongside its international activities. The geopolitical landscape is further complicated by the intersection of Iranian drone technology and U.S. political considerations, impacting artificial intelligence ambitions in the Gulf region. These developments highlight a complex dynamic where Iran's external actions are intertwined with its internal governance and its strategic interactions with global powers, particularly the United States. The situation underscores ongoing tensions and the multifaceted nature of Iran's role in regional and international affairs.",
     "top_themes": [
-      "Journalist Safety",
-      "International Relations",
-      "Media Threats"
+      "Iran's Regional Actions",
+      "Internal Iranian Politics",
+      "US-Iran Relations"
     ],
     "next_events": [
       {
-        "title": "Escalation of Transnational Threats Against Media Personnel",
-        "description": "The BBC's urgent appeal to the UN highlights an alarming escalation in direct military threats, targeted harassment, and intelligence operations directed at journalists and their families. Analysts should monitor for potential physical attacks, cyber operations, or further diplomatic measures as international media organizations demand greater protection and accountability for state-sponsored intimidation."
+        "title": "Escalation of Regional Proxy Attacks on U.S. Assets",
+        "description": "Recent claims by Iran-backed Iraqi militias regarding attacks on U.S. bases in Kuwait signal a persistent threat to regional coalition forces. Analysts should monitor for increased drone and missile activity targeting U.S. military infrastructure in the Gulf, as well as shifts in the rules of engagement for regional defense systems."
       },
       {
-        "title": "Strategic Assessments of Regional Conflict Outcomes",
-        "description": "Opinion and strategic analysis from prominent commentators, such as Tom Friedman, are shifting focus toward the long-term geopolitical and economic fallout of the Iran conflict. Intelligence teams should track how these narratives influence Western policy debates, public opinion, and the diplomatic posture of regional actors regarding deterrence and future escalations."
+        "title": "Impact of Iranian Drone Warfare on Gulf AI and Critical Infrastructure",
+        "description": "The intersection of Iranian drone threats and the Gulf's rapid adoption of artificial intelligence introduces new vulnerabilities for critical infrastructure. Observers should track how regional governments integrate AI into air defense networks and whether security concerns begin to disrupt foreign tech investments."
+      },
+      {
+        "title": "Domestic Crackdowns and Regime Stability in Iran",
+        "description": "While engaged in external confrontations, Tehran continues a relentless campaign of suppressing internal dissent. Analysts must watch for signs of civil unrest, labor strikes, or coordinated opposition movements that could destabilize the regime from within, potentially altering its calculus regarding foreign wars."
+      },
+      {
+        "title": "Shifts in Gulf Energy Dynamics and U.S. Trade",
+        "description": "Strategic maneuvers by gas-rich states like Qatar to purchase American energy highlight complex economic realignments amid regional instability. Intelligence professionals should monitor how energy trade flows adapt to ongoing Middle East tensions and potential disruptions in vital shipping lanes."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-25T11:01:45.584529+00:00",
+  "last_watch_time": "2026-12-26T11:03:01.337387+00:00",
   "relevant_news": [
     {
-      "title": "Video: Opinion | Tom Friedman Names the Real Losers of the Iran War - The New York Times",
-      "url": "https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-real-losers-of-the-iran-war.html",
+      "title": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
+      "url": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886",
+      "source": "WSJ",
+      "domain": "wsj.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
+      "published": "Dec 26, 2026 · 06:01 BRT",
+      "pub_date": "2026-12-26",
+      "pub_ts": 1798275689,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/drone-attacks-kuwait-were-launched-iraqi-territory-kuwait-foreign-ministry-says-2026-12-25/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 25, 2026 · 21:34 BRT",
+      "pub_date": "2026-12-25",
+      "pub_ts": 1798245262,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
       "source": "The New York Times",
       "domain": "nytimes.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 24, 2026 · 07:03 BRT",
-      "pub_date": "2026-12-24",
-      "pub_ts": 1798106617,
+      "published": "Dec 25, 2026 · 12:30 BRT",
+      "pub_date": "2026-12-25",
+      "pub_ts": 1798212656,
       "summary": "",
       "tags": [
         "extracted",
@@ -827,32 +873,11 @@
       "_rank": 0,
       "full_text": "",
       "sentiment_success": false
-    },
-    {
-      "title": "BBC appeals to UN over Iranian military threats, 'unprecedented' death threats against journalists - The Jerusalem Post",
-      "url": "https://www.jpost.com/international/article-919345",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 25, 2026 · 02:59 BRT",
-      "pub_date": "2026-12-25",
-      "pub_ts": 1798178383,
-      "summary": "The BBC said its journalists and their families face escalating harassment, death threats, and potential intelligence operations aimed at silencing their reporting.",
-      "tags": [
-        "Iran",
-        "United Nations",
-        "Tehran",
-        "London",
-        "journalism"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "sentiment_success": false
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-25T11:01:45.879618+00:00",
-  "last_generated_date": "2026-12-25",
-  "last_generated_time": "2026-12-25T23:01:30.417352+00:00",
+  "last_relevant_time": "2026-12-26T11:03:01.662334+00:00",
+  "last_generated_date": "2026-12-26",
+  "last_generated_time": "2026-12-26T08:01:26.640928+00:00",
   "last_run_success": true
 }

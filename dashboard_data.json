@@ -1,15 +1,5 @@
 {
   "news_cache": {
-    "https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-real-losers-of-the-iran-war.html": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-24"
-    },
     "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886": {
       "summary": "",
       "tags": [
@@ -20,7 +10,7 @@
       "sentiment_success": false,
       "pub_date": "2026-12-26"
     },
-    "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html": {
+    "https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html": {
       "summary": "",
       "tags": [
         "extracted",
@@ -28,9 +18,9 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-24"
+      "pub_date": "2026-12-26"
     },
-    "https://www.reuters.com/business/energy/us-iran-war-triggers-profound-shift-energy-markets-iea-chief-tells-ft-2026-12-23/": {
+    "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/": {
       "summary": "",
       "tags": [
         "extracted",
@@ -38,9 +28,9 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-24"
+      "pub_date": "2026-12-26"
     },
-    "https://www.reuters.com/world/europe/2027-year-unfinished-wars-2026-12-23/": {
+    "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/": {
       "summary": "",
       "tags": [
         "extracted",
@@ -48,215 +38,9 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-23"
-    },
-    "https://www.timesofisrael.com/liveblog_entry/eisenkot-convenes-security-cabinet-reportedly-putting-together-military-campaign-to-support-us-blockade-on-iran/": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "timesofisrael.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-24"
-    },
-    "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "ft.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-23"
-    },
-    "https://www.jpost.com/middle-east/iran-news/article-919299": {
-      "summary": "Ahead of the first anniversary of Iran's economic protests, a UN mission accused Tehran of using the US-Israel conflict to fast-track executions, silence dissent, and obscure the death toll.",
-      "tags": [
-        "Human rights",
-        "Iran",
-        "United States",
-        "protests",
-        "Tehran"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-24"
-    },
-    "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-24"
-    },
-    "https://www.reuters.com/world/americas/fertilizer-maker-cf-faces-dimmer-outlook-after-iran-war-windfall-2026-12-23/": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-23"
-    },
-    "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-19"
-    },
-    "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "wsj.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-18"
-    },
-    "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-21"
-    },
-    "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-21"
-    },
-    "https://www.timesofisrael.com/senate-to-investigate-how-trump-took-us-to-war-in-iran-senior-democrat-says/": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "timesofisrael.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-19"
-    },
-    "https://www.nytimes.com/video/opinion/100000011344083/trump-may-have-to-eat-crow-on-iran.html": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-24"
-    },
-    "https://www.jpost.com/international/article-919345": {
-      "summary": "The BBC said its journalists and their families face escalating harassment, death threats, and potential intelligence operations aimed at silencing their reporting.",
-      "tags": [
-        "Iran",
-        "United Nations",
-        "Tehran",
-        "London",
-        "journalism"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-25"
-    },
-    "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "bloomberg.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-24"
-    },
-    "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "ft.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-25"
-    },
-    "https://www.wsj.com/opinion/the-iran-war-will-raise-your-grocery-bill-209a09d2": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "wsj.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-21"
-    },
-    "https://www.wsj.com/world/middle-east/iraq-feels-the-squeeze-as-american-pressure-on-iran-builds-a20bd4af": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "wsj.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-23"
-    },
-    "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-21"
-    },
-    "https://www.timesofisrael.com/eisenkot-briefs-security-cabinet-on-trump-talks-said-to-advance-iran-strike-plans/": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "timesofisrael.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-25"
+      "pub_date": "2026-12-26"
     },
     "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-25"
-    },
-    "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html": {
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "sentiment_success": false,
-      "pub_date": "2026-12-22"
-    },
-    "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html": {
       "summary": "",
       "tags": [
         "extracted",
@@ -276,17 +60,17 @@
       "sentiment_success": false,
       "pub_date": "2026-12-25"
     },
-    "https://www.timesofisrael.com/liberman-seeks-criminal-probe-of-netanyahu-over-last-minute-iran-strike-directive/": {
-      "summary": "",
+    "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004": {
+      "summary": "Iraq put its security and military forces on the highest alert on Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and threatened business partners of Prime Minister Ali al-Zaidi.",
       "tags": [
         "extracted",
-        "timesofisrael.com"
+        "cbc.ca"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-25"
+      "pub_date": "2026-12-26"
     },
-    "https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html": {
+    "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html": {
       "summary": "",
       "tags": [
         "extracted",
@@ -294,7 +78,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-26"
+      "pub_date": "2026-12-25"
     },
     "https://www.jpost.com/middle-east/article-919395": {
       "summary": "A potential US operation in Cuba could reshape perceptions of American military power, influence the Iran conflict, and affect Washington’s regional alliances.",
@@ -309,17 +93,27 @@
       "sentiment_success": false,
       "pub_date": "2026-12-26"
     },
-    "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot": {
+    "https://www.nytimes.com/video/opinion/100000011359082/tom-friedman-names-the-real-losers-of-the-iran-war.html": {
       "summary": "",
       "tags": [
         "extracted",
-        "axios.com"
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-24"
+    },
+    "https://www.wsj.com/opinion/the-iran-war-will-raise-your-grocery-bill-209a09d2": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-21"
     },
-    "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/": {
+    "https://www.reuters.com/business/energy/us-iran-war-triggers-profound-shift-energy-markets-iea-chief-tells-ft-2026-12-23/": {
       "summary": "",
       "tags": [
         "extracted",
@@ -327,27 +121,183 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-26"
+      "pub_date": "2026-12-24"
+    },
+    "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-21"
+    },
+    "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "ft.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-23"
     }
   },
+  "last_digest_success": true,
+  "last_digest_time": "2026-12-26T20:03:31.710580+00:00",
+  "digest": {
+    "digest": "Iraq has placed its security and military forces on the highest alert following threats from the Iran-backed militia Kataib Hezbollah. The militia warned individuals near the U.S. Embassy in Baghdad to relocate and targeted business partners of Prime Minister Ali al-Zaidi, who has been attempting to assert state control over armed factions. Kataib Hezbollah claimed responsibility for an attack on a U.S. base in Kuwait in response to perceived American aggression against Iraq. Concurrently, Iran's Foreign Affairs Minister appealed for calm and national cohesion in Iraq. The U.S. has stated there is no immediate plan for new military action against Iran. Separately, a potential U.S. military operation in Cuba is being closely watched by Middle Eastern countries, who see it as a test of U.S. resolve and its ability to manage multiple foreign policy challenges simultaneously. A successful operation could bolster U.S. standing and deter adversaries, while a setback might embolden Iran. The U.S. defense industry's integration of advanced technologies, including AI and drones, is also of significant interest to Middle Eastern nations.",
+    "top_themes": [
+      "Iran-backed militia activity in Iraq",
+      "US-Iran tensions and regional stability",
+      "US foreign policy and its global implications"
+    ],
+    "next_events": [
+      {
+        "title": "Iraqi Crackdown on Kataib Hezbollah and State Authority",
+        "description": "Prime Minister Ali al-Zaidi's efforts to enforce state control and disarm Iran-backed militias have triggered direct retaliatory threats and attacks on U.S. and allied targets. Analysts should monitor whether Iraqi security forces can secure vital infrastructure and neutralize militia strongholds like Jurf al-Sakhar without collapsing into severe domestic instability."
+      },
+      {
+        "title": "Regional Spillover from Iran-Backed Militia Actions",
+        "description": "Militia groups linked to Iran have escalated regional tensions by launching drone and missile attacks on U.S. bases in neighboring countries such as Kuwait. Observers must watch for further cross-border retaliatory strikes, the posture of Gulf states urging Baghdad to control its territory, and potential responses from Tehran."
+      },
+      {
+        "title": "Geopolitical Impact of U.S. Actions in the Western Hemisphere",
+        "description": "Potential U.S. military operations involving Cuba are closely tied by regional adversaries and allies to Washington's overarching resolve in the Middle East conflict. Analysts should track whether a shift in U.S. focus toward the Western Hemisphere alters Iran's strategic calculations or signals a change in American staying power in the ongoing regional standoff."
+      }
+    ]
+  },
+  "last_watch_success": true,
+  "last_watch_time": "2026-12-26T20:03:33.032373+00:00",
+  "relevant_news": [
+    {
+      "title": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
+      "url": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886",
+      "source": "WSJ",
+      "domain": "wsj.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
+      "published": "Dec 26, 2026 · 12:31 BRT",
+      "pub_date": "2026-12-26",
+      "pub_ts": 1798299094,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Opinion | The U.S. and Iran Are at a Stalemate. Here’s a Solution. - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
+      "published": "Dec 26, 2026 · 09:00 BRT",
+      "pub_date": "2026-12-26",
+      "pub_ts": 1798286421,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/drone-attacks-kuwait-were-launched-iraqi-territory-kuwait-foreign-ministry-says-2026-12-25/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 25, 2026 · 21:34 BRT",
+      "pub_date": "2026-12-25",
+      "pub_ts": 1798245262,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iraq puts nationwide security forces on highest alert after militia threat - CBC",
+      "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004",
+      "source": "CBC",
+      "domain": "cbc.ca",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=cbc.ca",
+      "published": "Dec 26, 2026 · 15:56 BRT",
+      "pub_date": "2026-12-26",
+      "pub_ts": 1798311375,
+      "summary": "Iraq put its security and military forces on the highest alert on Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and threatened business partners of Prime Minister Ali al-Zaidi.",
+      "tags": [
+        "extracted",
+        "cbc.ca"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "Iraq\nputs\nnationwide\nsecurity\nforces\non\nhighest\nalert\nafter\nmilitia\nthreat\n|\nCBC\nAccessibility\nIraq\nputs\nnationwide\nsecurity\nforces\non\nhighest\nalert\nafter\nmilitia\nthreat\n|\nCBC\nAccessibility\nLoaded\nWorld\n·\n3\nmin\nread\nIraq\nputs\nnationwide\nsecurity\nforces\non\nhighest\nalert\nafter\nmilitia\nthreat\nKataib\nHezbollah\nwarns\npeople\nliving\nnear\nU.S.\nEmbassy,\nthreatens\nPM\nAli\nal-Zaidi's\nbusiness\nties\nplay\nListen\nsummary\nSummary\nshare\nShare\nMore\nMore\nfullscreen\nIraqi\nsecurity\nforces\nstand\nguard\nnear\na\nbanner\nwelcoming\nPrime\nMinister\nAli\nal-Zaidi\nto\nthe\ntown\nof\nJurf\nal-Sakhar,\non\nDec.\n18,\nthe\nday\na\ngovernment\ndeadline\nfor\nKataib\nHezbollah\nto\nwithdraw\nfrom\nthe\narea\nexpired.\n(Ahmed\nSaad/Reuters)\nBy\nEman\nAbouhassira\n&\nAhmed\nTolba\n·\nThomson\nReuters\nDec.\n26,\n2026\nIraq\nput\nits\nsecurity\nand\nmilitary\nforces\non\nthe\nhighest\nalert\non\nSaturday\nafter\nthe\nIran-backed\nmilitia\nKataib\nHezbollah\ntold\npeople\nliving\nnear\nthe\nU.S.\nEmbassy\nin\nBaghdad\nto\nmove\naway\nand\nthreatened\nbusiness\npartners\nof\nPrime\nMinister\nAli\nal-Zaidi.\nAl-Zaidi,\na\npolitical\nnovice\nseen\nas\none\nof\nthe\nmost\npro-U.S.\nIraqi\nleaders\nto\nemerge\nsince\nthe\ntoppling\nof\nSaddam\nHussein\nfollowing\na\nU.S.-led\ninvasion\nin\n2003,\nhas\nbeen\ntrying\nto\ncrack\ndown\non\nKataib\nHezbollah\nand\nother\narmed\nfactions,\npressuring\nthem\nto\nhand\nover\ntheir\nweapons\nto\nthe\nstate.\nEarlier\non\nSaturday,\nInterior\nMinister\nYasser\nal-Maliki\nordered\nthe\ndeployment\nof\nsecurity\nforces\nacross\nthe\ncapital,\nwhile\nthe\nDefence\nMinistry\nvowed\nto\nimplement\nal-Zaidi's\ndirectives\nas\ncommander-in-chief\nof\nthe\narmed\nforces\nand\nto\nco-ordinate\nwith\nsecurity\nagencies\nto\nprotect\nvital\nfacilities\nand\ninterests\nin\nthe\ncountry,\na\nmajor\noil\nproducer.\nIranian\nForeign\nAffairs\nMinister\nAbbas\nAraghchi,\nin\na\nphone\ncall\nwith\nhis\nIraqi\ncounterpart\non\nSaturday,\nappealed\nfor\ncalm\nand\nnational\ncohesion\nin\nIraq\nand\nfor\nall\nparties\nto\nexercise\nrestraint,\nIranian\nstate\nmedia\nreported.\nKataib\nHezbollah\naccused\nal-Zaidi\nin\na\nstatement\non\nSaturday\nof\narresting\nits\nmembers\nand\ncalled\non\ndepositors\nat\na\nbank\nit\nsaid\nbelonged\nto\nhim\nto\nwithdraw\ntheir\nfunds\nwithin\nthree\ndays.\nIt\nalso\ndemanded\nthat\nemployees\nof\ncompanies\nit\nlinked\nto\nal-Zaidi,\na\nmultimillionaire,\nquit\ntheir\njobs\nwithin\nthe\nsame\nperiod.\n'No\nimmediate\nplan'\nfor\nnew\nmilitary\naction\nagainst\nIran,\nTrump\nsays\nafter\nmeeting\nwith\nEisenkot\nThe\nwarning\ncomes\na\nday\nafter\nKataib\nHezbollah,\none\nof\nseveral\nIranian-backed\narmed\nmilitias\nin\nIraq,\nsaid\nit\nhad\ntargeted\na\nU.S.\nbase\nin\nKuwait\non\nThursday\nin\nresponse\nto\nwhat\nit\ndescribed\nas\nrecent\nAmerican\naggression\nagainst\nIraq.\nU.S.\nPresident\nDonald\nTrump\nhas\nbacked\nal-Zaidi's\ndrive\nto\nassert\ngreater\nstate\ncontrol,\nincluding\nstopping\nthe\nsmuggling\nof\nIraqi\noil.\nThat\npush\nhas\nput\nal-Zaidi\nin\ndirect\nconfrontation\nwith\nKataib\nHezbollah\nand\nwith\nsemi-autonomous\nKurdish\nauthorities,\ngroups\nthat\nhave\nbecome\nentrenched\nin\nIraq\nduring\ndecades\nof\nsectarian\nstrife\nand\nthat\nhave\noften\ndefied\ngovernments\nin\nBaghdad.\nTrump\nbacks\npush\nfor\nmore\nstate\ncontrol\nIraq,\nan\nally\nof\nboth\nTehran\nand\nWashington,\nhas\nlong\nbeen\na\nbattleground\nfor\ninfluence\nbetween\nthe\nlongtime\nenemies.\nLast\nweek,\nan\nadviser\nto\nIranian\nSupreme\nLeader\nAyatollah\nMojtaba\nKhamenei\nsaid\na\ndrone\nattack\nthat\nkilled\nIranian\nnationals\nin\nIraq,\nidentified\nby\nregional\nofficials\nas\nmembers\nof\nthe\nIslamic\nRevolutionary\nGuard\nCorps,\nwould\nnot\ngo\nunanswered.\nThe\nadviser,\nMohammad\nMokhber,\ndescribed\nthat\nattack\nas\nterrorism\nand\nan\nassault\non\nIranian\ninterests\nin\nIraq,\nin\ncomments\nmade\nto\nIraq's\nambassador\nreported\nby\nIranian\nstate\nmedia\non\nTuesday.\nIran\nhas\nblamed\nthe\nUnited\nStates\nfor\nthe\nattack.\nNews\noutlet\nAxios\ncited\nan\nAmerican\nofficial\nas\nsaying\nthe\nU.S.\ncarried\nout\nthe\nstrike\non\nIranian\nelements.\nReuters\nwas\nnot\nimmediately\nable\nto\nconfirm\nthe\nreport.\nThe\nPentagon\ndeclined\nto\ncomment.\nAnalysis\nExplosives,\nstreet\nclashes\nand\na\nsecurity\ncourt:\nLebanon's\nhigh-stakes\nshowdown\nwith\nHezbollah\nAl-Zaidi\nwants\nto\nbuild\ngreater\nstability\nin\nIraq\nand\nto\nattract\nforeign\ninvestment\nin\nthe\ncountry,\nwhere\nIran\nhas\nsteadily\ngained\nsway\nover\nmore\nthan\ntwo\ndecades\nthrough\nits\nmilitia\nallies\nand\npowerful\nShiite\npoliticians\nlinked\nto\nthem.\nEarlier\nthis\nmonth,\nal-Zaidi\nset\na\ndeadline\nordering\nKataib\nHezbollah\nfighters\nto\nwithdraw\nfrom\ntheir\nlong-held\nstronghold\nin\nJurf\nal-Sakhar,\na\ntown\nabout\n60\nkilometres\nsouthwest\nof\nBaghdad,\nand\nto\ndisarm\nand\ndisband.\nThe\ngroup\nexpressed\ndefiance\nafter\nthe\ndeadline\npassed,\nand\nit\nwas\nnot\nclear\nwhether\nit\nhad\ncomplied\nwith\nal-Zaidi's\norder\nto\nwithdraw.\nIran-backed\nIraqi\nmilitias\nhave\nclaimed\nattacks\non\nseveral\nU.S.\nbases\nacross\nthe\nregion\nin\nsupport\nof\nTehran\nsince\nthe\nU.S.\nand\nIsrael\nlaunched\nthe\nwar\nwith\nIran\nin\nlate\nFebruary,\ndrawing\ncalls\nfrom\nGulf\nstates\nfor\nBaghdad\nto\nprevent\nattacks\nfrom\nIraqi\nterritory.\nCBC's\nJournalistic\nStandards\nand\nPractices\n·\nAbout\nCBC\nNews\nCorrections\nand\nclarifications\n·\nSubmit\na\nnews\ntip\n·\nReport\nerror\nRelated\nStories\nVideo\nCanada\n'increasingly\nunder\nthreat,'\nsays\nCarney\nfollowing\nCSIS\nIran\nremarks\nCanada\nreimposes\nsanctions\non\nIran\nfor\nviolating\nnuclear\nnon-proliferation\ncommitments",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
+      "published": "Dec 25, 2026 · 12:30 BRT",
+      "pub_date": "2026-12-25",
+      "pub_ts": 1798212656,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "How a US military operation in Cuba could impact the Middle East - The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/article-919395",
+      "source": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
+      "published": "Dec 26, 2026 · 07:43 BRT",
+      "pub_date": "2026-12-26",
+      "pub_ts": 1798281795,
+      "summary": "A potential US operation in Cuba could reshape perceptions of American military power, influence the Iran conflict, and affect Washington’s regional alliances.",
+      "tags": [
+        "United States",
+        "cuba",
+        "Donald Trump",
+        "US Army",
+        "US Department of Defense"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "How\na\nUS\nmilitary\noperation\nin\nCuba\ncould\nimpact\nthe\nMiddle\nEast\n|\nThe\nJerusalem\nPost\nFrom\nHavana\nto\nTehran:\nHow\nmilitary\naction\nin\nCuba\ncould\ntest\nUS\nresolve\n-\nanalysis\nA\npotential\nUS\noperation\nin\nCuba\ncould\nreshape\nperceptions\nof\nAmerican\nmilitary\npower,\ninfluence\nthe\nIran\nconflict,\nand\naffect\nWashington’s\nregional\nalliances.\nFollow\nus\non\nGoogle\nCuba\nrestores\nnational\npower\ngrid\nafter\nblackout,\noperator\nUNE\nsays\nWednesday,\n15th\nJuly\n2026\n(\nphoto\ncredit\n:\nREUTERS/Norlys\nPerez\n)\nBy\nSETH\nJ.\nFRANTZMAN\nDECEMBER\n26,\n2026\n12:43\nA\nUS\nmilitary\noperation\nin\nCuba\ncould\nhave\nimportant\nramifications\nfor\nthe\nMiddle\nEast,\neven\nthough\nit\nwould\ntake\nplace\nthousands\nof\nmiles\nfrom\nthe\nregion.\nThe\nTrump\nadministration\nhas\nsought\nto\nexpand\nUS\ninfluence\nin\nthe\nWestern\nHemisphere\nwhile\naddressing\na\nseries\nof\ncomplex\nchallenges\nin\nthe\nMiddle\nEast,\nparticularly\nthe\nongoing\nconflict\nwith\nIran.\nRumors\nabout\na\npotential\nmilitary\noperation\nin\nCuba\ncirculated\non\nFriday\nand\nSaturday.\nVarious\nonline\n“intel”\naccounts\nhave\nbeen\ntracking\nUS\nships\nand\naircraft\n.\nCuba\nhas\nbeen\nportrayed\nas\nan\nimminent\nthreat\nto\nthe\nUS,\nbut\nthere\nhas\nbeen\npushback.\nUS\nSen.\nBill\nCassidy\nwrote\non\nX/Twitter\nthat\n“a\npreemptive\nattack\non\nCuba\nshould\nbe\napproved\nby\nCongress\nunless\nthere\nis\nan\nimminent\nthreat\nto\nthe\nUnited\nStates.”\nCountries\nin\nthe\nMiddle\nEast\nwill\nbe\nwatching\ndevelopments\nin\nCuba\nto\nsee\nwhat\nthey\nreveal\nabout\nUS\nresolve,\nthe\nTrump\nadministration’s\nwillingness\nto\nuse\nmilitary\nforce\nto\nachieve\nits\npolicy\ngoals,\nand\nWashington’s\nability\nto\nmanage\nseveral\nmajor\nforeign\npolicy\nchallenges\nsimultaneously.\nThey\nmay\nview\nan\noperation\nas\nanother\nsign\nof\na\nshift\ntoward\na\nchaotic\nworld\norder\nin\nwhich\n“might\nmakes\nright.”\nConversely,\nthey\nwill\nbe\nwatching\nclosely\nif\nthe\nUS\nbacks\ndown\nor\nstumbles.\nThere\nare\nfour\nways\nin\nwhich\na\nUS\noperation\nin\nCuba\ncould\ninfluence\nthe\nMiddle\nEast.\nThe\nUSS\nHershel\n''Woody''\nWilliams\nat\nsea\nnear\nthe\ncoast\nof\nCuba,\nDecember\n24,\n2026,\nin\nthis\nscreengrab\nobtained\nfrom\na\nvideo.\n(credit:\nScott\nSanfilippo/ScottsCruises.com/via\nREUTERS)\nShowcasing\nUS\nresolve\nA\nsuccessful\noperation\nin\nCuba\nwould\ndemonstrate\nthat\nthe\nUS\ncan\nuse\nits\nmilitary\npower\nto\ndefeat\nan\nadversary\nand\nachieve\na\nclear\npolicy\nobjective.\nThis\nis\nimportant\nbecause\nthere\nis\na\ngrowing\nsense\nin\nthe\nMiddle\nEast\nthat,\ndespite\nthe\nsignificant\nmilitary\ncapabilities\nthe\nUS\nhas\nbrought\nto\nthe\nregion,\nthe\ndirection\nof\nWashington’s\nIran\npolicy\nremains\nunclear.\nThe\nconflict\nwith\nIran\nhas\ndragged\non\nfor\nmuch\nof\n2026.\nThe\nUS\nhas\ndemonstrated\nits\nability\nto\ncarry\nout\nmilitary\noperations\nagainst\nIran,\nbut\ntranslating\nmilitary\nachievements\ninto\nstrategic\ngains\nhas\nproven\nmore\ndifficult.\nGulf\ncountries\nwould\nlike\nto\nsee\nan\nend\nto\nthe\nIranian\nthreat\nto\ntheir\neconomies\nand\nregional\nshipping\n.\nA\nsuccessful\noperation\nin\nCuba\ncould\nhelp\nchange\nperceptions\nof\nthe\nUS\nin\nthis\nregard.\nIt\nwould\nbolster\nUS\nallies\nin\nthe\nMiddle\nEast\nand\npotentially\nmake\nadversaries\nsuch\nas\nIran\nmore\nwary\nof\ntesting\nWashington’s\nresolve.\nMuch\nwill\ndepend\non\nwhat\nthe\nTrump\nadministration\nseeks\nto\nachieve\nin\nCuba.\nIf\nit\nestablishes\nclear\nobjectives\nand\nachieves\nthem\nin\na\nrelatively\nshort\nperiod\nof\ntime,\nit\nwill\nsend\nan\nimportant\nmessage\nto\nthe\nregion.\nShifting\nthe\nfocus\naway\nfrom\nthe\nIran\nwar\nApproximately\na\nyear\nago,\nthe\nTrump\nadministration\nlaunched\nan\noperation\nto\narrest\nVenezuelan\nleader\nNicolás\nMaduro\n.\nThe\noperation\nillustrated\nthe\nadministration’s\ndesire\nto\nfocus\nmore\non\nthe\nWestern\nHemisphere.\nHowever,\nmuch\nof\n2026\nhas\nbeen\ndominated\nby\ndevelopments\nin\nthe\nMiddle\nEast,\nparticularly\nthe\nconflict\nwith\nIran.\nThis\nhas\ndemanded\nconsiderable\nattention\nfrom\nthe\nadministration\nand\nrequired\nthe\ndeployment\nof\nUS\nmilitary\nassets\nto\nthe\nregion.\nAn\noperation\nin\nCuba\nwould\nshift\nsome\nof\nthat\nfocus\nback\nto\nthe\nWestern\nHemisphere.\nThis\nis\nimportant\nfor\nan\nadministration\nthat\nhas\nsought\nto\nplace\ngreater\nemphasis\non\nchallenges\ncloser\nto\nthe\nUS.\nFor\ncountries\nin\nthe\nMiddle\nEast,\nthe\nquestion\nwill\nbe\nwhether\nthis\nmeans\nWashington\nwill\nbe\nmore\ninterested\nin\nfinding\na\nway\nto\nend\nthe\nconflict\nwith\nIran.\nCountries\nsuch\nas\nSaudi\nArabia\nand\nthe\nUnited\nArab\nEmirates\nhave\nan\ninterest\nin\nseeing\nthe\nUS\nremain\nengaged\nin\nthe\nregion,\nbut\nthey\nalso\nwant\nto\nsee\nan\nend\nto\na\nconflict\nthat\nhas\nharmed\ntheir\neconomies.\nThe\nchallenge\nfor\nWashington\nwill\nbe\nto\nshift\nits\nattention\nto\nthe\nWestern\nHemisphere\nwithout\ncreating\nthe\nimpression\nthat\nit\nis\ndisengaging\nfrom\nthe\nMiddle\nEast\nor\nleaving\nthe\nIran\nissue\nunresolved.\nThe\nrisks\nof\na\nsetback\nin\nCuba\nWhile\na\nsuccessful\noperation\nin\nCuba\ncould\nbolster\nthe\nUS\nposition\nin\nthe\nMiddle\nEast,\na\nsetback\ncould\nhave\nthe\nopposite\neffect.\nMuch\nis\ntherefore\nat\nstake\nfor\nthe\nTrump\nadministration\nin\nits\napproach\nto\nCuba.\nIf\nthe\nUS\nthreatens\nmilitary\naction\nagainst\nCuba\nand\nthen\nbacks\ndown\nwithout\nachieving\nits\ngoals,\nIran\nmay\nassume\nthat\nWashington\nwill\neventually\ndo\nthe\nsame\nin\nthe\nMiddle\nEast.\nIran\nhas\nhistorically\nsought\nto\nexploit\ndifferences\nbetween\nthe\nUS\nand\nits\nallies.\nTehran\nhas\nalso\noften\noperated\nunder\nthe\nassumption\nthat\nit\ncan\noutlast\nUS\nadministrations\nand\nthat\nit\npossesses\ngreater\nstrategic\npatience\nthan\nWashington.\nThe\nIranians\nwill\nbe\nwatching\nclosely\nto\nsee\nhow\nmuch\npolitical\ncapital\nTrump\nis\nwilling\nto\ninvest\nin\nCuba\nand\nhow\nhe\nresponds\nto\ninternational\npressure\nover\nany\noperation\nthere.\nThis\nis\none\nreason\nthe\nUS\nwill\nhave\nto\ntread\ncarefully\nin\nits\nnext\nsteps.\nWashington’s\nadversaries\ndo\nnot\nnecessarily\nview\nUS\npolicy\nin\nthe\nWestern\nHemisphere\nas\nseparate\nfrom\nits\npolicy\nin\nthe\nMiddle\nEast\nor\nelsewhere\nin\nthe\nworld.\nRussia\nand\nChina\nwill\nboth\nbe\nwatching\nclosely.\nThey\nmay\nseize\nthe\nopportunity\nto\ncarry\nout\ntheir\nown\noperations.\nShowcasing\nUS\nmilitary\ncapabilities\nand\ndefense\ntechnology\nAn\noperation\nin\nCuba\nwould\nalso\nprovide\nan\nopportunity\nfor\nthe\nUS\nto\nshowcase\nhow\nit\nintegrates\na\nrange\nof\nmilitary\ncapabilities,\nincluding\nintelligence,\nsurveillance,\nreconnaissance,\nelectronic\nwarfare,\nair\nand\nnaval\npower,\nand\nother\ndefense\ntechnologies.\nSuch\nan\noperation\ncould\ndiffer\nfrom\nprevious\nones.\nIt\ncould\nalso\ntake\nplace\nunder\ncircumstances\nin\nwhich\nthe\nCuban\nregime’s\nflight\nis\nalready\na\nfait\naccompli.\nThis\nis\nimportant\nbecause\nthe\nUS\ndefense\nindustry\nhas\na\nsubstantial\nglobal\npresence,\nparticularly\nin\nthe\nMiddle\nEast.\nMany\nof\nthe\nlargest\ncustomers\nfor\nUS\ndefense\ntechnology\nare\nin\nthe\nregion,\nincluding\nSaudi\nArabia,\nthe\nUAE,\nQatar,\nIsrael,\nand\nEgypt.\nSeveral\nyears\nof\nconflict\nin\nUkraine\nand\nthe\nMiddle\nEast\nhave\nled\nto\nsignificant\nshifts\nin\nthe\ndefense\nindustry,\nparticularly\nin\nthe\nuse\nof\ndrones,\nelectronic\nwarfare,\nand\nartificial\nintelligence.\nCountries\nin\nthe\nMiddle\nEast\nare\ninvesting\nheavily\nin\nthese\ntechnologies.\nThey\nare\nalso\nincreasingly\ninterested\nin\ndeveloping\ntheir\nown\ndefense\nindustries\nand\npartnering\nwith\nUS\ncompanies.\nHow\nthe\nUS\nintegrates\nnew\ntechnologies\nwith\nits\nexisting\nmilitary\nplatforms\nwill\nbe\nof\nparticular\ninterest\nto\nthese\ncountries.\nThe\nUS\nhas\nan\nopportunity\nto\ndemonstrate\nnot\nonly\nthe\ncapabilities\nof\nindividual\nweapons\nsystems\nbut\nalso\nthe\nimportance\nof\nintegrating\nthese\nsystems\nin\ncomplex\noperations.\nThis\ncould\nhave\nramifications\nfor\ndefense\nprocurement\nand\nmilitary\ncooperation\nin\nthe\nMiddle\nEast\nfor\nyears\nto\ncome.\nUltimately,\nwhat\nhappens\nin\nCuba\ncould\ninfluence\nhow\ncountries\nin\nthe\nMiddle\nEast\nview\nUS\npower\nand\nthe\nTrump\nadministration’s\nability\nto\nachieve\nits\nforeign\npolicy\nobjectives.\nIt\nwill\nhelp\ndefine\nthe\nTrump\nDoctrine,\nparticularly\nits\nWestern\nHemisphere\ncomponent,\nthe\nMonroe\nDoctrine.\nThe\nterm\nrefers\nto\nthe\nforeign\npolicy\nthe\nUS\nhas\npursued\nthus\nfar\nduring\nDonald\nTrump’s\nsecond\npresidency\nto\nassert\nUS\ndominance\nacross\nthe\nWestern\nHemisphere.\nSee\nmore\non\nUnited\nStates\n|\ncuba\n|\nDonald\nTrump\n|\nUS\nArmy\n|\nUS\nDepartment\nof\nDefense\nFollow\nus\non\nGoogle",
+      "sentiment_success": false
+    }
+  ],
+  "last_relevant_success": true,
+  "last_relevant_time": "2026-12-26T20:03:33.398463+00:00",
+  "last_generated_date": "2026-12-26",
+  "last_generated_time": "2026-12-26T17:01:39.241751+00:00",
+  "last_run_success": true,
   "themed_news_cache": [
     {
       "theme": "Oil",
       "articles": [
-        {
-          "title": "Energy-importing countries paid $680bn extra for fuel in 2026 - Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnR1N3FPaFdrYXBLelZKMjFMbUxHV1EtMnpDd3I3R3c4VHNyU21jcnJmRDNVVG00aktfUkZQSDZxcElyTGpmTW5udEtIV254bXFpUWt6WE1wbWtGMFpPU1BCbmlXSGFSVU9OWnVEMWRBczVXUTBhUWJhRlQxcE5OYlhUWWw?oc=5",
-          "source": "Financial Times",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 25, 2026 · 02:00 BRT",
-          "pub_date": "2026-12-25",
-          "pub_ts": 1798174818,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        },
         {
           "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",
@@ -363,14 +313,28 @@
           "_rank": 0
         },
         {
+          "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 24, 2026 · 08:50 BRT",
+          "pub_date": "2026-12-24",
+          "pub_ts": 1798113032,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
           "title": "Iraq Feels the Squeeze as American Pressure on Iran Builds - WSJ",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZERUYnBZb3M2aDBnN2JudUttcElZb2lqRVM1Q0d5dFQ3eGhJNWg3UUExajVwUTJYcWl0bGtybVNEaFRNdTZOdWxGS09XZDhiSUNvaDU0Q3J1MWtaVVpZWWl3RzQ4OVFkdk5UMDZqaXJJOUcwbVJXSTVDYXN5OW9lOE9qSUxVVTdPLVU4VjJMbXBCaHlSdWd6NzlVVEwzelN6LXd0dURiWlA?oc=5",
           "source": "WSJ",
           "domain": "news.google.com",
           "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 23, 2026 · 22:01 BRT",
+          "published": "Dec 23, 2026 · 22:00 BRT",
           "pub_date": "2026-12-23",
-          "pub_ts": 1798074084,
+          "pub_ts": 1798074000,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",
@@ -382,23 +346,9 @@
           "source": "Reuters",
           "domain": "news.google.com",
           "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 23, 2026 · 17:20 BRT",
+          "published": "Dec 23, 2026 · 12:25 BRT",
           "pub_date": "2026-12-23",
-          "pub_ts": 1798057257,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        },
-        {
-          "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
-          "source": "Reuters",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 23, 2026 · 16:50 BRT",
-          "pub_date": "2026-12-23",
-          "pub_ts": 1798055420,
+          "pub_ts": 1798039528,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",
@@ -447,6 +397,20 @@
           "_rank": 0
         },
         {
+          "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1dNMnJuMnRzZERvTHIxMGtfeEt6VHpnTkRjNmtmdTE3MnFJMGpmMXdoUGxFVW16RGNzTFBPeWd3M1dkWm44SFdENE95elJneDhPLWd6bDh0UlVmbUZFaFVTOTVNNGpYYWtLZVkxbXVVTTJGaHZETVNuWDBRV0dTYm96RGM?oc=5",
+          "source": "Financial Times",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 23, 2026 · 02:01 BRT",
+          "pub_date": "2026-12-23",
+          "pub_ts": 1798002076,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
           "title": "Oil Prices Rise as Middle East Shipping Risks Escalate - WSJ",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
           "source": "WSJ",
@@ -469,6 +433,20 @@
           "published": "Dec 21, 2026 · 16:56 BRT",
           "pub_date": "2026-12-21",
           "pub_ts": 1797882965,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Opinion | The Iran War Will Raise Your Grocery Bill - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd092VEE0WlZudFF6b2lDUVhReDVkQkhEalMyd1pGcEIxWWJSSGkzZUxMRUczUDZWQ3RPQktRM1Vtdl9RSDhncWlvaUNzTHYzdE5IdVdRT0xTZ0RGRUdjS25OOGtCXzdJcDE4MWxGaGFUWHdYQlZ5LXdDeGUtQ0p6NWVyZ3k?oc=5",
+          "source": "WSJ",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 21, 2026 · 14:47 BRT",
+          "pub_date": "2026-12-21",
+          "pub_ts": 1797875220,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",
@@ -517,117 +495,14 @@
           "_rank": 0
         },
         {
-          "title": "Iran War Could Usher in a New Energy World Order - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
-          "source": "The New York Times",
+          "title": "Heating Oil Is Latest War-Driven Squeeze on American Budgets - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0VwS3FpcnBFZllQZ0ZCQ19sTi0wQm43WDVlSmk5d29lUjQ2dTc5MkxaTzJLMWM3MFR2TXUxSVpUZUpMdWVGdmlhQkY4YTRtNkdfZTBuWU1fZGowRFJnVDRfb0xYODZvQldfRHdpeHhuMHdSSjRDNThYaUN3Wm5DRlk5WUhKSmstcUtWVG9VMGh0TjZyQ2dqZk9pZWRpalhHNWxHUEc0Nk5WSjZudkhSUg?oc=5",
+          "source": "Bloomberg.com",
           "domain": "news.google.com",
           "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 19, 2026 · 05:00 BRT",
-          "pub_date": "2026-12-19",
-          "pub_ts": 1797667200,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        },
-        {
-          "title": "Iran's economy is under siege, but resisting collapse - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
-          "source": "Reuters",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 19, 2026 · 02:36 BRT",
-          "pub_date": "2026-12-19",
-          "pub_ts": 1797658561,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        },
-        {
-          "title": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
-          "source": "Reuters",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 18, 2026 · 15:11 BRT",
-          "pub_date": "2026-12-18",
-          "pub_ts": 1797617509,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        },
-        {
-          "title": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-          "source": "Reuters",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 18, 2026 · 14:47 BRT",
-          "pub_date": "2026-12-18",
-          "pub_ts": 1797616079,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        },
-        {
-          "title": "UAE stocks slide as Iran strikes oil tankers and denies serious US talks - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbjloblotR184U1RHSWc4QWpZdW9IcmdrbTBTRXpQbmtoT29hazZZLTFuLUdUMVZOMWN4ZFlFbFZJV2pLYjZsMWJSV3ZUY3lrVFNSR1hsd2JVTFZtVjJzNEg3V3EtMGk5OU9qTmhMRGFJWGNscXNsSzhadGRpU1haNHhoTm40bVdMNjBfdVZKZTRBcXdQVXh4UW1RUnhFWEJldWY5X3FiZXNiRWR2YUZpd19sd21LY0dPdjA0?oc=5",
-          "source": "Reuters",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 18, 2026 · 10:34 BRT",
-          "pub_date": "2026-12-18",
-          "pub_ts": 1797600879,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        }
-      ]
-    },
-    {
-      "theme": "Refined Petroleum Products",
-      "articles": [
-        {
-          "title": "Asia fuel oil faces downside risk in early 2027 as supplies improve - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEQwNlRYbDZkUzd0VWwxNFhZT3UzUF9TdG4yREFSQ2dNVzdwcWwwUkZkRDk2YTBua1R1cGI4SUNqVUR6Rm5aNmtScVQ3cnJFd2FvTS1jZFNqR08xQnROb3g0b25hak1Zb21uelprOTNfQUlQYzBIenYwU3M3dVVmcGx6bEhhLXoyS29VeVg4U01qa0QzMExUcFpnYlluei1YdGg3Z2tWRGFxX3I1LWpVTmtnWQ?oc=5",
-          "source": "Reuters",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 23, 2026 · 05:47 BRT",
-          "pub_date": "2026-12-23",
-          "pub_ts": 1798015677,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        },
-        {
-          "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026 - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOemVOd05leWVYeWVSdUZ2NGFjbjFoY0hpTHNIMUlDMW9aOWlmdld6QTFkTFdIUWhndW40QTVrRXQwaWsydkpKN0YyQVFhb2JWa3k2V0twZlNFbzBBU3lYZEppdDNRdXdYalowal9QcDljZ244OW0tTEUxX3JVS3NGcFhvbw?oc=5",
-          "source": "The New York Times",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 22, 2026 · 09:36 BRT",
-          "pub_date": "2026-12-22",
-          "pub_ts": 1797943002,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        },
-        {
-          "title": "Opinion | The Iran War Will Raise Your Grocery Bill - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd092VEE0WlZudFF6b2lDUVhReDVkQkhEalMyd1pGcEIxWWJSSGkzZUxMRUczUDZWQ3RPQktRM1Vtdl9RSDhncWlvaUNzTHYzdE5IdVdRT0xTZ0RGRUdjS25OOGtCXzdJcDE4MWxGaGFUWHdYQlZ5LXdDeGUtQ0p6NWVyZ3k?oc=5",
-          "source": "WSJ",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 21, 2026 · 14:47 BRT",
-          "pub_date": "2026-12-21",
-          "pub_ts": 1797875220,
+          "published": "Dec 20, 2026 · 10:00 BRT",
+          "pub_date": "2026-12-20",
+          "pub_ts": 1797771612,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",
@@ -644,9 +519,9 @@
           "source": "The New York Times",
           "domain": "news.google.com",
           "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 25, 2026 · 07:00 BRT",
+          "published": "Dec 25, 2026 · 19:56 BRT",
           "pub_date": "2026-12-25",
-          "pub_ts": 1798192850,
+          "pub_ts": 1798239387,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",
@@ -683,39 +558,6 @@
       ]
     },
     {
-      "theme": "Jet Fuel",
-      "articles": [
-        {
-          "title": "Heating Oil Is Latest War-Driven Squeeze on American Budgets - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0VwS3FpcnBFZllQZ0ZCQ19sTi0wQm43WDVlSmk5d29lUjQ2dTc5MkxaTzJLMWM3MFR2TXUxSVpUZUpMdWVGdmlhQkY4YTRtNkdfZTBuWU1fZGowRFJnVDRfb0xYODZvQldfRHdpeHhuMHdSSjRDNThYaUN3Wm5DRlk5WUhKSmstcUtWVG9VMGh0TjZyQ2dqZk9pZWRpalhHNWxHUEc0Nk5WSjZudkhSUg?oc=5",
-          "source": "Bloomberg.com",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 20, 2026 · 10:00 BRT",
-          "pub_date": "2026-12-20",
-          "pub_ts": 1797771612,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        },
-        {
-          "title": "Airlines strained by Iran-war fuel price shock - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObzJsemFKOU5HaUN6aExJWW1EU0xMaldQRWNDR25Md2RzS2ZXeFVXWkxhbm5mQnZRX3FfS3V4MHdwVVl1MFk4eG1zZHRqLVJZQ09ibmlMYzlCSUFFNkRYOERjeG0tSDZDVl94N0dpWnQ4UWVXR0EyTlc3VUxTRzJXVjVtMHR5NFhtanBYekYzYnItOWFETVA4bnNzanVwQXJR?oc=5",
-          "source": "Reuters",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 18, 2026 · 05:00 BRT",
-          "pub_date": "2026-12-18",
-          "pub_ts": 1797580800,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        }
-      ]
-    },
-    {
       "theme": "Fertilizers/food",
       "articles": [
         {
@@ -727,20 +569,6 @@
           "published": "Dec 22, 2026 · 02:15 BRT",
           "pub_date": "2026-12-22",
           "pub_ts": 1797916500,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        },
-        {
-          "title": "Why has accountability for Beirut's 2020 port explosion remained elusive? - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZl9JcmJMeGFCdUc4WXpodHRzM19KYXJhODlZMkFwZGJEUUNLdENTMUhxQ3FXcExvTnRudGZzNWo0ZU91b2dkQW81RlYwWHJoUS1hTHRFSkdXREY3bnVyemwxRS16UHl6U2Z1enk3LW5pOWVEaEc5VkRKZjNPODBnWWhGU2d6OFlXZC1SMThtNjl4RWhnclV6emhkM2VQRGYzT3NXWlRoeUFGbGVtWEFEdkp3OXJxb3RwQjJPQzRn?oc=5",
-          "source": "Reuters",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 21, 2026 · 13:24 BRT",
-          "pub_date": "2026-12-21",
-          "pub_ts": 1797870251,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",
@@ -778,149 +606,8 @@
           "tags": [],
           "sentiment": "neutral",
           "_rank": 0
-        },
-        {
-          "title": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5",
-          "source": "Reuters",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 18, 2026 · 11:33 BRT",
-          "pub_date": "2026-12-18",
-          "pub_ts": 1797604396,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        }
-      ]
-    },
-    {
-      "theme": "Aluminum",
-      "articles": [
-        {
-          "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA - Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1dNMnJuMnRzZERvTHIxMGtfeEt6VHpnTkRjNmtmdTE3MnFJMGpmMXdoUGxFVW16RGNzTFBPeWd3M1dkWm44SFdENE95elJneDhPLWd6bDh0UlVmbUZFaFVTOTVNNGpYYWtLZVkxbXVVTTJGaHZETVNuWDBRV0dTYm96RGM?oc=5",
-          "source": "Financial Times",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 23, 2026 · 02:01 BRT",
-          "pub_date": "2026-12-23",
-          "pub_ts": 1798002076,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
-        },
-        {
-          "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5",
-          "source": "Bloomberg.com",
-          "domain": "news.google.com",
-          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
-          "published": "Dec 18, 2026 · 13:29 BRT",
-          "pub_date": "2026-12-18",
-          "pub_ts": 1797611374,
-          "summary": "",
-          "tags": [],
-          "sentiment": "neutral",
-          "_rank": 0
         }
       ]
     }
-  ],
-  "last_digest_success": true,
-  "last_digest_time": "2026-12-26T11:02:59.846753+00:00",
-  "digest": {
-    "digest": "Recent reports indicate continued engagement by Iran-backed militias in regional conflicts, with an Iran-backed Iraqi militia claiming responsibility for an attack on a U.S. base in Kuwait. Concurrently, Iran is reportedly facing internal challenges, with a focus on its domestic suppression of dissent alongside its international activities. The geopolitical landscape is further complicated by the intersection of Iranian drone technology and U.S. political considerations, impacting artificial intelligence ambitions in the Gulf region. These developments highlight a complex dynamic where Iran's external actions are intertwined with its internal governance and its strategic interactions with global powers, particularly the United States. The situation underscores ongoing tensions and the multifaceted nature of Iran's role in regional and international affairs.",
-    "top_themes": [
-      "Iran's Regional Actions",
-      "Internal Iranian Politics",
-      "US-Iran Relations"
-    ],
-    "next_events": [
-      {
-        "title": "Escalation of Regional Proxy Attacks on U.S. Assets",
-        "description": "Recent claims by Iran-backed Iraqi militias regarding attacks on U.S. bases in Kuwait signal a persistent threat to regional coalition forces. Analysts should monitor for increased drone and missile activity targeting U.S. military infrastructure in the Gulf, as well as shifts in the rules of engagement for regional defense systems."
-      },
-      {
-        "title": "Impact of Iranian Drone Warfare on Gulf AI and Critical Infrastructure",
-        "description": "The intersection of Iranian drone threats and the Gulf's rapid adoption of artificial intelligence introduces new vulnerabilities for critical infrastructure. Observers should track how regional governments integrate AI into air defense networks and whether security concerns begin to disrupt foreign tech investments."
-      },
-      {
-        "title": "Domestic Crackdowns and Regime Stability in Iran",
-        "description": "While engaged in external confrontations, Tehran continues a relentless campaign of suppressing internal dissent. Analysts must watch for signs of civil unrest, labor strikes, or coordinated opposition movements that could destabilize the regime from within, potentially altering its calculus regarding foreign wars."
-      },
-      {
-        "title": "Shifts in Gulf Energy Dynamics and U.S. Trade",
-        "description": "Strategic maneuvers by gas-rich states like Qatar to purchase American energy highlight complex economic realignments amid regional instability. Intelligence professionals should monitor how energy trade flows adapt to ongoing Middle East tensions and potential disruptions in vital shipping lanes."
-      }
-    ]
-  },
-  "last_watch_success": true,
-  "last_watch_time": "2026-12-26T11:03:01.337387+00:00",
-  "relevant_news": [
-    {
-      "title": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ",
-      "url": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886",
-      "source": "WSJ",
-      "domain": "wsj.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
-      "published": "Dec 26, 2026 · 06:01 BRT",
-      "pub_date": "2026-12-26",
-      "pub_ts": 1798275689,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "wsj.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
-      "url": "https://www.reuters.com/world/middle-east/drone-attacks-kuwait-were-launched-iraqi-territory-kuwait-foreign-ministry-says-2026-12-25/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 25, 2026 · 21:34 BRT",
-      "pub_date": "2026-12-25",
-      "pub_ts": 1798245262,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 25, 2026 · 12:30 BRT",
-      "pub_date": "2026-12-25",
-      "pub_ts": 1798212656,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    }
-  ],
-  "last_relevant_success": true,
-  "last_relevant_time": "2026-12-26T11:03:01.662334+00:00",
-  "last_generated_date": "2026-12-26",
-  "last_generated_time": "2026-12-26T16:01:31.422492+00:00",
-  "last_run_success": true
+  ]
 }

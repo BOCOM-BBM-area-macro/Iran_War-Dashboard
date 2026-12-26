@@ -182,6 +182,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-21"
+    },
+    "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-24"
     }
   },
   "last_digest_success": true,
@@ -332,7 +342,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-26T20:03:33.398463+00:00",
   "last_generated_date": "2026-12-26",
-  "last_generated_time": "2026-12-26T19:01:37.089620+00:00",
+  "last_generated_time": "2026-12-26T20:01:52.990025+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

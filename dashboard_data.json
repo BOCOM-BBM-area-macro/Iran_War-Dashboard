@@ -276,6 +276,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-27"
+    },
+    "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-27"
     }
   },
   "last_digest_success": true,
@@ -367,12 +377,26 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-27T11:01:41.814305+00:00",
   "last_generated_date": "2026-12-27",
-  "last_generated_time": "2026-12-27T09:01:32.080490+00:00",
+  "last_generated_time": "2026-12-27T10:01:30.505562+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "Iran prioritises military spending as war squeezes finances - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 27, 2026 · 08:50 BRT",
+          "pub_date": "2026-12-27",
+          "pub_ts": 1798372209,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVGN4ZFdsbXRBdzJEc3o1MGstUUJUVmlOZzVBbEN2M3RrbjlyTWdUZnlSQkxoa0c5YlcxaXhVNm9qeldJNjY3U3RIVVpBR1Q3ZUVmV1JXNmdCTU53ZjdSV3F6MzVsX2JIUFY1UElIYWdTTkJuTWthZGlpc0dxMzItUTdNVW5xRTNVNjdWV2JjbUtzaGhXa2l0YTloOTMxQQ?oc=5",

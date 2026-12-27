@@ -232,6 +232,40 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-26"
+    },
+    "https://www.jpost.com/opinion/article-919463": {
+      "summary": "\"Is it possible to launch a strike without the Americans?\" Liberman pressed. Zamir again answered in the negative.",
+      "tags": [
+        "Avigdor Liberman",
+        "Benjamin Netanyahu",
+        "IDF",
+        "Iran",
+        "Israel Iran War"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-27"
+    },
+    "https://www.jpost.com/omg/article-919452": {
+      "summary": "Self-proclaimed clairvoyant Krzysztof Jackowski predicts a brief calm in the Middle East, a global economic crisis and a sharp drop in the world’s population by next Christmas.",
+      "tags": [
+        "Iran",
+        "Poland",
+        "Ukraine"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-27"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-21"
     }
   },
   "last_digest_success": true,

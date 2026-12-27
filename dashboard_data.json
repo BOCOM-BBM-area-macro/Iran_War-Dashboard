@@ -359,6 +359,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-27"
+    },
+    "https://www.timesofisrael.com/liveblog_entry/us-sent-secret-letter-to-iran-proposing-direct-talks-within-days-to-avert-war-report/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-27"
     }
   },
   "last_digest_success": true,
@@ -450,7 +460,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-27T11:01:41.814305+00:00",
   "last_generated_date": "2026-12-27",
-  "last_generated_time": "2026-12-27T15:01:44.867809+00:00",
+  "last_generated_time": "2026-12-27T16:01:42.695338+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -793,6 +803,25 @@
           "published": "Dec 21, 2026 · 00:58 BRT",
           "pub_date": "2026-12-21",
           "pub_ts": 1797825480,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        }
+      ]
+    },
+    {
+      "theme": "Aluminum",
+      "articles": [
+        {
+          "title": "US commanders kept in dark ahead of Donald Trump, Netanyahu’s Iran war - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11eUNoNVRJdDF0RXl2NTBFZ01Pam5lZHRWRXRsLW5BRmU0Xy11ZlRHaHItbTgzMnRvYVVubG1NaUN0MkFrNlYzZlh6SWZrWTV1eDd3dUUzWXJvTHZOcmhJVWtsRXZaWGZZbFE?oc=5",
+          "source": "The Jerusalem Post",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 27, 2026 · 13:58 BRT",
+          "pub_date": "2026-12-27",
+          "pub_ts": 1798390736,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",

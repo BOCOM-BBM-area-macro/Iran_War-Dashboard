@@ -8,7 +8,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-24"
+      "pub_date": "2026-12-26"
     },
     "https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html": {
       "summary": "",
@@ -192,6 +192,26 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-24"
+    },
+    "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-26"
+    },
+    "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-26"
     }
   },
   "last_digest_success": true,
@@ -342,7 +362,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-26T20:03:33.398463+00:00",
   "last_generated_date": "2026-12-26",
-  "last_generated_time": "2026-12-26T21:01:46.009389+00:00",
+  "last_generated_time": "2026-12-26T22:01:53.053750+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

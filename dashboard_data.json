@@ -549,6 +549,39 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-28"
+    },
+    "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-28"
+    },
+    "https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "axios.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-28"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-919604": {
+      "summary": "Speaking at Mar-a-Lago following US strikes in Havana, Trump said Washington was weighing action against another Iranian nuclear-linked site and warned Cuba that its regime could collapse.",
+      "tags": [
+        "Iran",
+        "Nuclear",
+        "United States",
+        "cuba",
+        "Donald Trump"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-28"
     }
   },
   "last_digest_success": true,
@@ -702,7 +735,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-28T11:03:41.724804+00:00",
   "last_generated_date": "2026-12-28",
-  "last_generated_time": "2026-12-28T13:01:59.071761+00:00",
+  "last_generated_time": "2026-12-28T14:02:00.352566+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

@@ -8,7 +8,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-26"
+      "pub_date": "2026-12-24"
     },
     "https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html": {
       "summary": "",
@@ -592,6 +592,42 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-28"
+    },
+    "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919615": {
+      "summary": "Trump's strikes on Cuba undercut claims Israel drags the US into wars and hit an Iranian ally, but risk draining munitions, political capital, and focus needed to finish the job in Iran.",
+      "tags": [
+        "Israel",
+        "cuba",
+        "Venezuela",
+        "Donald Trump",
+        "Trump Administration"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-28"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-919607": {
+      "summary": "A US State Department report published in July cited intelligence suggesting that Cuba had acquired attack drones from Iran and that Cuban military officials had consulted Iranian advisers.",
+      "tags": [
+        "Israel",
+        "Iran",
+        "Russia",
+        "China",
+        "White House"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-28"
+    },
+    "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-28"
     }
   },
   "last_digest_success": true,
@@ -745,7 +781,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-28T11:03:41.724804+00:00",
   "last_generated_date": "2026-12-28",
-  "last_generated_time": "2026-12-28T17:01:57.436407+00:00",
+  "last_generated_time": "2026-12-28T18:01:55.367344+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

@@ -418,7 +418,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-28"
+      "pub_date": "2026-12-27"
     },
     "https://www.nytimes.com/2026/12/27/us/politics/donald-trump-jr-iran-war.html": {
       "summary": "",
@@ -479,44 +479,96 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-27"
+    },
+    "https://www.reuters.com/world/middle-east/iran-says-iraq-capable-resolving-tensions-with-armed-factions-2026-12-28/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-28"
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-27T11:01:39.992647+00:00",
+  "last_digest_time": "2026-12-28T11:03:37.509840+00:00",
   "digest": {
-    "digest": "Tensions between the U.S. and Iran remain at a stalemate, with no clear resolution in sight. A potential strike against Iran was deemed unfeasible without American involvement, highlighting the complex geopolitical dependencies. In response to threats from Iran-backed militias, specifically Kataib Hezbollah, Iraq has placed its security and military forces on the highest alert. This heightened state of readiness follows directives for civilians to evacuate areas near the U.S. Embassy in Baghdad and warnings issued to businesses associated with the Prime Minister. The situation underscores a significant increase in regional security concerns and the potential for escalation stemming from militia activities and their alignment with Iranian interests. The diplomatic landscape appears static, with no reported updates on direct negotiations or shifts in the stated positions of the involved parties. The current environment is characterized by elevated military preparedness and indirect threats, creating a volatile security situation in Iraq and the broader region.",
+    "digest": "Recent reports indicate that US officials, including Vance and Bessent, sent direct communications to Iran's leadership proposing talks to avert escalation, a move that Tehran reportedly ignored. This diplomatic outreach occurred shortly before the onset of the Iran war, with US military commanders allegedly kept uninformed until the last minute, leading to insufficient personnel and munitions for an expanded bombing campaign. Concurrently, Iran has stated its intention to continue nuclear activities with increased intensity. The financial strain of the war is also impacting Iran, prompting a prioritization of military spending. Amidst these developments, there are mentions of campaigning difficulties in 2026 due to the ongoing conflict and legal actions involving insider trading related to the war. Separately, US lawmakers have cautioned against military action in Cuba, indicating a broader regional tension landscape. The situation highlights a complex interplay of diplomatic efforts, military readiness challenges, and Iran's strategic priorities in the context of an active conflict.",
     "top_themes": [
-      "Iran-US Stalemate",
-      "Regional Security Alert",
-      "Militia Threats"
+      "US-Iran Diplomacy",
+      "Military Preparedness",
+      "Iran's Nuclear Program"
     ],
     "next_events": [
       {
-        "title": "U.S.-Iran Diplomatic Stalemate Breakers",
-        "description": "With both nations currently locked in a diplomatic deadlock, analysts should monitor for any back-channel negotiations or third-party mediation attempts. A shift from this stalemate could either de-escalate tensions or precipitate sudden aggressive postures."
+        "title": "US-Iran Diplomatic Backchannel Status",
+        "description": "Reports indicate that key figures like JD Vance and Scott Bessent pushed for direct talks to avoid escalation, while secret letters were sent proposing dialogue. Analysts should watch whether Tehran reconsiders direct diplomacy or if the rebuff of these initial overtures triggers further aggressive military postures from Washington."
       },
       {
-        "title": "Israeli Political and Military Posturing on Iran Strikes",
-        "description": "Recent high-level discussions regarding unilateral military strikes highlight internal debates within Israeli leadership over defying American hesitation. Intelligence personnel should track friction between political theater and genuine kinetic planning, specifically regarding autonomous strike capabilities."
+        "title": "US Military Readiness and Munitions Depletion",
+        "description": "Investigations reveal the US Air Force entered the conflict short-staffed and rapidly depleted critical munitions during expanded bombing campaigns executed without extensive advance commander notification. Monitoring military replenishment rates and internal Pentagon readiness assessments is vital for gauging long-term operational sustainability."
       },
       {
-        "title": "Kataib Hezbollah Threats and Iraqi Security Responses",
-        "description": "Iraq has elevated its security forces to the highest alert following direct threats from the Iran-backed militia Kataib Hezbollah targeting areas near the U.S. Embassy and political affiliates. Observers must watch for potential kinetic attacks on U.S. diplomatic assets and the subsequent stability of the Iraqi state."
+        "title": "Iranian Nuclear Program and Financial Strain",
+        "description": "Despite severe economic squeezing that has forced Tehran to heavily prioritize military spending, Iranian officials have vowed to continue nuclear activities even stronger than before. Observers should track international atomic agency reports and economic indicators to see if financial pressure forces a compromise or accelerates nuclear escalation."
+      },
+      {
+        "title": "Regional Proxy Dynamics and Iraqi Stability",
+        "description": "With Iran signaling that Iraq is capable of resolving tensions with armed factions, regional stability heavily relies on proxy behavior. Analysts must monitor clashes, militia movements, and Iraqi government interventions to assess whether regional proxy fronts will heat up or de-escalate."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-27T11:01:41.443252+00:00",
+  "last_watch_time": "2026-12-28T11:03:41.328105+00:00",
   "relevant_news": [
     {
-      "title": "Opinion | The U.S. and Iran Are at a Stalemate. Here’s a Solution. - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/26/opinion/us-iran-war-gulf-states-agreement.html",
+      "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\" - Axios",
+      "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+      "source": "Axios",
+      "domain": "axios.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=axios.com",
+      "published": "Dec 27, 2026 · 16:58 BRT",
+      "pub_date": "2026-12-27",
+      "pub_ts": 1798401494,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "axios.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "US Air Force entered Iran war short-staffed, burned through munitions, probe said to find - The Times of Israel",
+      "url": "https://www.timesofisrael.com/us-air-force-entered-iran-war-short-staffed-burned-through-munitions-probe-said-to-find/",
+      "source": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=timesofisrael.com",
+      "published": "Dec 27, 2026 · 17:49 BRT",
+      "pub_date": "2026-12-27",
+      "pub_ts": 1798404540,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
       "source": "The New York Times",
       "domain": "nytimes.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 26, 2026 · 09:00 BRT",
-      "pub_date": "2026-12-26",
-      "pub_ts": 1798286421,
+      "published": "Dec 27, 2026 · 21:26 BRT",
+      "pub_date": "2026-12-27",
+      "pub_ts": 1798417580,
       "summary": "",
       "tags": [
         "extracted",
@@ -528,49 +580,69 @@
       "sentiment_success": false
     },
     {
-      "title": "Netanyahu's Iran bombshell risked turning political theater into war - The Jerusalem Post",
-      "url": "https://www.jpost.com/opinion/article-919463",
+      "title": "US commanders kept in dark ahead of Donald Trump, Netanyahu’s Iran war - The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-919510",
       "source": "The Jerusalem Post",
       "domain": "jpost.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 27, 2026 · 06:14 BRT",
+      "published": "Dec 27, 2026 · 13:58 BRT",
       "pub_date": "2026-12-27",
-      "pub_ts": 1798362885,
-      "summary": "\"Is it possible to launch a strike without the Americans?\" Liberman pressed. Zamir again answered in the negative.",
+      "pub_ts": 1798390736,
+      "summary": "American military commanders were reportedly kept in the dark until shortly before the war, leaving officers with insufficient time and personnel to prepare for the expanded bombing campaign.",
       "tags": [
-        "Avigdor Liberman",
         "Benjamin Netanyahu",
-        "IDF",
         "Iran",
-        "Israel Iran War"
+        "iran israel war",
+        "Donald Trump",
+        "Operation Epic Fury"
       ],
       "sentiment": "neutral",
       "_rank": 0,
       "sentiment_success": false
     },
     {
-      "title": "Iraq puts nationwide security forces on highest alert after militia threat - CBC",
-      "url": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004",
-      "source": "CBC",
-      "domain": "cbc.ca",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=cbc.ca",
-      "published": "Dec 27, 2026 · 00:23 BRT",
+      "title": "Iran prioritises military spending as war squeezes finances - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/iran-prioritises-military-spending-war-squeezes-finances-2026-12-27/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 27, 2026 · 08:50 BRT",
       "pub_date": "2026-12-27",
-      "pub_ts": 1798341830,
-      "summary": "Iraq put its security and military forces on the highest alert on Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and threatened business partners of Prime Minister Ali al-Zaidi.",
+      "pub_ts": 1798372209,
+      "summary": "",
       "tags": [
         "extracted",
-        "cbc.ca"
+        "reuters.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "US sent secret letter to Iran proposing direct talks within days to avert war; Tehran ignored it – reports - The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/us-sent-secret-letter-to-iran-proposing-direct-talks-within-days-to-avert-war-report/",
+      "source": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=timesofisrael.com",
+      "published": "Dec 27, 2026 · 17:57 BRT",
+      "pub_date": "2026-12-27",
+      "pub_ts": 1798405040,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
       "sentiment_success": false
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-27T11:01:41.814305+00:00",
-  "last_generated_date": "2026-12-27",
-  "last_generated_time": "2026-12-27T23:01:49.699971+00:00",
+  "last_relevant_time": "2026-12-28T11:03:41.724804+00:00",
+  "last_generated_date": "2026-12-28",
+  "last_generated_time": "2026-12-28T08:01:45.348055+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

@@ -651,49 +651,45 @@
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-28T11:03:37.509840+00:00",
+  "last_digest_time": "2026-12-29T11:04:31.855315+00:00",
   "digest": {
-    "digest": "Recent reports indicate that US officials, including Vance and Bessent, sent direct communications to Iran's leadership proposing talks to avert escalation, a move that Tehran reportedly ignored. This diplomatic outreach occurred shortly before the onset of the Iran war, with US military commanders allegedly kept uninformed until the last minute, leading to insufficient personnel and munitions for an expanded bombing campaign. Concurrently, Iran has stated its intention to continue nuclear activities with increased intensity. The financial strain of the war is also impacting Iran, prompting a prioritization of military spending. Amidst these developments, there are mentions of campaigning difficulties in 2026 due to the ongoing conflict and legal actions involving insider trading related to the war. Separately, US lawmakers have cautioned against military action in Cuba, indicating a broader regional tension landscape. The situation highlights a complex interplay of diplomatic efforts, military readiness challenges, and Iran's strategic priorities in the context of an active conflict.",
+    "digest": "Recent developments indicate a complex diplomatic landscape surrounding Iran. The United States has reportedly sought direct negotiations with Iran's leadership, with specific letters sent to Iranian officials. However, Iran has reiterated its stance that direct talks with the U.S. are contingent upon the lifting of sanctions and the cessation of a naval blockade. Concurrently, former President Trump has renewed threats of striking Iranian nuclear-linked sites, referencing a specific location. This rhetoric comes amidst broader geopolitical discussions, including the potential impact on a significant Saudi-UAE economic rift and broader strategic considerations. Oil prices have shown a downward trend, seemingly unaffected by recent U.S. military actions in other regions, suggesting a market focus on other supply and demand factors. The ongoing discourse highlights a persistent tension between diplomatic overtures and assertive military posturing from various actors involved in the region.",
     "top_themes": [
       "US-Iran Diplomacy",
-      "Military Preparedness",
-      "Iran's Nuclear Program"
+      "Iran Nuclear Program",
+      "Geopolitical Tensions"
     ],
     "next_events": [
       {
-        "title": "US-Iran Diplomatic Backchannel Status",
-        "description": "Reports indicate that key figures like JD Vance and Scott Bessent pushed for direct talks to avoid escalation, while secret letters were sent proposing dialogue. Analysts should watch whether Tehran reconsiders direct diplomacy or if the rebuff of these initial overtures triggers further aggressive military postures from Washington."
+        "title": "US-Iran Direct Negotiation Preconditions",
+        "description": "Iran has officially rejected direct talks with the U.S. unless harsh economic sanctions are lifted and the naval blockade is ended, despite outreach from U.S. officials like Vance and Bessent. Analysts should monitor whether Washington modifies its maximum pressure approach or if Tehran signals any willingness to compromise on these preconditions."
       },
       {
-        "title": "US Military Readiness and Munitions Depletion",
-        "description": "Investigations reveal the US Air Force entered the conflict short-staffed and rapidly depleted critical munitions during expanded bombing campaigns executed without extensive advance commander notification. Monitoring military replenishment rates and internal Pentagon readiness assessments is vital for gauging long-term operational sustainability."
+        "title": "Potential U.S. Strikes on Iranian Nuclear Sites",
+        "description": "President Trump has renewed explicit threats to strike Iran's Pickaxe Mountain nuclear-linked site following recent military actions. Observers must watch for tactical military movements or intelligence indicators suggesting an imminent kinetic strike against high-value Iranian infrastructure."
       },
       {
-        "title": "Iranian Nuclear Program and Financial Strain",
-        "description": "Despite severe economic squeezing that has forced Tehran to heavily prioritize military spending, Iranian officials have vowed to continue nuclear activities even stronger than before. Observers should track international atomic agency reports and economic indicators to see if financial pressure forces a compromise or accelerates nuclear escalation."
-      },
-      {
-        "title": "Regional Proxy Dynamics and Iraqi Stability",
-        "description": "With Iran signaling that Iraq is capable of resolving tensions with armed factions, regional stability heavily relies on proxy behavior. Analysts must monitor clashes, militia movements, and Iraqi government interventions to assess whether regional proxy fronts will heat up or de-escalate."
+        "title": "Regional Geopolitical and Economic Fallout",
+        "description": "The ongoing conflict presents severe economic risks, including potential multi-trillion-dollar rifts among Gulf allies like Saudi Arabia and the UAE, alongside fluctuating global oil markets. Analysts should track OPEC policy adjustments, regional diplomatic alignments, and market reactions to ongoing escalation."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-28T11:03:41.328105+00:00",
+  "last_watch_time": "2026-12-29T11:04:33.295370+00:00",
   "relevant_news": [
     {
-      "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\" - Axios",
-      "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
-      "source": "Axios",
-      "domain": "axios.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=axios.com",
-      "published": "Dec 27, 2026 · 16:58 BRT",
-      "pub_date": "2026-12-27",
-      "pub_ts": 1798401494,
+      "title": "Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
+      "url": "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db",
+      "source": "WSJ",
+      "domain": "wsj.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
+      "published": "Dec 28, 2026 · 14:03 BRT",
+      "pub_date": "2026-12-28",
+      "pub_ts": 1798477380,
       "summary": "",
       "tags": [
         "extracted",
-        "axios.com"
+        "wsj.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -701,18 +697,56 @@
       "sentiment_success": false
     },
     {
-      "title": "US Air Force entered Iran war short-staffed, burned through munitions, probe said to find - The Times of Israel",
-      "url": "https://www.timesofisrael.com/us-air-force-entered-iran-war-short-staffed-burned-through-munitions-probe-said-to-find/",
-      "source": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=timesofisrael.com",
-      "published": "Dec 27, 2026 · 17:49 BRT",
-      "pub_date": "2026-12-27",
-      "pub_ts": 1798404540,
+      "title": "Iran War, a $3 Trillion Saudi-UAE Rift and a Trump Bet at Risk - Bloomberg.com",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/iran-war-a-3-trillion-saudi-uae-rift-and-a-trump-bet-at-risk",
+      "source": "Bloomberg.com",
+      "domain": "bloomberg.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
+      "published": "Dec 29, 2026 · 03:07 BRT",
+      "pub_date": "2026-12-29",
+      "pub_ts": 1798524454,
       "summary": "",
       "tags": [
         "extracted",
-        "timesofisrael.com"
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 29, 2026 · 01:28 BRT",
+      "pub_date": "2026-12-29",
+      "pub_ts": 1798518508,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Opinion | How Democrats could help Trump end the Iran war - The Washington Post",
+      "url": "https://www.washingtonpost.com/opinions/2026/12/28/how-democrats-could-help-end-iran-war/",
+      "source": "The Washington Post",
+      "domain": "washingtonpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
+      "published": "Dec 28, 2026 · 09:02 BRT",
+      "pub_date": "2026-12-28",
+      "pub_ts": 1798459325,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -725,9 +759,9 @@
       "source": "The New York Times",
       "domain": "nytimes.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 27, 2026 · 21:26 BRT",
-      "pub_date": "2026-12-27",
-      "pub_ts": 1798417580,
+      "published": "Dec 28, 2026 · 09:09 BRT",
+      "pub_date": "2026-12-28",
+      "pub_ts": 1798459740,
       "summary": "",
       "tags": [
         "extracted",
@@ -739,69 +773,31 @@
       "sentiment_success": false
     },
     {
-      "title": "US commanders kept in dark ahead of Donald Trump, Netanyahu’s Iran war - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-919510",
+      "title": "'They can't do a damn thing about it': Trump renews threat to strike Iran's Pickaxe Mountain - The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-919604",
       "source": "The Jerusalem Post",
       "domain": "jpost.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 27, 2026 · 13:58 BRT",
-      "pub_date": "2026-12-27",
-      "pub_ts": 1798390736,
-      "summary": "American military commanders were reportedly kept in the dark until shortly before the war, leaving officers with insufficient time and personnel to prepare for the expanded bombing campaign.",
+      "published": "Dec 28, 2026 · 16:18 BRT",
+      "pub_date": "2026-12-28",
+      "pub_ts": 1798485507,
+      "summary": "Speaking at Mar-a-Lago following US strikes in Havana, Trump said Washington was weighing action against another Iranian nuclear-linked site and warned Cuba that its regime could collapse.",
       "tags": [
-        "Benjamin Netanyahu",
         "Iran",
-        "iran israel war",
-        "Donald Trump",
-        "Operation Epic Fury"
+        "Nuclear",
+        "United States",
+        "cuba",
+        "Donald Trump"
       ],
       "sentiment": "neutral",
       "_rank": 0,
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran prioritises military spending as war squeezes finances - Reuters",
-      "url": "https://www.reuters.com/world/middle-east/iran-prioritises-military-spending-war-squeezes-finances-2026-12-27/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 27, 2026 · 08:50 BRT",
-      "pub_date": "2026-12-27",
-      "pub_ts": 1798372209,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "US sent secret letter to Iran proposing direct talks within days to avert war; Tehran ignored it – reports - The Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog_entry/us-sent-secret-letter-to-iran-proposing-direct-talks-within-days-to-avert-war-report/",
-      "source": "The Times of Israel",
-      "domain": "timesofisrael.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=timesofisrael.com",
-      "published": "Dec 27, 2026 · 17:57 BRT",
-      "pub_date": "2026-12-27",
-      "pub_ts": 1798405040,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "timesofisrael.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
       "sentiment_success": false
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-28T11:03:41.724804+00:00",
-  "last_generated_date": "2026-12-28",
-  "last_generated_time": "2026-12-28T23:02:08.185399+00:00",
+  "last_relevant_time": "2026-12-29T11:04:33.748387+00:00",
+  "last_generated_date": "2026-12-29",
+  "last_generated_time": "2026-12-29T08:02:01.982687+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -1162,6 +1158,25 @@
           "published": "Dec 21, 2026 · 02:28 BRT",
           "pub_date": "2026-12-21",
           "pub_ts": 1797830880,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        }
+      ]
+    },
+    {
+      "theme": "Jet Fuel",
+      "articles": [
+        {
+          "title": "2026 in graphics and visual stories - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05YWtJcjVsTUZZalNOZHBUd0xnY09OQzNSRXJCMXBUMVktUURrUzZTSU9ublloMERMNEwyczI2cExURnNOOHp0aXJpaTU1Z0FFQXc4TmVGZ3ltdXNfZUxyVHNwS0lrdWxIUUJteW9vS2FKdw?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 29, 2026 · 06:00 BRT",
+          "pub_date": "2026-12-29",
+          "pub_ts": 1798534800,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",

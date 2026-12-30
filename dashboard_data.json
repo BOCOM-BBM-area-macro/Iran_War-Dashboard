@@ -798,6 +798,26 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-23"
+    },
+    "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-29"
+    },
+    "https://www.washingtonpost.com/national-security/2026/12/28/top-senate-democrat-summons-rubio-testify-cuba-iran/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-29"
     }
   },
   "last_digest_success": true,
@@ -947,7 +967,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-29T11:04:33.748387+00:00",
   "last_generated_date": "2026-12-29",
-  "last_generated_time": "2026-12-29T20:01:50.184915+00:00",
+  "last_generated_time": "2026-12-29T21:02:18.070492+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

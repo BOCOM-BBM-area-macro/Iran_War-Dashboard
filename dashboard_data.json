@@ -790,7 +790,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-29"
+      "pub_date": "2026-12-30"
     },
     "https://www.reuters.com/world/europe/2027-year-unfinished-wars-2026-12-23/": {
       "summary": "",
@@ -861,6 +861,36 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-29"
+    },
+    "https://www.timesofisrael.com/us-rushed-into-iran-war-and-kept-allies-out-of-loop-leading-to-tragic-missteps-nyt-reports/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-30"
+    },
+    "https://www.ft.com/content/aadc4c20-fd59-4250-8e6b-76a6b52c15f6?syn-25a6b1a6=1": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "ft.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-30"
+    },
+    "https://www.nytimes.com/video/world/middleeast/100000011344295/israel-iran-war-civilian-deaths-strikes.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-30"
     }
   },
   "last_digest_success": true,

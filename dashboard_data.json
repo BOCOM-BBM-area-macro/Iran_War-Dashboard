@@ -914,98 +914,45 @@
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-29T11:04:31.855315+00:00",
+  "last_digest_time": "2026-12-30T11:05:06.204423+00:00",
   "digest": {
-    "digest": "Recent developments indicate a complex diplomatic landscape surrounding Iran. The United States has reportedly sought direct negotiations with Iran's leadership, with specific letters sent to Iranian officials. However, Iran has reiterated its stance that direct talks with the U.S. are contingent upon the lifting of sanctions and the cessation of a naval blockade. Concurrently, former President Trump has renewed threats of striking Iranian nuclear-linked sites, referencing a specific location. This rhetoric comes amidst broader geopolitical discussions, including the potential impact on a significant Saudi-UAE economic rift and broader strategic considerations. Oil prices have shown a downward trend, seemingly unaffected by recent U.S. military actions in other regions, suggesting a market focus on other supply and demand factors. The ongoing discourse highlights a persistent tension between diplomatic overtures and assertive military posturing from various actors involved in the region.",
+    "digest": "Recent developments indicate a complex geopolitical landscape surrounding Iran. Kataib Hezbollah, an Iran-backed group, has reaffirmed its arms pact in Iraq, suggesting a potential de-escalation of tensions within that specific theater. Concurrently, the South Korean parliament has approved an expanded naval mission in the vicinity of the Strait of Hormuz, a move that has elicited a negative response from Iran. In the United States, Congress is preparing to vote on a measure to halt military action in Cuba, demonstrating a focus on legislative oversight of potential military engagements. An Air Force officer's resignation over the Iran war highlights internal dissent and scrutiny regarding U.S. military involvement. These events collectively point to ongoing regional military activities, diplomatic responses, and domestic legislative considerations concerning potential conflicts.",
     "top_themes": [
-      "US-Iran Diplomacy",
-      "Iran Nuclear Program",
-      "Geopolitical Tensions"
+      "Regional Tensions",
+      "Military Posturing",
+      "Congressional Oversight"
     ],
     "next_events": [
       {
-        "title": "US-Iran Direct Negotiation Preconditions",
-        "description": "Iran has officially rejected direct talks with the U.S. unless harsh economic sanctions are lifted and the naval blockade is ended, despite outreach from U.S. officials like Vance and Bessent. Analysts should monitor whether Washington modifies its maximum pressure approach or if Tehran signals any willingness to compromise on these preconditions."
+        "title": "Internal US Military Dissent and Conscientious Objection",
+        "description": "The public departure of an Air Force officer over the Iran war highlights potential moral injury and retention issues within the ranks. Analysts should monitor for further resignations or open dissent from military personnel, which could impact operational readiness and public narratives regarding ongoing engagements."
       },
       {
-        "title": "Potential U.S. Strikes on Iranian Nuclear Sites",
-        "description": "President Trump has renewed explicit threats to strike Iran's Pickaxe Mountain nuclear-linked site following recent military actions. Observers must watch for tactical military movements or intelligence indicators suggesting an imminent kinetic strike against high-value Iranian infrastructure."
+        "title": "Shifts in Regional Proxy Dynamics in Iraq",
+        "description": "Kataib Hezbollah's reaffirmation of an arms pact in Iraq suggests a tactical easing of tensions in that specific theater. Observers should track whether other Iran-backed militias follow suit or if this localized agreement breaks down amid broader regional escalations."
       },
       {
-        "title": "Regional Geopolitical and Economic Fallout",
-        "description": "The ongoing conflict presents severe economic risks, including potential multi-trillion-dollar rifts among Gulf allies like Saudi Arabia and the UAE, alongside fluctuating global oil markets. Analysts should track OPEC policy adjustments, regional diplomatic alignments, and market reactions to ongoing escalation."
+        "title": "Legislative Challenges to Executive Military Authority",
+        "description": "Upcoming congressional votes concerning military actions—highlighted by recent legislative moves—signal heightened scrutiny over war powers. Analysts need to watch how these votes unfold and whether they successfully constrain current or future military operations involving Iran and its proxies."
+      },
+      {
+        "title": "Strait of Hormuz Maritime Security and Iranian Retaliation",
+        "description": "South Korea's approval of an expanded naval mission near the strategic Strait of Hormuz has already provoked strong Iranian ire. Intelligence teams should monitor for asymmetric Iranian responses, maritime confrontations, or disruptions to commercial shipping in this critical choke point."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-29T11:04:33.295370+00:00",
+  "last_watch_time": "2026-12-30T11:05:07.893929+00:00",
   "relevant_news": [
     {
-      "title": "Iran Rejects U.S. Move for Direct Negotiations Over War - WSJ",
-      "url": "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db",
-      "source": "WSJ",
-      "domain": "wsj.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
-      "published": "Dec 28, 2026 · 14:03 BRT",
-      "pub_date": "2026-12-28",
-      "pub_ts": 1798477380,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "wsj.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran War, a $3 Trillion Saudi-UAE Rift and a Trump Bet at Risk - Bloomberg.com",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/iran-war-a-3-trillion-saudi-uae-rift-and-a-trump-bet-at-risk",
-      "source": "Bloomberg.com",
-      "domain": "bloomberg.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
-      "published": "Dec 29, 2026 · 03:07 BRT",
-      "pub_date": "2026-12-29",
-      "pub_ts": 1798524454,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "bloomberg.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-      "url": "https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 29, 2026 · 01:28 BRT",
-      "pub_date": "2026-12-29",
-      "pub_ts": 1798518508,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Opinion | How Democrats could help Trump end the Iran war - The Washington Post",
-      "url": "https://www.washingtonpost.com/opinions/2026/12/28/how-democrats-could-help-end-iran-war/",
+      "title": "Why an Air Force officer left the military over the Iran war - The Washington Post",
+      "url": "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/",
       "source": "The Washington Post",
       "domain": "washingtonpost.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
-      "published": "Dec 28, 2026 · 09:02 BRT",
-      "pub_date": "2026-12-28",
-      "pub_ts": 1798459325,
+      "published": "Dec 29, 2026 · 16:00 BRT",
+      "pub_date": "2026-12-29",
+      "pub_ts": 1798570800,
       "summary": "",
       "tags": [
         "extracted",
@@ -1017,18 +964,18 @@
       "sentiment_success": false
     },
     {
-      "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 28, 2026 · 09:09 BRT",
-      "pub_date": "2026-12-28",
-      "pub_ts": 1798459740,
+      "title": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-reaffirms-commitment-weapons-agreement-with-government-2026-12-30/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 30, 2026 · 04:02 BRT",
+      "pub_date": "2026-12-30",
+      "pub_ts": 1798614134,
       "summary": "",
       "tags": [
         "extracted",
-        "nytimes.com"
+        "reuters.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -1036,36 +983,48 @@
       "sentiment_success": false
     },
     {
-      "title": "'They can't do a damn thing about it': Trump renews threat to strike Iran's Pickaxe Mountain - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-919604",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 28, 2026 · 16:18 BRT",
-      "pub_date": "2026-12-28",
-      "pub_ts": 1798485507,
-      "summary": "Speaking at Mar-a-Lago following US strikes in Havana, Trump said Washington was weighing action against another Iranian nuclear-linked site and warned Cuba that its regime could collapse.",
+      "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire - Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 29, 2026 · 18:48 BRT",
+      "pub_date": "2026-12-29",
+      "pub_ts": 1798580895,
+      "summary": "",
       "tags": [
-        "Iran",
-        "Nuclear",
-        "United States",
-        "cuba",
-        "Donald Trump"
+        "extracted",
+        "reuters.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
+      "full_text": "",
       "sentiment_success": false
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-29T11:04:33.748387+00:00",
-  "last_generated_date": "2026-12-29",
-  "last_generated_time": "2026-12-29T23:01:44.040942+00:00",
+  "last_relevant_time": "2026-12-30T11:05:08.259155+00:00",
+  "last_generated_date": "2026-12-30",
+  "last_generated_time": "2026-12-30T08:02:13.396817+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
+          "source": "The Washington Post",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 30, 2026 · 07:02 BRT",
+          "pub_date": "2026-12-30",
+          "pub_ts": 1798624925,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next. - WSJ",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",

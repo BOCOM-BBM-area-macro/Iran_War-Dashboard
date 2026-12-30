@@ -956,6 +956,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-30"
+    },
+    "https://www.ft.com/content/f2d9760e-312f-456b-bc14-cfa251d2a426?syn-25a6b1a6=1": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "ft.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-30"
     }
   },
   "last_digest_success": true,
@@ -1050,12 +1060,26 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-30T11:05:08.259155+00:00",
   "last_generated_date": "2026-12-30",
-  "last_generated_time": "2026-12-30T15:02:16.968549+00:00",
+  "last_generated_time": "2026-12-30T16:02:17.459194+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRFpsTGU1Tm1GVUFwMFU1OGhRV2UxQWxpVDBydWlPWGRXdDllRm5hV0d5R3JrdjB1V3NQSG1paG9tWGEtN2QxUEVnbXVpT24zMFM1a2U5dWQ2dER1MU5JWGFNT0R6dWJ5MWw5VGJDNVZ4elYybzJYZVg1WENrdFZFeGRXSkg?oc=5",
+          "source": "Financial Times",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 30, 2026 · 12:27 BRT",
+          "pub_date": "2026-12-30",
+          "pub_ts": 1798644467,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN - The Washington Post",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",

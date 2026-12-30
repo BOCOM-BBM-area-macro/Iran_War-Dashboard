@@ -921,6 +921,18 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-30"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-919816": {
+      "summary": "Iranian Tasnim News Agency reported that Israel was behind the assassination of an Iranian scientist killed in a car bomb.",
+      "tags": [
+        "Israel",
+        "Iran",
+        "Tehran",
+        "assassination"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-30"
     }
   },
   "last_digest_success": true,
@@ -1015,7 +1027,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-30T11:05:08.259155+00:00",
   "last_generated_date": "2026-12-30",
-  "last_generated_time": "2026-12-30T11:01:32.640888+00:00",
+  "last_generated_time": "2026-12-30T13:02:18.151680+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

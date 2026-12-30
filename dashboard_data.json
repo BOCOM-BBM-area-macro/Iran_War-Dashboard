@@ -551,10 +551,13 @@
       "pub_date": "2026-12-28"
     },
     "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db": {
-      "summary": "",
+      "summary": "New letter from Vice President JD Vance and Treasury Secretary Scott Bessent sought fresh talks to break monthslong deadlock.",
       "tags": [
-        "extracted",
-        "wsj.com"
+        "Energy",
+        "Crude Oil",
+        "Fossil Fuels",
+        "Hard Commodities",
+        "Oil/Gas"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
@@ -838,6 +841,26 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-29"
+    },
+    "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-30"
+    },
+    "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-29"
     }
   },
   "last_digest_success": true,
@@ -993,6 +1016,20 @@
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next. - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0Q4dkFoSFNYemtJN1lBYjNPMGtBVHl2dFpVNk83aVgzTjY3akFkdGMtb1F4YnNIcHhLbWJWV0lwYlY1NlFBMTFGU2NZUy1NYV9ZWFdkTk5sRjd5VlVHdmN6V21LRUo2cEc4VVVFWURqay16d3VQLWFxYXdUeVVJWERpM242b2k1Qm8yVlRHcURaNlZZXzVvT3gyNFV6VkplamhfS1BxYXJVejFxRW1CVWNJU1NhMEt1VGp0a0EwNXpoUFdm?oc=5",
+          "source": "WSJ",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 30, 2026 · 00:00 BRT",
+          "pub_date": "2026-12-30",
+          "pub_ts": 1798599600,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Opinion | How Democrats could help Trump end the Iran war - The Washington Post",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOWo3eDg3QnBCMG4wRU55eThLYzdyTkMyZ2xLSzRPVU5LR1lRSkNWTkh3UElkalBnTTJvN0pZU2VXeXkxemhPczd6WTNSSWRkY0drNkh2Q0JXYlBSV2dSU3kzUGtBc1lDX0c0WTVyNThvRjBteG93dU9iRDVfaVpqc0VhSU82Q0xBMF85cU9YT0FGNWs?oc=5",

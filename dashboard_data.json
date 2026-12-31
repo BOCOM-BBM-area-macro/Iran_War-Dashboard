@@ -1021,7 +1021,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-30"
+      "pub_date": "2026-12-31"
     },
     "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/": {
       "summary": "",
@@ -1293,6 +1293,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-31"
+    },
+    "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "axios.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
     }
   },
   "last_digest_success": true,
@@ -1450,7 +1460,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-31T11:06:31.451790+00:00",
   "last_generated_date": "2026-12-31",
-  "last_generated_time": "2026-12-31T14:01:44.882132+00:00",
+  "last_generated_time": "2026-12-31T15:02:19.299573+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -1507,6 +1517,20 @@
           "published": "Dec 31, 2026 · 01:35 BRT",
           "pub_date": "2026-12-31",
           "pub_ts": 1798691712,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+          "source": "Bloomberg.com",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 30, 2026 · 19:16 BRT",
+          "pub_date": "2026-12-30",
+          "pub_ts": 1798668988,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",

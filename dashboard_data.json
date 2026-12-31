@@ -1021,7 +1021,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-31"
+      "pub_date": "2026-12-30"
     },
     "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/": {
       "summary": "",
@@ -1303,6 +1303,26 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-31"
+    },
+    "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890": {
+      "summary": "Iran warned on Thursday that it was ready for a return to open warfare after U.S. President Donald Trump met top security officials to discuss next steps in the conflict, including a possible resumption of military action.",
+      "tags": [
+        "extracted",
+        "cbc.ca"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
     }
   },
   "last_digest_success": true,
@@ -1460,7 +1480,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-31T11:06:31.451790+00:00",
   "last_generated_date": "2026-12-31",
-  "last_generated_time": "2026-12-31T16:02:15.725916+00:00",
+  "last_generated_time": "2026-12-31T18:02:09.142232+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
@@ -1503,6 +1523,20 @@
           "published": "Dec 31, 2026 · 08:58 BRT",
           "pub_date": "2026-12-31",
           "pub_ts": 1798718337,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHVTTFUyY3FmV2VqNDlmME9JeXNhUnFHYm4wZXpMNWxmM19sbjM2R0VIdnpUZVo5Q1JXaHVMSzRFVHl6MnBSd19qZkxBZHQzOFBqdUV4QWJNcUJmVVhwQXZGeXpobG5WRkVGV1VtcUFtemxtWVcycUtpT1JiVzVpdmVyVG8wUlgtMW92TVRTSkhoLWlDMVE?oc=5",
+          "source": "The New York Times",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 31, 2026 · 07:23 BRT",
+          "pub_date": "2026-12-31",
+          "pub_ts": 1798712606,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",

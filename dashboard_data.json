@@ -1201,6 +1201,32 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-31"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-919951": {
+      "summary": "After successful military operations in Venezuela and Cuba, Trump faces the question of whether renewed strikes can deliver political results in Iran.",
+      "tags": [
+        "Iran Conflict",
+        "Israel Iran War",
+        "us iran",
+        "cuba",
+        "Donald Trump"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.jpost.com/israel-news/defense-news/article-919941": {
+      "summary": "The IDF is assessing its readiness and preparing Israel for possible Iranian retaliation as Trump weighs renewed strikes on the Islamic Republic.",
+      "tags": [
+        "Avigdor Liberman",
+        "Defense Ministry",
+        "IDF",
+        "Iran Conflict",
+        "iran israel war"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
     }
   },
   "last_digest_success": true,
@@ -1358,12 +1384,26 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-31T11:06:31.451790+00:00",
   "last_generated_date": "2026-12-31",
-  "last_generated_time": "2026-12-31T09:01:55.194120+00:00",
+  "last_generated_time": "2026-12-31T10:01:48.100352+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "'Do not threaten us': Iran warns it is ready for return to war as Trump said to mull resuming strikes - CBC",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nX21hLWVWT0o5VTNiYUsxa19DT2ZkX2VJMDBsSThrcmYtRk1GbmN2VThzNEN5YXh5VU5lTUhJLTE3RURGZzYzQkI1NUJvamZlVzZpQnBtblZ2TGphU2Z3S3h5ampwMGkwT1Z0TzZ2cw?oc=5",
+          "source": "CBC",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 31, 2026 · 08:58 BRT",
+          "pub_date": "2026-12-31",
+          "pub_ts": 1798718337,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Turbulent Year for European Stocks Hinged on Iran War and AI - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPalpiaEN5NjlSal9xQmphQzNfZGF5ZkZ4NXdCUllCVm9CdHFYX1BIUXVaSmVfeWxYMWNyd3R1QnZUUTM0V2tHWFMzajdtYTI5WnFMTUYwTXh5M1d0N1NRcjk5Q3FLdDBuNGNTYmpBeG1WWS1jczY0dXVDeER3NVF4VWsydnZwUTI3UjZyYmdPT3cwYkJBSFcwVmRxUVBjS2F2elRVa2xlSzJmdzJLRlpoSg?oc=5",

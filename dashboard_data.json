@@ -1021,7 +1021,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-30"
+      "pub_date": "2026-12-31"
     },
     "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/": {
       "summary": "",
@@ -1041,7 +1041,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-31"
+      "pub_date": "2026-12-30"
     },
     "https://www.jpost.com/international/article-919889": {
       "summary": "The high-level meeting at Mar-a-Lago followed talks between JD Vance and Nitzan Alon. Washington is weighing its next move as Democrats prepare to assume control of Congress.",
@@ -1051,6 +1051,16 @@
         "Pete Hegseth",
         "JD Vance",
         "Pickaxe Mountain"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
@@ -1155,6 +1165,20 @@
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 31, 2026 · 01:35 BRT",
+          "pub_date": "2026-12-31",
+          "pub_ts": 1798691712,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Opinion | Why the Iran war oil shock didn’t shock the economy - The Washington Post",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV2RFSWc4REkwTHV1c2gyazVxNjNVLU9JVWU4eF82ZzB4dm5zRkVGM0p0ODVscVdHVDhnRlNUZlJkSkJpTHVrYkpYbEtqOEN6RXpaRDBoY3pxSWZwNnRIMEJ5azZoTzdsSjRNRnVuWTNFaFlnZWlJMUpnalpNRmptN2RqQXhaWEl0QVhpS056bi1wamZ5ZWFnd3p3TjBOQ1o3MHFZLQ?oc=5",
@@ -1593,6 +1617,20 @@
         {
           "title": "Europe’s Jet Fuel Crack Spread Is Back to Pre-War Levels - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlkzcWpXaHlNOGF2d0JrTXlZeDYtTjVWanROOG9PVXJJMnV6TXVncnRGVVUyVG04WElXQ0JETFlrR3A1WFcyVDRPdzI0d0Yxd1kwY29zZFBtYTRBSTloSE95RUI3b3FYT21vbGhiSGlnOEpSbmtzcE56cFlFTEFaYkdfY1lETVhxNEhiN2o1UGtZVWV1dGhyNzZjMko2a3BWNktwVlFaMkplMTdSelE?oc=5",
+          "source": "Bloomberg.com",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 30, 2026 · 09:13 BRT",
+          "pub_date": "2026-12-30",
+          "pub_ts": 1798632836,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Europe’s Jet Fuel Crack Spread Is Back to Pre-War Levels - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYTZ0RFVGeF93eGFiUnBrVFJhd3FfWnBZcUgzVnZueFRmVEpnSjRzSVVmUlp1VktTTm9kam8yNlpfNDRVdTVYS0FvM00tZW9UNm5sUnVNVXFyR18xTFlKNkRtdmRvTENYYnY4ejNvdXhoTnFKVEZrTVFMX09HVnFZU2dLeFZ4MnN2WVBIX0lMV0xDcHl6WGcwRnpfaDRpcnJsMVQ1RTNpWTRxY21yZ3BQb2VSeFJhSlFBLUdGU0Vody1FQk1CQ21HNXZ3?oc=5",
           "source": "Bloomberg.com",
           "domain": "news.google.com",
           "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",

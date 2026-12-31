@@ -1021,7 +1021,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-31"
+      "pub_date": "2026-12-30"
     },
     "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/": {
       "summary": "",
@@ -1161,67 +1161,130 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-31"
+    },
+    "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.reuters.com/world/middle-east/major-gulf-bourses-retreat-report-saying-trump-is-weighing-fresh-iran-attacks-2026-12-31/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.reuters.com/world/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz-2026-12-31/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.timesofisrael.com/israel-on-high-alert-as-trump-huddles-with-aides-on-whether-to-renew-iran-strikes/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-30T11:05:06.204423+00:00",
+  "last_digest_time": "2026-12-31T11:06:28.915488+00:00",
   "digest": {
-    "digest": "Recent developments indicate a complex geopolitical landscape surrounding Iran. Kataib Hezbollah, an Iran-backed group, has reaffirmed its arms pact in Iraq, suggesting a potential de-escalation of tensions within that specific theater. Concurrently, the South Korean parliament has approved an expanded naval mission in the vicinity of the Strait of Hormuz, a move that has elicited a negative response from Iran. In the United States, Congress is preparing to vote on a measure to halt military action in Cuba, demonstrating a focus on legislative oversight of potential military engagements. An Air Force officer's resignation over the Iran war highlights internal dissent and scrutiny regarding U.S. military involvement. These events collectively point to ongoing regional military activities, diplomatic responses, and domestic legislative considerations concerning potential conflicts.",
+    "digest": "Recent reports indicate that the United States is actively considering a new round of significant military strikes against Iran. Discussions involving President Trump and his national security team have focused on potential actions, with meetings held at Mar-a-Lago and involving key advisors. These deliberations occur amidst reports of divisions within the White House regarding the next steps. Simultaneously, Iran has declared itself \"ready for war,\" with its Foreign Minister commenting on the escalating tensions. The conflict has already had a notable impact on global markets, with oil prices experiencing a notable increase, rising by approximately 5% following news of potential U.S. strikes. European and Gulf stock markets have also shown volatility, with the Iran war cited as a contributing factor to a turbulent year. In a separate development, seven tankers reportedly caught fire after encountering naval mines in the Strait of Hormuz. Investigations into civilian casualties have also surfaced, with a New York Times report detailing at least 775 civilian deaths in Iran resulting from IDF strikes, a figure the IDF has acknowledged may be an underestimate in some cases.",
     "top_themes": [
-      "Regional Tensions",
-      "Military Posturing",
-      "Congressional Oversight"
+      "US Military Action Against Iran",
+      "Oil Market Volatility",
+      "Civilian Casualties in Iran"
     ],
     "next_events": [
       {
-        "title": "Internal US Military Dissent and Conscientious Objection",
-        "description": "The public departure of an Air Force officer over the Iran war highlights potential moral injury and retention issues within the ranks. Analysts should monitor for further resignations or open dissent from military personnel, which could impact operational readiness and public narratives regarding ongoing engagements."
+        "title": "U.S. Decision on Renewed Military Strikes Against Iran",
+        "description": "President Trump is actively weighing a new round of major military strikes following high-level national security meetings. Analysts should closely monitor White House deliberations, potential divisions among top aides, and any immediate military deployments signaling an imminent escalation."
       },
       {
-        "title": "Shifts in Regional Proxy Dynamics in Iraq",
-        "description": "Kataib Hezbollah's reaffirmation of an arms pact in Iraq suggests a tactical easing of tensions in that specific theater. Observers should track whether other Iran-backed militias follow suit or if this localized agreement breaks down amid broader regional escalations."
+        "title": "Strait of Hormuz Security and Maritime Disruptions",
+        "description": "Recent reports of oil tankers catching fire after hitting naval mines in the Strait of Hormuz highlight severe risks to global shipping lanes. Observers must watch for further kinetic incidents in this critical chokepoint that could disrupt petroleum flows and trigger retaliatory actions."
       },
       {
-        "title": "Legislative Challenges to Executive Military Authority",
-        "description": "Upcoming congressional votes concerning military actions—highlighted by recent legislative moves—signal heightened scrutiny over war powers. Analysts need to watch how these votes unfold and whether they successfully constrain current or future military operations involving Iran and its proxies."
+        "title": "Global Energy Market Volatility",
+        "description": "Oil prices have already climbed in response to reports of potential U.S. strikes and ongoing regional instability. Markets remain highly sensitive to developments in the conflict, meaning traders and analysts should track energy price fluctuations and broader equity market reactions in Gulf bourses."
       },
       {
-        "title": "Strait of Hormuz Maritime Security and Iranian Retaliation",
-        "description": "South Korea's approval of an expanded naval mission near the strategic Strait of Hormuz has already provoked strong Iranian ire. Intelligence teams should monitor for asymmetric Iranian responses, maritime confrontations, or disruptions to commercial shipping in this critical choke point."
+        "title": "Iranian Retaliation and Official Posture",
+        "description": "Tehran's foreign minister has stated that Iran is 'ready for war,' and secret operational plans continue to shape the trajectory of the conflict. Intelligence analysts should monitor Iranian military movements, proxy network activations, and official diplomatic responses to U.S. pressure."
+      },
+      {
+        "title": "U.S. Congressional Shifts and Political Oversight",
+        "description": "As Democrats prepare to assume control of Congress while the White House weighs renewed military action, domestic political friction is likely to intensify. Watch for congressional hearings, War Powers resolutions, and legislative pushback against executive war-making decisions."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-30T11:05:07.893929+00:00",
+  "last_watch_time": "2026-12-31T11:06:30.629882+00:00",
   "relevant_news": [
     {
-      "title": "Why an Air Force officer left the military over the Iran war - The Washington Post",
-      "url": "https://www.washingtonpost.com/nation/2026/12/29/why-an-air-force-officer-left-military-over-iran-war/",
-      "source": "The Washington Post",
-      "domain": "washingtonpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
-      "published": "Dec 29, 2026 · 16:00 BRT",
-      "pub_date": "2026-12-29",
-      "pub_ts": 1798570800,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "washingtonpost.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran-backed Kataib Hezbollah reaffirms Iraq arms pact in sign of easing tensions - Reuters",
-      "url": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-reaffirms-commitment-weapons-agreement-with-government-2026-12-30/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 30, 2026 · 04:02 BRT",
+      "title": "Trump Weighs New Round of Major Strikes Against Iran - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
+      "published": "Dec 30, 2026 · 21:13 BRT",
       "pub_date": "2026-12-30",
-      "pub_ts": 1798614134,
+      "pub_ts": 1798675999,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+      "source": "The New York Times",
+      "domain": "nytimes.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
+      "published": "Dec 31, 2026 · 07:23 BRT",
+      "pub_date": "2026-12-31",
+      "pub_ts": 1798712605,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Oil prices up 5% after report that US is weighing new Iran strikes - Reuters",
+      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Dec 31, 2026 · 06:06 BRT",
+      "pub_date": "2026-12-31",
+      "pub_ts": 1798707971,
       "summary": "",
       "tags": [
         "extracted",
@@ -1233,18 +1296,58 @@
       "sentiment_success": false
     },
     {
-      "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire - Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/",
+      "title": "At least 400 Iranian civilians killed in IDF strikes during war with Iran, NYT reveals - report - The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-919895",
+      "source": "The Jerusalem Post",
+      "domain": "jpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
+      "published": "Dec 31, 2026 · 03:48 BRT",
+      "pub_date": "2026-12-31",
+      "pub_ts": 1798699692,
+      "summary": "A New York Times investigation documented at least 775 civilian deaths in Iran, with the IDF acknowledging that some casualty estimates were too low.",
+      "tags": [
+        "IDF",
+        "Iran",
+        "Tehran",
+        "IDF Israel",
+        "iran israel war"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz-2026-12-31/",
       "source": "Reuters",
       "domain": "reuters.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 29, 2026 · 18:48 BRT",
-      "pub_date": "2026-12-29",
-      "pub_ts": 1798580895,
+      "published": "Dec 31, 2026 · 04:22 BRT",
+      "pub_date": "2026-12-31",
+      "pub_ts": 1798701741,
       "summary": "",
       "tags": [
         "extracted",
         "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next. - WSJ",
+      "url": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f",
+      "source": "WSJ",
+      "domain": "wsj.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
+      "published": "Dec 30, 2026 · 00:00 BRT",
+      "pub_date": "2026-12-30",
+      "pub_ts": 1798599600,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -1253,9 +1356,9 @@
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-30T11:05:08.259155+00:00",
-  "last_generated_date": "2026-12-30",
-  "last_generated_time": "2026-12-30T23:02:06.532996+00:00",
+  "last_relevant_time": "2026-12-31T11:06:31.451790+00:00",
+  "last_generated_date": "2026-12-31",
+  "last_generated_time": "2026-12-31T08:02:29.210556+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

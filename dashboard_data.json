@@ -1021,7 +1021,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-31"
+      "pub_date": "2026-12-30"
     },
     "https://www.reuters.com/world/us/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say-2026-12-30/": {
       "summary": "",
@@ -1061,6 +1061,49 @@
       "tags": [
         "extracted",
         "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-30"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-919895": {
+      "summary": "A New York Times investigation documented at least 775 civilian deaths in Iran, with the IDF acknowledging that some casualty estimates were too low.",
+      "tags": [
+        "IDF",
+        "Iran",
+        "Tehran",
+        "IDF Israel",
+        "iran israel war"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "ft.com"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
@@ -1661,6 +1704,20 @@
     {
       "theme": "Fertilizers/food",
       "articles": [
+        {
+          "title": "Wheat Set for First Annual Gain Since 2022 on War Disruptions - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXdCLWFQOHF4ams3WnNud194anpxMjNfbU84N1Q1eE9aVkNNVV9zYjVySUNoT2ZfNUhrdE5OVmtCUFhabE9VaFNOaTdrNXdycENMNTNTbVRZSTJDVlZxRzhLMVF6endkdHc5Q0RpaGZZdnYtOXI0WTJ2Z3lDckc2OUI5cklYY2F5VjdjUjhhZVpBRk51cE9NeldURVptLXJoNGdoYmR0YTI2WGZFMzBJaXVB?oc=5",
+          "source": "Bloomberg.com",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 31, 2026 · 02:06 BRT",
+          "pub_date": "2026-12-31",
+          "pub_ts": 1798693560,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "US rushed into Iran war and kept allies out of loop, leading to tragic missteps, NYT reports - The Times of Israel",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ1RGSEpSZlI3S3dQMlVGWldYRkJDZmgyenNFaTlLRjNVdzJFNGtzaDYtMndVSW5KT0JONE1yMjFsNmcwVzM2aHdvNjJhczRWcFNzWV9ZemVoRDJzaXc2VVFkNTZhRjllTnlBTGl3UzRCb1QxSmpTUDhEeWFSY2U5dmh1bUVYdmdxSGNFX1NlQ09CSWlQNUFMQ2RSWEhHbDcxQUVzanp3YXMweXNNbDdlSVQ2LVdjcU9BOVhmM3dn0gHDAUFVX3lxTE9vOVd0LVpzNTJPc3hkNFlrdUJMYm9LVnkzWGRYU0JCRDVLM3pfZkJEck1sb2JpMnd6aU56NGMtZFEzOGVkQWtWcURjNldNM1FnaGhZdVNpMnEwQVVacU9MV000dHNIWjF4dms2OUVSV2lTRmo4V1lHX2cyTENsNHRGd2wyYWN1OTNMSXdyMnp0N1JfeGtHZFRKbEgzYURVcHB6NVZ6a05CR2VhemNsM192bEdJa0hoQm03d0RyUXBZQXE4aw?oc=5",

@@ -780,7 +780,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-30"
+      "pub_date": "2026-12-29"
     },
     "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/": {
       "summary": "",
@@ -1124,6 +1124,39 @@
       "tags": [
         "extracted",
         "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.reuters.com/world/india/outflows-iran-war-end-indian-shares-11-year-winning-streak-earnings-brighten-2026-12-31/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.jpost.com/israel-news/defense-news/article-919912": {
+      "summary": "The security cabinet will meet on Thursday after Trump discussed renewing strikes on Iran and Vance held three hours of talks with Nitzan Alon.",
+      "tags": [
+        "Iran",
+        "Iran Conflict",
+        "iran israel war",
+        "Iran US Conflict",
+        "security cabinet"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.bloomberg.com/news/articles/2026-12-31/israel-convenes-security-cabinet-amid-risk-of-fresh-iran-strikes": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,

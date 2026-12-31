@@ -1012,6 +1012,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-30"
+    },
+    "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-30"
     }
   },
   "last_digest_success": true,
@@ -1106,7 +1116,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-30T11:05:08.259155+00:00",
   "last_generated_date": "2026-12-30",
-  "last_generated_time": "2026-12-30T21:02:01.727655+00:00",
+  "last_generated_time": "2026-12-30T22:02:13.712480+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

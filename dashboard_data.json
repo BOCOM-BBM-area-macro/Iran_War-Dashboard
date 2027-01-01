@@ -1127,7 +1127,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-31"
+      "pub_date": "2027-01-01"
     },
     "https://www.reuters.com/world/india/outflows-iran-war-end-indian-shares-11-year-winning-streak-earnings-brighten-2026-12-31/": {
       "summary": "",
@@ -1374,7 +1374,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-31"
+      "pub_date": "2027-01-01"
     },
     "https://www.jpost.com/middle-east/iran-news/article-920017": {
       "summary": "The denial came after Iranian media reported explosions at several locations in the country and a strike on the air force base in Bandar Abbas.",
@@ -1419,13 +1419,36 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2027-01-01"
+      "pub_date": "2026-12-31"
     },
     "https://www.timesofisrael.com/ex-mossad-chief-iran-regime-change-plan-would-have-worked-if-not-for-trump-brake/": {
       "summary": "",
       "tags": [
         "extracted",
         "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
+    },
+    "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
+    },
+    "https://www.jpost.com/middle-east/article-919927": {
+      "summary": "With Iran weakened, new leadership in Jerusalem, and Trump pursuing a different regional order, 2027 could determine whether the Middle East moves from conflict to prosperity.",
+      "tags": [
+        "Israel",
+        "Gaza",
+        "Hezbollah",
+        "Iran",
+        "Iraq"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
@@ -1580,7 +1603,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2027-01-01T11:05:52.870318+00:00",
   "last_generated_date": "2027-01-01",
-  "last_generated_time": "2027-01-01T09:02:19.057059+00:00",
+  "last_generated_time": "2027-01-01T10:02:15.065346+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

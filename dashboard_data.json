@@ -1041,7 +1041,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-30"
+      "pub_date": "2026-12-31"
     },
     "https://www.jpost.com/international/article-919889": {
       "summary": "The high-level meeting at Mar-a-Lago followed talks between JD Vance and Nitzan Alon. Washington is weighing its next move as Democrats prepare to assume control of Congress.",
@@ -1371,6 +1371,18 @@
       "tags": [
         "extracted",
         "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-920017": {
+      "summary": "The denial came after Iranian media reported explosions at several locations in the country and a strike on the air force base in Bandar Abbas.",
+      "tags": [
+        "Iran",
+        "Qatar",
+        "GPS",
+        "Isfahan"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,

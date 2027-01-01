@@ -1127,7 +1127,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2027-01-01"
+      "pub_date": "2026-12-31"
     },
     "https://www.reuters.com/world/india/outflows-iran-war-end-indian-shares-11-year-winning-streak-earnings-brighten-2026-12-31/": {
       "summary": "",
@@ -1473,6 +1473,36 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2027-01-01"
+    },
+    "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "axios.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
+    },
+    "https://www.timesofisrael.com/israel-said-on-maximal-alert-as-trump-poised-to-greenlight-new-iran-strikes/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
+    },
+    "https://www.timesofisrael.com/liveblog_entry/apparent-strike-in-irans-mashhad-targeted-high-ranking-official-saudi-outlet-reports/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
     }
   },
   "last_digest_success": true,
@@ -1623,7 +1653,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2027-01-01T11:05:52.870318+00:00",
   "last_generated_date": "2027-01-01",
-  "last_generated_time": "2027-01-01T19:01:55.498169+00:00",
+  "last_generated_time": "2027-01-01T20:01:33.528090+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

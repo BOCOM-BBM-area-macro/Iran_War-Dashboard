@@ -1345,6 +1345,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2026-12-31"
+    },
+    "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2026-12-31"
     }
   },
   "last_digest_success": true,
@@ -1502,7 +1512,7 @@
   "last_relevant_success": true,
   "last_relevant_time": "2026-12-31T11:06:31.451790+00:00",
   "last_generated_date": "2026-12-31",
-  "last_generated_time": "2026-12-31T21:01:39.711109+00:00",
+  "last_generated_time": "2026-12-31T22:01:45.747117+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

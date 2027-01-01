@@ -1302,7 +1302,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2027-01-01"
+      "pub_date": "2026-12-31"
     },
     "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890": {
       "summary": "Iran warned on Thursday that it was ready for a return to open warfare after U.S. President Donald Trump met top security officials to discuss next steps in the conflict, including a possible resumption of military action.",
@@ -1420,52 +1420,58 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2027-01-01"
+    },
+    "https://www.timesofisrael.com/ex-mossad-chief-iran-regime-change-plan-would-have-worked-if-not-for-trump-brake/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2026-12-31T11:06:28.915488+00:00",
+  "last_digest_time": "2027-01-01T11:05:49.698935+00:00",
   "digest": {
-    "digest": "Recent reports indicate that the United States is actively considering a new round of significant military strikes against Iran. Discussions involving President Trump and his national security team have focused on potential actions, with meetings held at Mar-a-Lago and involving key advisors. These deliberations occur amidst reports of divisions within the White House regarding the next steps. Simultaneously, Iran has declared itself \"ready for war,\" with its Foreign Minister commenting on the escalating tensions. The conflict has already had a notable impact on global markets, with oil prices experiencing a notable increase, rising by approximately 5% following news of potential U.S. strikes. European and Gulf stock markets have also shown volatility, with the Iran war cited as a contributing factor to a turbulent year. In a separate development, seven tankers reportedly caught fire after encountering naval mines in the Strait of Hormuz. Investigations into civilian casualties have also surfaced, with a New York Times report detailing at least 775 civilian deaths in Iran resulting from IDF strikes, a figure the IDF has acknowledged may be an underestimate in some cases.",
+    "digest": "Recent reports indicate that the United States, under President Trump, is considering resuming strikes against Iran, prompting a strong response from Tehran. Iran has publicly stated its readiness for a return to open warfare, with its foreign minister asserting the country is primed for more conflict. This heightened tension has led to increased targeting of US and allied shipping in the Strait of Hormuz, raising concerns among US and Israeli officials about a potential escalation. While President Trump has stated that no action is imminent, discussions within the US national security team and the Israeli security cabinet are ongoing. The possibility of renewed strikes has already impacted global markets, with oil prices surging significantly. CENTCOM officials have denied reports of immediate strikes following alleged explosions within Iran. The diplomatic stance from Iran is one of preparedness for renewed conflict, while US considerations for military action are reportedly being weighed against potential threats and the consequences of inaction.",
     "top_themes": [
-      "US Military Action Against Iran",
-      "Oil Market Volatility",
-      "Civilian Casualties in Iran"
+      "US-Iran Tensions",
+      "Potential Military Action",
+      "Oil Price Volatility"
     ],
     "next_events": [
       {
-        "title": "U.S. Decision on Renewed Military Strikes Against Iran",
-        "description": "President Trump is actively weighing a new round of major military strikes following high-level national security meetings. Analysts should closely monitor White House deliberations, potential divisions among top aides, and any immediate military deployments signaling an imminent escalation."
+        "title": "US Presidential Decisions on Military Strikes",
+        "description": "President Trump is actively consulting with his national security team regarding the resumption of military action against Iran, despite publicly downplaying imminent moves. Analysts should monitor high-level administration meetings and statements for sudden shifts toward authorizing fresh strikes."
       },
       {
-        "title": "Strait of Hormuz Security and Maritime Disruptions",
-        "description": "Recent reports of oil tankers catching fire after hitting naval mines in the Strait of Hormuz highlight severe risks to global shipping lanes. Observers must watch for further kinetic incidents in this critical chokepoint that could disrupt petroleum flows and trigger retaliatory actions."
+        "title": "Israeli Security Cabinet Deliberations and Posture",
+        "description": "Israel has convened its security cabinet amid rising fears of renewed conflict, with discussions focusing on whether the strategic case for striking Iran rests firmly on self-defense. Watch for official readouts from cabinet meetings and intelligence assessments regarding joint US-Israeli military coordination."
       },
       {
-        "title": "Global Energy Market Volatility",
-        "description": "Oil prices have already climbed in response to reports of potential U.S. strikes and ongoing regional instability. Markets remain highly sensitive to developments in the conflict, meaning traders and analysts should track energy price fluctuations and broader equity market reactions in Gulf bourses."
+        "title": "Straits of Hormuz Maritime Security and Shipping Disruptions",
+        "description": "Iran has intensified its targeting of US and allied shipping lanes in the vital Straits of Hormuz, escalating regional naval tensions. Observers should track maritime incident reports, commercial shipping rerouting, and naval deployments designed to protect critical trade corridors."
       },
       {
-        "title": "Iranian Retaliation and Official Posture",
-        "description": "Tehran's foreign minister has stated that Iran is 'ready for war,' and secret operational plans continue to shape the trajectory of the conflict. Intelligence analysts should monitor Iranian military movements, proxy network activations, and official diplomatic responses to U.S. pressure."
-      },
-      {
-        "title": "U.S. Congressional Shifts and Political Oversight",
-        "description": "As Democrats prepare to assume control of Congress while the White House weighs renewed military action, domestic political friction is likely to intensify. Watch for congressional hearings, War Powers resolutions, and legislative pushback against executive war-making decisions."
+        "title": "Global Energy Market Volatility and Oil Price Surges",
+        "description": "The looming threat of resumed hostilities has already triggered significant spikes in global oil prices, highlighting the severe economic vulnerability tied to the conflict. Analysts need to monitor energy market reactions and supply chain indicators as a barometer for geopolitical escalation."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2026-12-31T11:06:30.629882+00:00",
+  "last_watch_time": "2027-01-01T11:05:51.977102+00:00",
   "relevant_news": [
     {
-      "title": "Trump Weighs New Round of Major Strikes Against Iran - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
       "source": "The New York Times",
       "domain": "nytimes.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 30, 2026 · 21:13 BRT",
-      "pub_date": "2026-12-30",
-      "pub_ts": 1798675999,
+      "published": "Dec 31, 2026 · 17:51 BRT",
+      "pub_date": "2026-12-31",
+      "pub_ts": 1798750263,
       "summary": "",
       "tags": [
         "extracted",
@@ -1474,6 +1480,43 @@
       "sentiment": "neutral",
       "_rank": 0,
       "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Iran’s foreign minister says country is primed for more war in 2027 - The Washington Post",
+      "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
+      "source": "The Washington Post",
+      "domain": "washingtonpost.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
+      "published": "Dec 31, 2026 · 22:47 BRT",
+      "pub_date": "2026-12-31",
+      "pub_ts": 1798768023,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "washingtonpost.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
+      "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890",
+      "source": "CBC",
+      "domain": "cbc.ca",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=cbc.ca",
+      "published": "Dec 31, 2026 · 20:41 BRT",
+      "pub_date": "2026-12-31",
+      "pub_ts": 1798760464,
+      "summary": "Iran warned on Thursday that it was ready for a return to open warfare after U.S. President Donald Trump met top security officials to discuss next steps in the conflict, including a possible resumption of military action.",
+      "tags": [
+        "extracted",
+        "cbc.ca"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
       "sentiment_success": false
     },
     {
@@ -1484,7 +1527,7 @@
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
       "published": "Dec 31, 2026 · 07:23 BRT",
       "pub_date": "2026-12-31",
-      "pub_ts": 1798712605,
+      "pub_ts": 1798712606,
       "summary": "",
       "tags": [
         "extracted",
@@ -1496,77 +1539,37 @@
       "sentiment_success": false
     },
     {
-      "title": "Oil prices up 5% after report that US is weighing new Iran strikes - Reuters",
+      "title": "Watch Iran Warns It's Prepared for Renewed War - Bloomberg",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/balance-of-power-12-31-2026-video",
+      "source": "Bloomberg",
+      "domain": "bloomberg.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
+      "published": "Dec 31, 2026 · 18:06 BRT",
+      "pub_date": "2026-12-31",
+      "pub_ts": 1798751175,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
       "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
       "source": "Reuters",
       "domain": "reuters.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 31, 2026 · 06:06 BRT",
+      "published": "Dec 31, 2026 · 17:03 BRT",
       "pub_date": "2026-12-31",
-      "pub_ts": 1798707971,
+      "pub_ts": 1798747395,
       "summary": "",
       "tags": [
         "extracted",
         "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "At least 400 Iranian civilians killed in IDF strikes during war with Iran, NYT reveals - report - The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-919895",
-      "source": "The Jerusalem Post",
-      "domain": "jpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=jpost.com",
-      "published": "Dec 31, 2026 · 03:48 BRT",
-      "pub_date": "2026-12-31",
-      "pub_ts": 1798699692,
-      "summary": "A New York Times investigation documented at least 775 civilian deaths in Iran, with the IDF acknowledging that some casualty estimates were too low.",
-      "tags": [
-        "IDF",
-        "Iran",
-        "Tehran",
-        "IDF Israel",
-        "iran israel war"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz - Reuters",
-      "url": "https://www.reuters.com/world/middle-east/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-hormuz-2026-12-31/",
-      "source": "Reuters",
-      "domain": "reuters.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 31, 2026 · 04:22 BRT",
-      "pub_date": "2026-12-31",
-      "pub_ts": 1798701741,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "reuters.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next. - WSJ",
-      "url": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f",
-      "source": "WSJ",
-      "domain": "wsj.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=wsj.com",
-      "published": "Dec 30, 2026 · 00:00 BRT",
-      "pub_date": "2026-12-30",
-      "pub_ts": 1798599600,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "wsj.com"
       ],
       "sentiment": "neutral",
       "_rank": 0,
@@ -1575,9 +1578,9 @@
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2026-12-31T11:06:31.451790+00:00",
-  "last_generated_date": "2026-12-31",
-  "last_generated_time": "2026-12-31T23:02:18.065941+00:00",
+  "last_relevant_time": "2027-01-01T11:05:52.870318+00:00",
+  "last_generated_date": "2027-01-01",
+  "last_generated_time": "2027-01-01T08:01:26.605567+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

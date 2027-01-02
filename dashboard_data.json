@@ -1632,7 +1632,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2027-01-01"
+      "pub_date": "2027-01-02"
     },
     "https://www.bloomberg.com/news/articles/2027-01-02/democrats-says-they-will-try-to-curb-trump-s-escalation-in-iran": {
       "summary": "",
@@ -1721,7 +1721,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2027-01-01"
+      "pub_date": "2027-01-02"
     },
     "https://www.wsj.com/opinion/this-time-win-the-iran-war-bd6c8365": {
       "summary": "",
@@ -1811,6 +1811,36 @@
       "tags": [
         "extracted",
         "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-02"
+    },
+    "https://www.reuters.com/world/us/with-strikes-cuba-iran-trump-looks-past-risks-his-legacy-2027-01-02/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-02"
+    },
+    "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "ft.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-02"
+    },
+    "https://www.timesofisrael.com/liveblog_entry/mamdani-says-us-israeli-strikes-on-iran-an-illegal-war-of-aggression/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,

@@ -1672,7 +1672,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2027-01-01"
+      "pub_date": "2027-01-02"
     },
     "https://www.jpost.com/middle-east/article-920082": {
       "summary": "The new wave of evacuations comes as Hezbollah, and by extension the Shia population in Lebanon, is facing massive backlash after weeks of public protests and attacks on official institutions.",
@@ -1758,6 +1758,59 @@
       "tags": [
         "extracted",
         "axios.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-02"
+    },
+    "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-02"
+    },
+    "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-02"
+    },
+    "https://www.reuters.com/markets/commodities/south-korea-expects-limited-immediate-energy-supply-impact-iran-war-2027-01-02/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-02"
+    },
+    "https://www.jpost.com/israel-news/article-920089": {
+      "summary": "Israel has suspended passenger flights nationwide, leaving travelers facing cancellations, delays, and uncertainty over refunds and alternative routes.",
+      "tags": [
+        "Israel",
+        "Ben-Gurion Airport",
+        "El Al",
+        "Iran",
+        "airline company"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-02"
+    },
+    "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
@@ -1955,6 +2008,20 @@
           "published": "Jan 02, 2027 · 01:23 BRT",
           "pub_date": "2027-01-02",
           "pub_ts": 1798863823,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Iran war resumes, but what does Donald Trump hope to achieve? - The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwOXJpUlliOUlQSkVqZ0VsTlhiaDhaZEFRUFlRVTJtYXVtX1VpY21nQUU0c0N1T3BFYUdsdDlsbml6NENIRWJQNXM0a1U3eXRvZUJWSDhJMUJRdXN1Q0g5RFlLU3FGWlNzMEE?oc=5",
+          "source": "The Jerusalem Post",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Jan 02, 2027 · 00:46 BRT",
+          "pub_date": "2027-01-02",
+          "pub_ts": 1798861586,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",

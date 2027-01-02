@@ -275,7 +275,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2026-12-27"
+      "pub_date": "2026-12-31"
     },
     "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html": {
       "summary": "",
@@ -1845,142 +1845,72 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2027-01-02"
+    },
+    "https://www.timesofisrael.com/liveblog_entry/joint-list-chief-slams-renewed-iran-war-accuses-eisenkot-of-following-netanyahus-lead/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-02"
+    },
+    "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "ft.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-02"
     }
   },
   "last_digest_success": true,
-  "last_digest_time": "2027-01-01T11:05:49.698935+00:00",
+  "last_digest_time": "2027-01-02T11:09:02.441496+00:00",
   "digest": {
-    "digest": "Recent reports indicate that the United States, under President Trump, is considering resuming strikes against Iran, prompting a strong response from Tehran. Iran has publicly stated its readiness for a return to open warfare, with its foreign minister asserting the country is primed for more conflict. This heightened tension has led to increased targeting of US and allied shipping in the Strait of Hormuz, raising concerns among US and Israeli officials about a potential escalation. While President Trump has stated that no action is imminent, discussions within the US national security team and the Israeli security cabinet are ongoing. The possibility of renewed strikes has already impacted global markets, with oil prices surging significantly. CENTCOM officials have denied reports of immediate strikes following alleged explosions within Iran. The diplomatic stance from Iran is one of preparedness for renewed conflict, while US considerations for military action are reportedly being weighed against potential threats and the consequences of inaction.",
+    "digest": "Recent developments indicate a significant escalation in the conflict involving Iran, with reports of joint US-Israeli strikes against Iranian targets. This marks a major escalation in the ongoing 10-month war. Former President Trump has publicly stated a desire for victory over Iran rather than a negotiated deal, and has also threatened \"obliteration\" as the war reignites. Concurrently, there are indications of diplomatic efforts, with Iran scheduled to host talks with regional powers while the US administration weighs further strikes. Sensitive intelligence on Iran has been declassified by the Trump administration. Within the US political landscape, Democrats have voiced intentions to curb Trump's escalation, with specific vows to end what they term a \"war of choice\" within the first 100 hours of a Democratic Congress. The conflict's trajectory raises questions about the future leadership within Iran, specifically concerning the fate of its new supreme leader. This period is characterized by heightened military action and a divided political response within the United States regarding engagement with Iran.",
     "top_themes": [
-      "US-Iran Tensions",
-      "Potential Military Action",
-      "Oil Price Volatility"
+      "US-Iran Escalation",
+      "Trump's Iran Policy",
+      "Congressional Opposition"
     ],
     "next_events": [
       {
-        "title": "US Presidential Decisions on Military Strikes",
-        "description": "President Trump is actively consulting with his national security team regarding the resumption of military action against Iran, despite publicly downplaying imminent moves. Analysts should monitor high-level administration meetings and statements for sudden shifts toward authorizing fresh strikes."
+        "title": "US-Israeli Military Escalation and Iran's Retaliation",
+        "description": "With recent joint US-Israeli strikes reigniting the war and President Trump threatening total obliteration rather than a diplomatic deal, analysts must monitor the scale of Iran's military response. Watch for potential asymmetric warfare, proxy attacks in the region, and disruptions to critical global shipping lanes."
       },
       {
-        "title": "Israeli Security Cabinet Deliberations and Posture",
-        "description": "Israel has convened its security cabinet amid rising fears of renewed conflict, with discussions focusing on whether the strategic case for striking Iran rests firmly on self-defense. Watch for official readouts from cabinet meetings and intelligence assessments regarding joint US-Israeli military coordination."
+        "title": "Leadership Vulnerability and Succession in Iran",
+        "description": "The recent joint attacks have raised critical questions regarding the fate and security of Iran's new supreme leader. Intelligence assets should closely track internal regime stability, succession maneuvering, and any shifts in Tehran's centralized command structure amid the renewed offensive."
       },
       {
-        "title": "Straits of Hormuz Maritime Security and Shipping Disruptions",
-        "description": "Iran has intensified its targeting of US and allied shipping lanes in the vital Straits of Hormuz, escalating regional naval tensions. Observers should track maritime incident reports, commercial shipping rerouting, and naval deployments designed to protect critical trade corridors."
+        "title": "Domestic US Political Pushback and Congressional Action",
+        "description": "Democratic leadership, including House Minority Leader Hakeem Jeffries, has vowed to curb President Trump's escalation and end what they term a 'war of choice' within the first 100 hours of a new Congress. Analysts should watch for legislative veto attempts, funding restrictions, and deepening partisan divides over the conflict."
       },
       {
-        "title": "Global Energy Market Volatility and Oil Price Surges",
-        "description": "The looming threat of resumed hostilities has already triggered significant spikes in global oil prices, highlighting the severe economic vulnerability tied to the conflict. Analysts need to monitor energy market reactions and supply chain indicators as a barometer for geopolitical escalation."
+        "title": "Regional Diplomatic Alignment and Talks in Tehran",
+        "description": "As Iran moves to host talks with neighboring regional powers, the diplomatic landscape is shifting rapidly. Observers need to monitor which nations attend, whether regional mediation can de-escalate tensions, and how neighboring states respond to heightened US-Israeli military postures."
+      },
+      {
+        "title": "Intelligence Declassification and Information Operations",
+        "description": "The Trump administration's recent declassification of sensitive intelligence on Iran signals an active information warfare campaign to shape public and international narratives. Analysts should watch for further intelligence leaks or disclosures aimed at justifying ongoing military operations or rallying domestic and international support."
       }
     ]
   },
   "last_watch_success": true,
-  "last_watch_time": "2027-01-01T11:05:51.977102+00:00",
+  "last_watch_time": "2027-01-02T11:09:03.872655+00:00",
   "relevant_news": [
     {
-      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 31, 2026 · 17:51 BRT",
-      "pub_date": "2026-12-31",
-      "pub_ts": 1798750263,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran’s foreign minister says country is primed for more war in 2027 - The Washington Post",
-      "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
-      "source": "The Washington Post",
-      "domain": "washingtonpost.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=washingtonpost.com",
-      "published": "Dec 31, 2026 · 22:47 BRT",
-      "pub_date": "2026-12-31",
-      "pub_ts": 1798768023,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "washingtonpost.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
-      "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890",
-      "source": "CBC",
-      "domain": "cbc.ca",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=cbc.ca",
-      "published": "Dec 31, 2026 · 20:41 BRT",
-      "pub_date": "2026-12-31",
-      "pub_ts": 1798760464,
-      "summary": "Iran warned on Thursday that it was ready for a return to open warfare after U.S. President Donald Trump met top security officials to discuss next steps in the conflict, including a possible resumption of military action.",
-      "tags": [
-        "extracted",
-        "cbc.ca"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "sentiment_success": false
-    },
-    {
-      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
-      "source": "The New York Times",
-      "domain": "nytimes.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=nytimes.com",
-      "published": "Dec 31, 2026 · 07:23 BRT",
-      "pub_date": "2026-12-31",
-      "pub_ts": 1798712606,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "nytimes.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Watch Iran Warns It's Prepared for Renewed War - Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-31/balance-of-power-12-31-2026-video",
-      "source": "Bloomberg",
-      "domain": "bloomberg.com",
-      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=bloomberg.com",
-      "published": "Dec 31, 2026 · 18:06 BRT",
-      "pub_date": "2026-12-31",
-      "pub_ts": 1798751175,
-      "summary": "",
-      "tags": [
-        "extracted",
-        "bloomberg.com"
-      ],
-      "sentiment": "neutral",
-      "_rank": 0,
-      "full_text": "",
-      "sentiment_success": false
-    },
-    {
-      "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-      "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+      "title": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters",
+      "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
       "source": "Reuters",
       "domain": "reuters.com",
       "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
-      "published": "Dec 31, 2026 · 17:03 BRT",
-      "pub_date": "2026-12-31",
-      "pub_ts": 1798747395,
+      "published": "Jan 02, 2027 · 07:55 BRT",
+      "pub_date": "2027-01-02",
+      "pub_ts": 1798887345,
       "summary": "",
       "tags": [
         "extracted",
@@ -1990,12 +1920,107 @@
       "_rank": 0,
       "full_text": "",
       "sentiment_success": false
+    },
+    {
+      "title": "Trump threatens Iran obliteration as war reignites - Axios",
+      "url": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+      "source": "Axios",
+      "domain": "axios.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=axios.com",
+      "published": "Jan 01, 2027 · 23:38 BRT",
+      "pub_date": "2027-01-01",
+      "pub_ts": 1798857505,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "axios.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Donald Trump reignites the war that cost him Congress - Financial Times",
+      "url": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "domain": "ft.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=ft.com",
+      "published": "Jan 02, 2027 · 01:09 BRT",
+      "pub_date": "2027-01-02",
+      "pub_ts": 1798862972,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "ft.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Donald Trump gambles with new offensive against a hardened Iran - Financial Times",
+      "url": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "domain": "ft.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=ft.com",
+      "published": "Jan 02, 2027 · 03:20 BRT",
+      "pub_date": "2027-01-02",
+      "pub_ts": 1798870841,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "ft.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "US-Israeli attacks raise question over fate of Iran’s new supreme leader - Reuters",
+      "url": "https://www.reuters.com/world/middle-east/us-israel-attacks-raise-question-over-fate-irans-new-supreme-leader-2027-01-02/",
+      "source": "Reuters",
+      "domain": "reuters.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=reuters.com",
+      "published": "Jan 02, 2027 · 05:23 BRT",
+      "pub_date": "2027-01-02",
+      "pub_ts": 1798878200,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
+    },
+    {
+      "title": "Jeffries vows to end Trump’s Iran ‘war of choice’ in first 100 hours of Democratic Congress - The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/jeffries-vows-to-end-trumps-iran-war-of-choice-in-first-100-hours-of-democratic-congress/",
+      "source": "The Times of Israel",
+      "domain": "timesofisrael.com",
+      "favicon": "https://www.google.com/s2/favicons?sz=32&domain=timesofisrael.com",
+      "published": "Jan 01, 2027 · 20:26 BRT",
+      "pub_date": "2027-01-01",
+      "pub_ts": 1798845999,
+      "summary": "",
+      "tags": [
+        "extracted",
+        "timesofisrael.com"
+      ],
+      "sentiment": "neutral",
+      "_rank": 0,
+      "full_text": "",
+      "sentiment_success": false
     }
   ],
   "last_relevant_success": true,
-  "last_relevant_time": "2027-01-01T11:05:52.870318+00:00",
-  "last_generated_date": "2027-01-01",
-  "last_generated_time": "2027-01-01T23:02:12.573665+00:00",
+  "last_relevant_time": "2027-01-02T11:09:04.270832+00:00",
+  "last_generated_date": "2027-01-02",
+  "last_generated_time": "2027-01-02T08:02:12.300660+00:00",
   "last_run_success": true,
   "themed_news_cache": [
     {

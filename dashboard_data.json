@@ -1686,6 +1686,42 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2027-01-01"
+    },
+    "https://www.jpost.com/middle-east/article-920077": {
+      "summary": "According to CENTCOM, the strike targeted the Islamic Revolutionary Guard Corps (IRGC) presence on an island used to threaten commercial shipping transiting the Strait of Hormuz.",
+      "tags": [
+        "Iran",
+        "United States",
+        "Israel Iran War",
+        "Middle East",
+        "Military"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
+    },
+    "https://www.jpost.com/middle-east/iran-news/article-920085": {
+      "summary": "The question of the new round of conflict is whether there is a narrower goal that is achievable or whether the goal is still regime change.",
+      "tags": [
+        "Israel",
+        "Iran",
+        "Nuclear",
+        "United States",
+        "Donald Trump"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-02"
+    },
+    "https://www.reuters.com/world/middle-east/us-israel-attacks-raise-question-over-fate-irans-new-supreme-leader-2027-01-02/": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "reuters.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
     }
   },
   "last_digest_success": true,

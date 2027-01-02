@@ -1623,6 +1623,69 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2027-01-01"
+    },
+    "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "axios.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
+    },
+    "https://www.bloomberg.com/news/articles/2027-01-02/democrats-says-they-will-try-to-curb-trump-s-escalation-in-iran": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "bloomberg.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
+    },
+    "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
+    },
+    "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "nytimes.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
+    },
+    "https://www.cbc.ca/news/world/explosions-reported-iran-tehran-mashhad-9.7479076": {
+      "summary": "U.S. President Donald Trump said Friday that the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict. Meanwhile, the Democrats are set to take over control of Congress on Sunday and have vowed to end the war and rein in Trump.",
+      "tags": [
+        "extracted",
+        "cbc.ca"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
+    },
+    "https://www.jpost.com/middle-east/article-920082": {
+      "summary": "The new wave of evacuations comes as Hezbollah, and by extension the Shia population in Lebanon, is facing massive backlash after weeks of public protests and attacks on official institutions.",
+      "tags": [
+        "Israel",
+        "Hezbollah",
+        "Iran",
+        "Lebanon",
+        "Israel Iran War"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-01"
     }
   },
   "last_digest_success": true,

@@ -1127,7 +1127,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2027-01-01"
+      "pub_date": "2026-12-31"
     },
     "https://www.reuters.com/world/india/outflows-iran-war-end-indian-shares-11-year-winning-streak-earnings-brighten-2026-12-31/": {
       "summary": "",
@@ -1482,7 +1482,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2027-01-01"
+      "pub_date": "2027-01-02"
     },
     "https://www.timesofisrael.com/israel-said-on-maximal-alert-as-trump-poised-to-greenlight-new-iran-strikes/": {
       "summary": "",
@@ -1592,7 +1592,7 @@
       ],
       "sentiment": "neutral",
       "sentiment_success": false,
-      "pub_date": "2027-01-01"
+      "pub_date": "2027-01-02"
     },
     "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html": {
       "summary": "",
@@ -1722,6 +1722,16 @@
       "sentiment": "neutral",
       "sentiment_success": false,
       "pub_date": "2027-01-01"
+    },
+    "https://www.wsj.com/opinion/this-time-win-the-iran-war-bd6c8365": {
+      "summary": "",
+      "tags": [
+        "extracted",
+        "wsj.com"
+      ],
+      "sentiment": "neutral",
+      "sentiment_success": false,
+      "pub_date": "2027-01-02"
     }
   },
   "last_digest_success": true,
@@ -1878,6 +1888,48 @@
     {
       "theme": "Oil",
       "articles": [
+        {
+          "title": "Iran has upended oil markets for months with attacks on ships. - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VVkVqUHVLYXVsZmtESllDLU80MlRuOGxHelR2RkdxRlVIZDNTZTZBem84dFc2d0xKMlRPZWw3NlhIWkdGTGNjNHh3RU1iNUJpakFHNUYzZDJXNzhsT1JDWGFsWkllSUxwNDFSWlhfWFk4aWZxUUFVM0l1R1ZRS0k?oc=5",
+          "source": "The New York Times",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Jan 02, 2027 · 02:34 BRT",
+          "pub_date": "2027-01-02",
+          "pub_ts": 1798868052,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Jan 02, 2027 · 01:26 BRT",
+          "pub_date": "2027-01-02",
+          "pub_ts": 1798864018,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "US, Israel launch airstrikes against Iran in major escalation of conflict - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+          "source": "Reuters",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Jan 02, 2027 · 01:23 BRT",
+          "pub_date": "2027-01-02",
+          "pub_ts": 1798863823,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
         {
           "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
@@ -2041,6 +2093,20 @@
           "published": "Dec 30, 2026 · 00:00 BRT",
           "pub_date": "2026-12-30",
           "pub_ts": 1798599600,
+          "summary": "",
+          "tags": [],
+          "sentiment": "neutral",
+          "_rank": 0
+        },
+        {
+          "title": "Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTdOQk1QQkV0YUZQbFRBYVVwcHhJNDVMNlFackNmR3hPbGhJc25DdTNSVlByZHJUalVMdGgzMElaVmJKd2NVaElRckp3WGhZV0NESWxhUmkyMTRXSURUTzZ6MVY2QTZlMzJmTEdGSndyQi00ZnItTUVmYUk2bUlaSVYyMFBOcmQtekMtNFNoNXZjR1pNVHlYcExkR3JxY2R4VlZad2ZwdGwzSzRiYTZ6cUhfQ0lJcTQ?oc=5",
+          "source": "WSJ",
+          "domain": "news.google.com",
+          "favicon": "https://www.google.com/s2/favicons?sz=32&domain=news.google.com",
+          "published": "Dec 29, 2026 · 12:21 BRT",
+          "pub_date": "2026-12-29",
+          "pub_ts": 1798557660,
           "summary": "",
           "tags": [],
           "sentiment": "neutral",
